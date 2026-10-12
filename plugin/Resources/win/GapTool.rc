@@ -1,0 +1,50 @@
+// GapTool.rc - Windows resources: plug-in property list, tool icons, cursors.
+//
+// Mirrors the Tutorial sample's .rc from the Illustrator SDK. If your SDK
+// version packages the PiPL differently, copy the sample's .rc and keep the
+// icon / cursor entries below.
+
+#include <windows.h>
+#include "GapToolID.h"
+
+// ---- PiPL -------------------------------------------------------------------
+// 'kind' = Illustrator plug-in ('ARPI'), 'wx64' = 64-bit entry point.
+16000 PiPL DISCARDABLE
+BEGIN
+    0x0001, 0L, 2L,
+    'ADBE', 'kind', 0L, 4L, 'ARPI',
+    'ADBE', 'wx64', 0L, 12L, "PluginMain\0\0",
+END
+
+// ---- Tool icons (SVG) -------------------------------------------------------
+kGapToolIconResourceID      SVG "..\\icons\\GapTool.svg"
+kGapToolIconDarkResourceID  SVG "..\\icons\\GapToolDark.svg"
+
+// ---- Cursors (PNG) ----------------------------------------------------------
+kGapToolCursorID            PNG "..\\cursors\\19111.png"
+kGapToolNoGapCursorID       PNG "..\\cursors\\19112.png"
+
+// ---- Version ----------------------------------------------------------------
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,0
+ PRODUCTVERSION 1,0,0,0
+ FILEOS 0x40004L
+ FILETYPE 0x2L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "FileDescription", "Gap Tool for Adobe Illustrator"
+            VALUE "FileVersion", "1.0.0.0"
+            VALUE "InternalName", "GapTool"
+            VALUE "OriginalFilename", "GapTool.aip"
+            VALUE "ProductName", "Gap Tool"
+            VALUE "ProductVersion", "1.0.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END

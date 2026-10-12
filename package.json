@@ -4,7 +4,7 @@
   "description": "InDesign's Gap Tool for Adobe Illustrator, as an ExtendScript (.jsx) script",
   "private": true,
   "scripts": {
-    "test": "node tests/run-tests.js"
+    "test": "node script/tests/run-tests.js"
   },
   "license": "MIT"
 }

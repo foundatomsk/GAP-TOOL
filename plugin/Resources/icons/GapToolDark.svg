@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <!-- Gap Tool, dark UI theme -->
+  <rect x="2.5" y="5.5" width="6" height="13" fill="none" stroke="#d9d9d9" stroke-width="1"/>
+  <rect x="15.5" y="5.5" width="6" height="13" fill="none" stroke="#d9d9d9" stroke-width="1"/>
+  <rect x="9.5" y="5.5" width="5" height="13" fill="#d9d9d9" fill-opacity="0.22"/>
+  <path d="M9 12h6" stroke="#d9d9d9" stroke-width="1" fill="none"/>
+  <path d="M10.5 10l-2 2 2 2M13.5 10l2 2-2 2" stroke="#d9d9d9" stroke-width="1" fill="none"/>
+</svg>
