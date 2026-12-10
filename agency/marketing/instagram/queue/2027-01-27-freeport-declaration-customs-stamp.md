@@ -10,7 +10,7 @@ asset_url:
 alt: A customs form on paper declaring a customs stamp from New York, with a large red double-ruled FREEPORT stamp tilted four degrees.
 hashtags: #freeport #newyork #streetwear #declaration #portofentry
 ---
-Goods to declare: a stamp, from the office downstairs.
+Goods to declare: a stamp from downstairs.
 
 Double rule, small line, big word, small line. Tilted four degrees because a person hit it. New York, 40.7N 74.0W.
 

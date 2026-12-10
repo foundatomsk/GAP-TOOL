@@ -7,7 +7,7 @@ format: carousel
 status: draft
 asset: [brands/freeport/assets/posts/cleared-drop-001-1.png, brands/freeport/assets/posts/cleared-drop-001-2.png, brands/freeport/assets/posts/cleared-drop-001-3.png, brands/freeport/assets/posts/cleared-drop-001-4.png, brands/freeport/assets/posts/cleared-drop-001-5.png, brands/freeport/assets/posts/cleared-drop-001-6.png]
 asset_url:
-alt: Carousel: the word Cleared on paper, then flat images of each piece of Drop 001, white and black tees with red prints, a heather long sleeve with a sleeve manifest, and a black hoodie with a red Bonded stamp.
+alt: The word Cleared on paper, then each piece of Drop 001 flat: white tees with red prints, a heather long sleeve with a sleeve manifest, a black hoodie with a red Bonded stamp.
 hashtags: #freeport #newyork #streetwear #declaration #portofentry
 ---
 Cleared.

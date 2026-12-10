@@ -16,7 +16,7 @@ time: 11:00
 pillar: teach
 format: single        # single | carousel | reel
 status: draft         # draft | approved | published
-asset: assets/2027-01-06-teach-contrast.png   # or a list for carousels
+asset: marketing/instagram/assets/2027-01-06-teach-contrast.png   # relative to agency/; a [list] for carousels
 asset_url:            # public URL, filled at publish time
 alt: Two versions of the same poster, one with low contrast and one fixed.
 hashtags: #smallbusinessdesign #branding #typography #designtips #logo

@@ -237,7 +237,7 @@ def posts():
         pages=[page("Manifest: the list", manifest_page("Six pieces. One ink.", "Drop 001, Port of Entry. Runs of 100 to 150. Printed in New York.",
             "The list hears first. Link in bio.", "Manifest · drop 001 · February 2027"), "Held until cleared", "Freeport · Manifest · Drop 001")],
         alt="A manifest on paper listing four pieces of Drop 001 with run sizes, headed Six pieces, one ink, with a red Held until cleared stamp.",
-        caption="Six pieces, one ink, runs of 100 to 150.\n\nDrop 001 is Port of Entry: four tees, a long sleeve, a hoodie, printed in New York in one red ink. Every reference on every piece is on the label.\n\nThe list hears first. Link in bio."))
+        caption="Six pieces, one ink, printed once.\n\nDrop 001 is Port of Entry: four tees, a long sleeve, a hoodie, printed in New York in one red ink. Every reference on every piece is on the label.\n\nThe list hears first. Link in bio."))
 
     P.append(dict(date="2027-01-22", slug="declaration-danfo-stripe", beat="declaration", fmt="single",
         pages=[page("Declaration: danfo stripe", declaration(
@@ -258,7 +258,7 @@ def posts():
             [("Goods to declare", "Customs stamp, double rule"), ("Origin", "New York, New York"), ("Coordinates", "40.7N 74.0W"), ("Entered as", "Stamp, tilted four degrees")],
             "The stamp", "The one reference from home. A double rule, a small line, a big word, a small line. Tilted four degrees because a person hit it.", fig_stamp()))],
         alt="A customs form on paper declaring a customs stamp from New York, with a large red double-ruled FREEPORT stamp tilted four degrees.",
-        caption="Goods to declare: a stamp, from the office downstairs.\n\nDouble rule, small line, big word, small line. Tilted four degrees because a person hit it. New York, 40.7N 74.0W.\n\nDrop 001 clears in February. The list is in the bio."))
+        caption="Goods to declare: a stamp from downstairs.\n\nDouble rule, small line, big word, small line. Tilted four degrees because a person hit it. New York, 40.7N 74.0W.\n\nDrop 001 clears in February. The list is in the bio."))
 
     P.append(dict(date="2027-01-29", slug="bonded-stud-and-form", beat="bonded", fmt="carousel",
         pages=[page("Bonded: two crops", cover_slide("Still bonded.", "Two pieces waiting to clear. Crops only; the full garments on drop day."), "Held until cleared", "Freeport · Bonded · Drop 001", "1 / 3"),
@@ -308,7 +308,7 @@ def posts():
     for i, (img, cap, sub) in enumerate(cleared):
         pages.append(page("Cleared: " + cap, full_slide(mock(img), cap, sub), "", "", ""))
     P.append(dict(date="2027-02-11", slug="cleared-drop-001", beat="cleared", fmt="carousel", time="11:00", pages=pages,
-        alt="Carousel: the word Cleared on paper, then flat images of each piece of Drop 001, white and black tees with red prints, a heather long sleeve with a sleeve manifest, and a black hoodie with a red Bonded stamp.",
+        alt="The word Cleared on paper, then each piece of Drop 001 flat: white tees with red prints, a heather long sleeve with a sleeve manifest, a black hoodie with a red Bonded stamp.",
         caption="Cleared.\n\nDrop 001, Port of Entry. Six pieces, one ink, printed in New York. Every reference on every piece is on the label, with where it came from.\n\nShop open. Link in bio."))
     return P
 

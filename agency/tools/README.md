@@ -14,3 +14,11 @@ Setup once credentials exist:
 
 - Instagram: a Business or Creator account linked to a Facebook Page; a long-lived user token with `instagram_basic`, `instagram_content_publish`, `pages_read_engagement`; the IG user ID.
 - Squarespace: Commerce API key with Products, Inventory and Orders permissions (Settings > Developer Tools > API Keys).
+
+## queue_check.py
+
+Checks every file in `marketing/instagram/queue/` against the house rules (fields, asset exists and is a listed size, alt text, hashtags, hook length, no exclamation marks or hype words, schedule clashes) and prints the calendar with `--schedule`. Exit 1 on errors. Run it before approving anything and in the daily content-queue routine.
+
+## freeport_artwork.py and freeport_posts.py
+
+Freeport Drop 001 generators: print files, previews and flat mockups (`freeport_artwork.py --render`), then the Instagram run-up queue and slides (`freeport_posts.py --render`). Edit the scripts, not their outputs.
