@@ -7,7 +7,8 @@ format: reel
 status: draft
 asset: marketing/instagram/assets/2027-01-08-process-gap-tool.png
 asset_url:
-video: to record (15 s screen capture of the Gap Tool); this asset is the cover
+video: marketing/instagram/assets/2027-02-05-process-drag-the-space.mp4
+note: the drawn demo stands in until a 15 s screen capture of the plug-in exists; this asset is the cover
 alt: Five black blocks in a row with two red gaps between them, under the words InDesign has a gap tool, Illustrator did not.
 hashtags: #designprocess #illustrator #adobeillustrator #graphicdesign #designstudio
 ---

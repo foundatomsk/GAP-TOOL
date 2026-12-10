@@ -44,7 +44,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Instagram queue
 
-- 34 queue files (draft 34); by account: freeport 19, studio 15. All pass `tools/queue_check.py`.
+- 39 queue files (draft 39); by account: freeport 19, studio 20. All pass `tools/queue_check.py`.
 - Nothing publishes without Leo's approval per post (`status: approved`).
 
 | Date | Account | Pillar | Status | File |
@@ -80,6 +80,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Two more reels: the Freeport ledger and the studio one-edge rule
 - 2026-12-10 AI disclosure brief and case-studies page copy
 - 2026-12-10 Reels: a deterministic CSS-animation renderer and the first two clips
 - 2026-12-10 tee_data.py: the Tee Design Breakdown numbers recomputed from the CSV
@@ -87,4 +88,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Small-shop leads vetted from press: two parked, eight with a specific gap
 - 2026-12-10 Freeport wholesale line sheet, one page, rows from the store catalog
 - 2026-12-10 Freeport: clearance brief and draft email for the trademark lawyer
-- 2026-12-10 Grid preview: each account's Instagram queue laid out as its profile grid

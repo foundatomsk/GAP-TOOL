@@ -212,12 +212,53 @@ def posts():
         alt="A numbers card: three days, 33,000 samples; 450 plus guests a day; 174 videos made in the booth; 19,448 estimated social impressions; for the adidas and Runner's World Clubhouse in New York, 2023.",
         caption="Three days. 33,000 samples.\n\nadidas with Runner's World, Clubhouse NYC, 2023. Talks, product trials, a locker wall and a video booth; 450-plus guests a day, 174 videos made in the booth.\n\nA pop-up is a layout, fixtures, signage and one thing for people to do. We do the whole set.",
         note="client work on the studio feed: Leo confirms the numbers may be posted and whether event photos may be used\n"))
+
+    # 14 Process: three questions before anything is printed
+    P.append(dict(date="2027-02-10", slug="process-before-you-print", pillar="process", fmt="single",
+        pages=[page("Process · 14", hook("Three questions<br>before you <em>print</em>.", small=True) +
+            '<ul class="list"><li><b>01</b>How many inks? One is cheaper, and usually better.</li><li><b>02</b>Where exactly? Give the printer inches from the collar, not "chest".</li><li><b>03</b>What is it printed on? The blank decides the hand, the price and the sizes.</li></ul>' +
+            body("Every drop graphic we deliver answers these on a one-page spec, so the printer never has to guess."))],
+        alt="The words Three questions before you print, then a numbered list: how many inks, where exactly in inches, and which blank.",
+        caption="Three questions before you print.\n\nHow many inks: one is cheaper and usually better. Where exactly: inches from the collar, not “chest”. What blank: it decides the hand, the price and the sizes.\n\nEvery graphic we deliver comes with that page. Ask for the template."))
+
+    # 15 Teach: the bio is one sentence
+    P.append(dict(date="2027-02-12", slug="teach-bio-one-sentence", pillar="teach", fmt="single",
+        pages=[page("Teach · 15", hook("Your bio is<br>one <em>sentence</em>.") +
+            '<div class="fig cards"><div class="card bad" style="font-size:26px;line-height:1.35;padding:30px">✨ Handmade with love ✨<br>Small batch • Local • Organic<br>DM for orders!!</div><div class="card good" style="font-size:26px;line-height:1.35;padding:30px;text-align:left;align-items:flex-start;justify-content:flex-start">Sourdough and coffee,<br>Park Slope.<br>Open 7 to 3, closed Monday.</div></div>' +
+            body("What you sell, where you are, when you are open. Everything else goes in a post."))],
+        alt="Two bio cards: one full of emoji and buzzwords, one that says sourdough and coffee, Park Slope, open 7 to 3, closed Monday.",
+        caption="Your bio is one sentence.\n\nWhat you sell, where you are, when you are open. Everything else is a post, not a bio.\n\nPaste yours below and we will cut it to one line."))
+
+    # 16 Studio: what a model drafted, what a person cut
+    P.append(dict(date="2027-02-15", slug="studio-what-we-cut", pillar="studio", fmt="single",
+        pages=[page("Studio · 16", hook("Drafted by a model.<br><em>Cut</em> by a person.", small=True) +
+            '<ul class="list"><li><b>A</b>a client result we had not measured</li><li><b>B</b>a post that used a brand’s logo without asking</li><li><b>C</b>a name that another label already owns</li></ul>' +
+            body("Three things the model drafted this quarter and a person took out before they left the folder. The method is the point, and so is the cut."))],
+        alt="The words Drafted by a model, cut by a person, then three things that were cut: an unmeasured client result, a tee heaping seven other brands' logos, a name another label may already own.",
+        caption="Drafted by a model. Cut by a person.\n\nThree things that did not leave the folder this quarter: a client result we had not measured, a post that borrowed a brand’s logo, a name another label already owns.\n\nWe say how the work is made. Ask us anything about it."))
+
+    # 17 Offer: a deck in three days
+    P.append(dict(date="2027-02-17", slug="offer-deck", pillar="offer", fmt="single",
+        pages=[page("Offer · 17", hook("A deck in<br><em>three</em> days.") +
+            '<div class="offer"><h2>Deck</h2><div class="price">$600</div><ul><li>Proposal, pitch or case study</li><li>Your words, our layout</li><li>PDF and editable source</li><li>One round of changes</li></ul></div>')],
+        alt="An offer card for a deck at 600 dollars: proposal, pitch or case study, your words and our layout, PDF and editable source, one round of changes.",
+        caption="A deck in three days.\n\nA proposal, a pitch or a case study: your words, our layout, a PDF and the editable source, one round of changes. Fixed price.\n\nSend the brief; we send the first draft in three days."))
+
+    # 18 Work: our own label (Freeport, Drop 001; posts only once the name has cleared)
+    P.append(dict(date="2027-02-19", slug="work-our-own-label", pillar="work", fmt="carousel",
+        pages=[page("Work · 18", hook("Our own label,<br>a week <em>out</em>.", small=True) +
+                    body("Freeport, Drop 001: six pieces in one red ink, printed in New York, every reference declared on the label. Designed by a model, cleared by a person."), "1 / 2"),
+               page("Work · 18 · Freeport", '<div class="fig" style="display:flex;justify-content:center;background:#F2F1EC"><img src="../../../brands/freeport/assets/products/001-03-back.png" style="height:640px"></div>' +
+                    body("The Declaration tee, back: a twelve-inch customs form listing the whole drop. The same method we sell: a mundane object as structure."), "2 / 2")],
+        alt="Two slides: the words Our own label, a week out; and the back of a white tee carrying a red customs declaration form.",
+        caption="Our own label, a week out.\n\nFreeport, Drop 001 dropped last Thursday: six pieces, one red ink, printed in New York, every reference declared on the label. Designed by a model, cleared by a person.\n\nThe same method we sell to brands. Link in bio for what is left.",
+        note="uses the Freeport name: hold until the name clears; replace the render with a sample photo\n"))
     return P
 
 
 def queue_file(p, assets):
     asset = assets[0] if len(assets) == 1 else "[" + ", ".join(assets) + "]"
-    note = "video: to record (15 s screen capture of the Gap Tool); this asset is the cover\n" if p.get("reel") else ""
+    note = "video: marketing/instagram/assets/2027-02-05-process-drag-the-space.mp4\nnote: the drawn demo stands in until a 15 s screen capture of the plug-in exists; this asset is the cover\n" if p.get("reel") else ""
     if p.get("note"):
         note += "note: " + p["note"]
     return (f"---\ndate: {p['date']}\ntime: 11:00\naccount: studio\npillar: {p['pillar']}\nformat: {p['fmt']}\nstatus: draft\n"
