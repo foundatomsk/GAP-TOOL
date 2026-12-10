@@ -51,7 +51,7 @@ html,body { margin:0; width:var(--w); height:var(--h); background:var(--paper); 
 .good { background:var(--paper); color:var(--ink); outline:3px solid var(--ink); outline-offset:-3px; }
 .cap { font:500 20px/1.3 var(--label); letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin-top:14px; }
 .list { margin:40px 0 0; padding:0; list-style:none; font:400 34px/1.3 var(--text); }
-.list li { display:grid; grid-template-columns:90px 1fr; gap:16px; padding:22px 0; border-top:2px solid var(--ink); }
+.list li { display:grid; grid-template-columns:130px 1fr; gap:16px; padding:22px 0; border-top:2px solid var(--ink); }
 .list li:last-child { border-bottom:2px solid var(--ink); }
 .list b { font:700 30px/1.3 var(--display); color:var(--accent); }
 .big { font:700 200px/.9 var(--display); letter-spacing:-.05em; margin:40px 0 0; }
@@ -79,14 +79,58 @@ html,body { margin:0; width:var(--w); height:var(--h); background:var(--paper); 
 .reel .post { height:1920px; padding-top:375px; }
 .reel .foot { bottom:465px; }
 .reel .rule { bottom:521px; }
+.label { color:var(--ink); }
+.post:not(:has(.hook)) > .label + * { margin-top:auto; }
+.post:not(:has(.hook)) > :has(+ .rule) { margin-bottom:auto; }
 """
+
+# Composition routes (design pass, 10 Dec 2026; research/2026-12-10-design-critique.md).
+# The old frame stacked everything from the top and left the lower half empty.
+# A, the default: hook at the top, everything else set from the foot rule upward, so the
+#   frame is held at both ends and the gap between them is the pause before the point.
+# B, kept for comparison (--route b): everything scaled up, the content group centred in
+#   the space under the hook. Rendered to brand/samples/routes/studio-b/.
+ROUTES = {
+    "a": """
+.post { padding-bottom:214px; }
+.hook { font-size:104px; line-height:1; }
+.hook.s { font-size:84px; }
+.hook + * { margin-top:auto; }
+.post > .hook:nth-last-child(3) { font-size:132px; margin-top:auto; margin-bottom:auto; }
+.body { font-size:36px; line-height:1.32; }
+.list { font-size:36px; }
+.cap { font-size:22px; color:var(--ink); }
+.offer h2 { font-size:68px; }
+.offer .price { font-size:96px; letter-spacing:-.03em; margin-top:14px; }
+.offer ul { font-size:32px; }
+.reel .post { padding-bottom:620px; }
+""",
+    "b": """
+.post { padding-bottom:200px; }
+.hook { font-size:112px; line-height:.98; }
+.hook.s { font-size:92px; }
+.hook + * { margin-top:auto; }
+.post > :has(+ .rule) { margin-bottom:auto; }
+.post > .hook:nth-last-child(3) { font-size:150px; margin-top:auto; }
+.body { font-size:38px; line-height:1.3; }
+.list { font-size:38px; }
+.list b { font-size:34px; }
+.cap { font-size:24px; color:var(--ink); }
+.offer h2 { font-size:76px; }
+.offer .price { font-size:110px; letter-spacing:-.03em; margin-top:14px; }
+.offer ul { font-size:36px; }
+.cards .card { aspect-ratio:auto; height:330px; }
+.reel .post { padding-bottom:560px; }
+""",
+}
+ROUTE = sys.argv[sys.argv.index("--route") + 1] if "--route" in sys.argv else "a"
 
 
 def page(label, body, count="", reel=False):
     cls = "reel" if reel else ""
     size = "html,body{height:1920px}" if reel else ""
     return f"""<!doctype html><html lang="en" data-theme="paper"><head><meta charset="utf-8"><title>{label}</title>
-<style>{CSS}{size}</style></head><body class="{cls}"><div class="post">
+<style>{CSS}{ROUTES[ROUTE]}{size}</style></head><body class="{cls}"><div class="post">
 <div class="label"><span>{label}</span><span>{count}</span></div>{body}
 <div class="rule"></div><div class="foot"><div class="brand">HIGH TIDE STUDIOS</div><div class="label">New York</div></div>
 </div></body></html>"""
@@ -343,6 +387,10 @@ def render(src, dst, w, h):
 
 
 def main():
+    global ASSETS
+    if ROUTE != "a":
+        # A comparison route writes its slides to the samples folder and leaves the queue alone.
+        ASSETS = os.path.join(ROOT, "brand", "samples", "routes", "studio-" + ROUTE)
     os.makedirs(QUEUE, exist_ok=True)
     os.makedirs(ASSETS, exist_ok=True)
     do_render = "--render" in sys.argv
@@ -352,6 +400,8 @@ def main():
             name = p["slug"] if len(p["pages"]) == 1 else f"{p['slug']}-{i + 1}"
             name = f"{p['date']}-{name}"
             src = os.path.join(ASSETS, name + ".html")
+            if ROUTE != "a":
+                html = html.replace('src="../../../', 'src="../../../../')
             with open(src, "w", encoding="utf-8") as f:
                 f.write(html)
             png = os.path.join(ASSETS, name + ".png")
@@ -359,9 +409,34 @@ def main():
             if do_render:
                 h = 1920 if p.get("reel") else H
                 render(src, png, W, h)
-        with open(os.path.join(QUEUE, f"{p['date']}-{p['slug']}.md"), "w", encoding="utf-8") as f:
-            f.write(queue_file(p, assets))
+        if ROUTE == "a":
+            with open(os.path.join(QUEUE, f"{p['date']}-{p['slug']}.md"), "w", encoding="utf-8") as f:
+                f.write(queue_file(p, assets))
         print(p["date"], p["slug"], len(p["pages"]))
+    if ROUTE != "a" and do_render:
+        compare_sheet()
+
+
+COMPARE = ["2027-01-06-teach-contrast", "2027-01-13-teach-one-typeface", "2027-01-18-offer-launch-kit",
+           "2027-01-25-process-wordmark-five-slides-1", "2027-02-03-work-clubhouse-numbers", "2027-03-08-studio-712-tees-one-number"]
+
+
+def compare_sheet():
+    """Route A (top row, the default in marketing/instagram/assets/) over route B, at phone width (360 px)."""
+    from PIL import Image, ImageDraw
+    a_dir = os.path.join(ROOT, "marketing", "instagram", "assets")
+    tw, th, gap = 360, 450, 16
+    sheet = Image.new("RGB", (len(COMPARE) * (tw + gap) + gap, 2 * (th + gap + 30) + gap), "#cfc9bd")
+    d = ImageDraw.Draw(sheet)
+    for row, (folder, label) in enumerate(((a_dir, "A: anchored to the rule (default)"), (ASSETS, "B: scaled up, centred"))):
+        y = gap + row * (th + gap + 30)
+        d.text((gap, y), label, fill="#141414")
+        for i, slug in enumerate(COMPARE):
+            im = Image.open(os.path.join(folder, slug + ".png")).convert("RGB").resize((tw, th))
+            sheet.paste(im, (gap + i * (tw + gap), y + 22))
+    out = os.path.join(os.path.dirname(ASSETS), "studio-a-vs-b.png")
+    sheet.save(out)
+    print("wrote", os.path.relpath(out, ROOT))
 
 
 if __name__ == "__main__":

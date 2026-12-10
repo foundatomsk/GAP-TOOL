@@ -25,10 +25,12 @@
   [data-theme="night"] { --ink: #ede6d8; --paper: #121417; --accent: #7fe3c3; --muted: #8a8f96; }
 
   html, body { margin: 0; width: var(--w); height: var(--h); background: var(--paper); color: var(--ink); }
-  .post { position: relative; width: var(--w); height: var(--h); padding: var(--margin); box-sizing: border-box;
-          display: flex; flex-direction: column; justify-content: space-between; }
-  .label { font: 500 22px/1 var(--label); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
-  .hook { font: 700 96px/1.02 var(--display); letter-spacing: -.02em; margin: 0; max-width: 100%; }
+  .post { position: relative; width: var(--w); height: var(--h); padding: var(--margin) var(--margin) 214px; box-sizing: border-box;
+          display: flex; flex-direction: column; }
+  /* Composition A (design pass, 10 Dec 2026): hook at the top, the rest set up from the foot rule. */
+  .hook + * { margin-top: auto; }
+  .label { font: 500 22px/1 var(--label); letter-spacing: .08em; text-transform: uppercase; color: var(--ink); } /* ink: muted is large-text only (contrast.md) */
+  .hook { font: 700 104px/1 var(--display); letter-spacing: -.02em; margin: 36px 0 0; max-width: 100%; }
   .hook em { font-style: normal; color: var(--accent); }
   .figure { display: flex; gap: 24px; margin: 48px 0; }
   .figure .card { flex: 1; aspect-ratio: 1/1; display: flex; align-items: center; justify-content: center;
@@ -36,10 +38,10 @@
   .figure .bad { background: #d9d9d9; color: #b8b8b8; }
   .figure .good { background: var(--paper); color: var(--ink); outline: 3px solid var(--ink); outline-offset: -3px; }
   [data-theme="night"] .figure .good { background: #e9e2d4; color: #121417; }
-  .body { font: 400 34px/1.35 var(--text); margin: 0; max-width: 820px; }
-  .foot { display: flex; justify-content: space-between; align-items: flex-end; }
+  .body { font: 400 36px/1.32 var(--text); margin: 0; max-width: 820px; }
+  .foot { position: absolute; left: var(--margin); right: var(--margin); bottom: var(--margin); display: flex; justify-content: space-between; align-items: flex-end; }
   .foot .brand { font: 700 26px/1 var(--display); letter-spacing: -.01em; }
-  .foot .rule { position: absolute; left: var(--margin); right: var(--margin); bottom: calc(var(--margin) + 56px);
+  .rule { position: absolute; left: var(--margin); right: var(--margin); bottom: calc(var(--margin) + 56px);
                 height: 3px; background: var(--accent); }
 </style>
 </head>

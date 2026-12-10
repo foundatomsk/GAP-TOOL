@@ -25,7 +25,7 @@ Freeport has its own palette (`brands/freeport/house-codes.md`); the two are rel
 - Display: Helvetica Neue 700 (Helvetica, Arial fallback). Tight: letter-spacing −0.02em. Headlines sentence case.
 - Text: Georgia 400 (Times fallback). Body copy, long captions, deck paragraphs.
 - Labels: SF Mono 500 (Menlo, Consolas fallback), uppercase, letter-spacing 0.08em. Borrowed from direction D2 for process posts and anything that counts or measures.
-- Scale: 12 / 14 / 18 / 24 / 36 / 56 on screen; Instagram posts use 22 label / 32 body / 92 hook.
+- Scale: 12 / 14 / 18 / 24 / 36 / 56 on screen; Instagram posts use 22 label (ink) / 36 body / 104 hook (84 for long hooks, 132 when the hook is alone on the slide).
 - Licensed webfonts (Archivo for display, say) are a later decision; the system stack renders identically everywhere today.
 
 ## Voice
@@ -39,6 +39,7 @@ Freeport has its own palette (`brands/freeport/house-codes.md`); the two are rel
 - Grid: 8 pt. Margins: 1/12 of the short side (90 px on a 1080 post).
 - One accent per layout. Photography or illustration, not both.
 - Text sets left. Centring only for a single word or a mark.
+- Posts and stories: the hook at the top, everything else set up from the foot rule, so the frame is held at both ends (composition A, design pass 10 Dec 2026; route B kept in `samples/routes/`).
 - Logo never smaller than 24 px (mark) or 180 px (wordmark) on screen. Clear space: the height of the mark.
 - Rule under the content, above the footer, in the accent: the one fixed element on every post and page.
 

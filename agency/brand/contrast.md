@@ -38,13 +38,13 @@ print, which the templates already do. For small text use ink.
 The one-ink rule stands: these numbers decide only how large the red type is set
 and where the second colour is PAPER rather than red.
 
-## One thing to fix
+## Fixed: the pillar label
 
-The pillar label on the studio post template ("Teach · 01", the handle) is 22 px
-muted on paper: 4.0:1 at a size that is small text. It reads as decoration, but
-the cheap fix is ink at 22 px or muted at 28 px. Decision for Leo; the 25 queued
-studio posts regenerate with one command (`python3 tools/studio_posts.py`) once
-the template changes. The tape and night themes pass at the same sizes (muted on
+The pillar label on the studio post template ("Teach · 01", the handle) was 22 px
+muted on paper: 4.0:1 at a size that is small text. The design pass of 10 Dec 2026
+set it in ink at 22 px (16.1:1), the option that needs no layout change; the queued
+studio posts were regenerated (`python3 tools/studio_posts.py --render`). Muted at
+28 px is the other option if Leo prefers the quieter label. The tape and night themes pass at the same sizes (muted on
 tape paper 4.3:1, night 5.7:1).
 
 ## Checking a new pair
