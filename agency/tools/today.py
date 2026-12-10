@@ -90,7 +90,7 @@ def leads_due(today):
         if len(cells) < 6:
             continue
         name, status, nxt = cells[0], cells[3], cells[5]
-        if status in ("won", "lost", "parked") or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", nxt):
+        if status in ("won", "lost") or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", nxt):
             continue
         try:
             if date.fromisoformat(nxt) <= today:

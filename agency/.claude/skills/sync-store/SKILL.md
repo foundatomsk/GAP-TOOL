@@ -13,8 +13,9 @@ Modes: `diff` (default), `push` (after approval), `audit` (routine).
 
 ## Push
 Only after Leo approves the diff in this session (or `CLAUDE.md` clears it).
-1. `python3 tools/squarespace_sync.py push`.
-2. Record the result in `store/sync-log.md` (date, what changed).
+1. `python3 tools/squarespace_sync.py push`. New products land hidden unless the catalog says `live`.
+2. For every product the push created, Leo opens it in the browser and sets the Clothing & Footwear product tax code (no API field; `store/README.md`, Tax). Images and stock after the first create are also browser or first-run work until the tool carries them (`research/2026-12-10-squarespace-api.md`).
+3. Record the result in `store/sync-log.md` (date, what changed, which products still need the tax code).
 
 ## Audit
 0. `python3 tools/squarespace_sync.py lint` first: the catalog file on its own, no key needed.
