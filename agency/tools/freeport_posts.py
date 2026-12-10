@@ -148,6 +148,32 @@ def fig_stripe():
     return figure("\n".join(g), 900, y + 70, 360)
 
 
+def fig_bands(bands, note):
+    # a stripe order for Drop 002, as bands with their ratios: ink for the dark band, paper for the light
+    g = []
+    y = 20
+    for name, h, dark in bands:
+        if dark:
+            g.append(f'<rect x="120" y="{y}" width="660" height="{h}" fill="{RED}"/>')
+        g.append(fa.text(96, y + h / 2 + 7, name, 18, 500, fa.MONO, RED, "end", 2))
+        g.append(fa.text(804, y + h / 2 + 7, f"{h / 10:.1f}", 18, 500, fa.MONO, RED, "start", 1))
+        y += h
+    g.append(f'<rect x="120" y="20" width="660" height="{y - 20}" fill="none" stroke="{RED}" stroke-width="5"/>')
+    g.append(fa.text(450, y + 42, note, 19, 500, fa.MONO, RED, "middle", 2))
+    return figure("\n".join(g), 900, y + 70, 360)
+
+
+def fig_strap():
+    # cargo lashing strap: a webbing band with its stitch pattern, the zigzag box stitch at one end
+    g = [f'<rect x="120" y="60" width="660" height="110" fill="none" stroke="{RED}" stroke-width="6"/>']
+    for x in range(140, 760, 40):
+        g.append(f'<line x1="{x}" y1="60" x2="{x + 20}" y2="170" stroke="{RED}" stroke-width="3"/>')
+    g.append(f'<rect x="600" y="78" width="150" height="74" fill="none" stroke="{RED}" stroke-width="5"/>')
+    g.append(f'<path d="M600 78 L750 152 M750 78 L600 152" stroke="{RED}" stroke-width="5" fill="none"/>')
+    g.append(fa.text(450, 230, "WEBBING 50 MM · BOX-X STITCH AT THE ANCHOR", 19, 500, fa.MONO, RED, "middle", 2))
+    return figure("\n".join(g), 900, 270, 360)
+
+
 def fig_stamp():
     return figure(fa.stamp(450, 150, 640, 230, "PORT OF ENTRY · DROP 001", "FREEPORT", "NEW YORK · 40.7N 74.0W", RED, -4, 0.95),
                   900, 300, 300)
@@ -335,6 +361,36 @@ def posts():
         alt="A manifest on paper listing the four pieces of Drop 001 with blank left-of-run counts, headed Printed once.",
         caption="Printed once.\n\nTwo weeks in. The counts above are what is left of Drop 001, by piece; nothing is reprinted.\n\nLink in bio.",
         note="fill the Left / run counts from the store on 24 Feb before approval; regenerate with the numbers"))
+    # Drop 002, Bonded: four declarations for March, one reference each, no garment shown (hold: name, and Leo's yes to draw)
+    D2 = "Freeport · Declaration · Drop 002"
+    hold2 = "Drop 002 reference; hold until the name clears and Leo says yes to draw Drop 002 (brands/freeport/drop-002.md). Drop 002's ink is ledger blue: switch the figure once that palette is set"
+    P.append(dict(date="2027-03-04", slug="declaration-awning-stripe", beat="declaration", fmt="single", pages=[
+        page("Declaration: awning stripe", declaration(
+            [("Goods to declare", "Bodega awning stripe order"), ("Origin", "Jackson Heights, Queens"), ("Coordinates", "40.7N 73.9W"), ("Entered as", "Rib order, knitted, collar and cuff")],
+            "Awning stripe", "Wide, narrow, wide, read from the street. The order is the design; the awning stays on the shop.",
+            fig_bands([("LIGHT", 60, False), ("DARK", 40, True), ("LIGHT", 16, False), ("DARK", 40, True), ("LIGHT", 60, False)], "STRIPE ORDER, TOP TO BOTTOM · RATIOS, NOT INCHES")), eyebrow=D2)],
+        alt="A customs form on paper declaring a bodega awning stripe order from Jackson Heights, with a drawing of five bands, wide, narrow, narrow, narrow, wide, and their ratios in red ink.",
+        caption="Goods to declare: an awning, by its stripes.\n\nWide, narrow, wide, read from the street. Jackson Heights, 40.7N 73.9W. Entered as a rib order, knitted into a collar and a cuff, not printed.\n\nDrop 002 is Bonded. The list hears first; link in bio.", note=hold2))
+    P.append(dict(date="2027-03-11", slug="declaration-tube-sock", beat="declaration", fmt="single", pages=[
+        page("Declaration: tube sock", declaration(
+            [("Goods to declare", "Tube-sock top, three-band order"), ("Origin", "The Bronx, New York"), ("Coordinates", "40.8N 73.9W"), ("Entered as", "Cuff rib, knitted, three bands")],
+            "Tube sock", "Three bands at the top, the middle one wider. Forty years on every court. We took the order, not the sock.",
+            fig_bands([("LIGHT", 40, False), ("DARK", 26, True), ("LIGHT", 18, False), ("DARK", 44, True), ("LIGHT", 18, False), ("DARK", 26, True), ("LIGHT", 50, False)], "BAND ORDER, TOP TO BOTTOM · RATIOS, NOT INCHES")), eyebrow=D2)],
+        alt="A customs form on paper declaring a tube-sock three-band order from the Bronx, with a drawing of seven bands and their ratios in red ink.",
+        caption="Goods to declare: three bands at the top.\n\nThe tube sock's stripe order, the middle band wider. The Bronx, 40.8N 73.9W. Entered as a knitted cuff, not a sock.\n\nDrop 002 is Bonded. The list hears first; link in bio.", note=hold2))
+    P.append(dict(date="2027-03-18", slug="declaration-lashing-strap", beat="declaration", fmt="single", pages=[
+        page("Declaration: lashing strap", declaration(
+            [("Goods to declare", "Cargo lashing strap, stitch pattern"), ("Origin", "Rotterdam, Netherlands"), ("Coordinates", "51.9N 4.5E"), ("Entered as", "Placket and collar tipping, stitched")],
+            "Lashing strap", "The box-X stitch that holds a container to a deck. We took the stitch, not the strap. It arrives as tipping, not as cargo.", fig_strap(), small=True), eyebrow=D2)],
+        alt="A customs form on paper declaring a cargo lashing strap's stitch pattern from Rotterdam, with a drawing of a webbing band and its box-X anchor stitch in red ink.",
+        caption="Goods to declare: a stitch that holds a container.\n\nThe box-X on a lashing strap, Rotterdam, 51.9N 4.5E. Entered as the tipping on a placket and a collar, not as a strap.\n\nDrop 002 is Bonded. The list hears first; link in bio.", note=hold2))
+    P.append(dict(date="2027-03-25", slug="declaration-barrier-tape", beat="declaration", fmt="single", pages=[
+        page("Declaration: barrier tape", declaration(
+            [("Goods to declare", "Bonded-warehouse barrier tape, two bands"), ("Origin", "Newark, New Jersey"), ("Coordinates", "40.7N 74.2W"), ("Entered as", "Hem and cuff rib, two-band order")],
+            "Barrier tape", "Two bands, equal, repeated to the end of the roll. The tape says do not cross; the rib says the goods are held.",
+            fig_bands([("DARK", 36, True), ("LIGHT", 36, False), ("DARK", 36, True), ("LIGHT", 36, False), ("DARK", 36, True), ("LIGHT", 36, False)], "TWO-BAND ORDER · EQUAL · REPEATS TO THE END OF THE ROLL")), eyebrow=D2)],
+        alt="A customs form on paper declaring a bonded-warehouse barrier tape from Newark, with a drawing of six equal alternating bands in red ink.",
+        caption="Goods to declare: a tape that says do not cross.\n\nTwo equal bands, repeated to the end of the roll. Newark, 40.7N 74.2W. Entered as the rib at a hem and a cuff: the goods are held.\n\nDrop 002 is Bonded, May 2027. The list hears first; link in bio.", note=hold2))
     return P
 
 

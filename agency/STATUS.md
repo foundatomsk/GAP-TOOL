@@ -48,7 +48,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Instagram queue
 
-- 55 queue files (draft 55); by account: freeport 20, studio 35. All pass `tools/queue_check.py`.
+- 59 queue files (draft 59); by account: freeport 24, studio 35. All pass `tools/queue_check.py`.
 - Nothing publishes without Leo's approval per post (`status: approved`).
 
 | Date | Account | Pillar | Status | File |
@@ -91,6 +91,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Two March teach reels (one window, alt text) rendered and queued; previews and status refreshed
 - 2026-12-10 check.sh smoke-runs contrast, margin and the launch email (and fails if the sample email drifts); START-HERE points at the new sheets
 - 2026-12-10 Eight March studio posts queued and rendered (teach, process, work, studio, offer); previews refreshed
 - 2026-12-10 Freeport lookbook shell: eight pages from the catalog, photo slots named for the sample-day selects
@@ -98,4 +99,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 tools README: the launch email path spelled in full so the path check passes
 - 2026-12-10 client_email.py: the Launch Kit launch email from brand.yaml, 600 px table layout, sample rendered
 - 2026-12-10 Weekly review, status board and review packet refreshed for the end of the block
-- 2026-12-10 Backlog refilled: seven unblocked goals with a number each for the next sessions
