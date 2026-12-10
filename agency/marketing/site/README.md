@@ -9,3 +9,4 @@ for the public-name decision.
 | `studio-services.md` | the three scoped jobs, two voice routes | draft 01 |
 | `case-studies.md` | six case studies from the capabilities deck, in its words | draft 01; Leo confirms names, numbers and photos |
 | `gap-tool.md` | the Gap Tool page | draft 01; live only after the plug-in has run in Illustrator |
+| `about.md` | how the studio works, the AI part first; two voice routes | draft 01; Leo picks a route and the tee number |

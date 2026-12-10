@@ -39,7 +39,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: Customs Desk run of show written (`decks/drop-001-popup/run-of-show.md`: the day by the hour, the exchange at the desk, kit of 18 items, two people, four counts and what each decides) with the ledger's 74-port coordinate pages (`print/popup/ledger-ports.md`). Waits on the name, then a format and host from Leo.
+- **freeport**: 2026-12-10: Studio about page drafted (`marketing/site/about.md`, two routes, the AI part in the first line); the Freeport boilerplate's 'designed by a model, cleared by a person' now has a studio-side counterpart.
   (`brands/freeport/status.md`)
 
 ## Instagram queue
@@ -83,6 +83,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Customs Desk run of show, kit list and ledger coordinate pages
 - 2026-12-10 Calendar preview: the queue as month grids per account
 - 2026-12-10 today.py: the day's list in one screen
 - 2026-12-10 Two studio teach reels; rename tool covers reels and studio posts
@@ -90,4 +91,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Wholesale line sheet renamed apart from the production sheet; backlog refreshed
 - 2026-12-10 Store policies page draft and a line for the second press pitch
 - 2026-12-10 What-we-cut post: name the held tee and the unconfirmed name accurately
-- 2026-12-10 Five February studio posts; the January Gap Tool reel gets a stand-in video

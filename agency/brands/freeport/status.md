@@ -28,3 +28,4 @@
 - 2026-12-10: `tools/today.py` prints the day's list (routine, posts due, leads due, production steps this week, blockers); wired into CLAUDE.md and the routines.
 - 2026-12-10: `tools/calendar_preview.py` draws the queue as month grids per account (`marketing/instagram/calendar.png`); Freeport's February reads three posts a week until the drop, then two.
 - 2026-12-10: Customs Desk run of show written (`decks/drop-001-popup/run-of-show.md`: the day by the hour, the exchange at the desk, kit of 18 items, two people, four counts and what each decides) with the ledger's 74-port coordinate pages (`print/popup/ledger-ports.md`). Waits on the name, then a format and host from Leo.
+- 2026-12-10: Studio about page drafted (`marketing/site/about.md`, two routes, the AI part in the first line); the Freeport boilerplate's 'designed by a model, cleared by a person' now has a studio-side counterpart.
