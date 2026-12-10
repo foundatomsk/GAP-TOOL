@@ -15,7 +15,7 @@ promoted or dropped.
 - ~~2026-12-10: **Gap Tool landing copy and install page**~~ drafted 10 Dec (`marketing/site/gap-tool.md`) on the studio site, from the sell sheet. Number: one page.
 - ~~2026-12-10: **Second tee-data read**~~ done 10 Dec (`research/2026-12-10-tee-data-2.md`): price by placement, back prints, long sleeves, for the Drop 002 brief. Number: one
   table, from the CSV already in `research/data/`.
-- 2026-12-10: **A pop-up concept for Freeport Drop 001 launch day** (a weekend table, one thing to do: stamp your own
+- ~~2026-12-10: **A pop-up concept for Freeport Drop 001 launch day**~~ drafted 10 Dec (`brands/freeport/decks/drop-001-popup/`, Customs Desk) (a weekend table, one thing to do: stamp your own
   declaration), in the studio's pop-up format. Number: one four-slide concept.
 
 ## Blocked on Leo

@@ -1,0 +1,71 @@
+# A pop-up concept for Drop 001 launch day, in the studio's pop-up format (why, idea, space, visit, the thing to do,
+# what they leave with, formats, next). Internal draft; nothing is booked. Name through tools/rename_label.py.
+title: Freeport · Customs Desk
+theme: freeport
+label: Freeport · Drop 001 · Customs Desk · pop-up concept · draft
+footer: FREEPORT
+footer_right: Declared in New York
+slides:
+  - type: cover
+    title: Customs Desk
+    subtitle: A one-table pop-up for Drop 001 launch day · Thursday 11 February 2027 · concept, draft 01
+
+  - type: statement
+    headline: Why a desk and not a shop
+    body: Drop 001 is a label about paperwork. The launch should feel like arriving somewhere, not like a sale. One table, one officer, one stamp. People queue for stamps.
+
+  - type: statement
+    headline: The idea
+    body: You declare one thing you are wearing that came from somewhere else. The officer writes it on a card with its port and coordinates, stamps it red, and you keep the card. Then you can buy the tee that declares ours.
+
+  - type: three
+    headline: The space
+    cols:
+      - label: The desk
+        text: A folding table, paper-covered, with a brass rail sign reading DECLARATIONS. Two rubber stamps, a ledger, a pot of red ink, a stack of cards.
+      - label: The rail
+        text: One garment rail behind the desk with twelve pieces, three per style, hung by piece number. A hand-drawn manifest beside it lists what is left.
+      - label: The wall
+        text: The twelve-inch declaration form from 001-03, printed at two metres on paper, taped up. The only graphic in the room.
+
+  - type: bullets
+    headline: The visit, in order
+    items:
+      - "Approach: the officer asks what you are wearing that came from elsewhere"
+      - "Declare: one item, its origin; the officer looks up the coordinates in the ledger and writes the card"
+      - "Stamp: red, tilted four degrees, dated"
+      - "Buy or not: the rail is right there; the card is yours either way"
+    body: Ninety seconds a person. Forty people an hour at one desk.
+
+  - type: statement
+    headline: The one thing to do
+    body: Fill a declaration. The card is the souvenir and the receipt, and it is the same form as the back of the tee, so everyone who leaves is carrying the drop's graphic.
+
+  - type: three
+    headline: What people leave with
+    cols:
+      - label: Everyone
+        text: A stamped declaration card with their own item on it, in a glassine bag.
+      - label: Buyers
+        text: The piece in a paper bag stamped BONDED, with the printed declaration label inside the neck.
+      - label: Us
+        text: A ledger of two hundred declared objects with origins, which is next season's research.
+
+  - type: table
+    headline: Three formats, one kit
+    head: [Format, Where, Cost line]
+    rows:
+      - ["A table at a market", "a Saturday market stall, one day", "stall fee, cards, ink, one person"]
+      - ["A window", "a borrowed shop window for the weekend, desk inside the door", "a favour, cards, ink, two people"]
+      - ["Inside a stockist", "the desk at a stockist on drop day, the rail is theirs", "cards, ink, one person; sales theirs"]
+    body: The kit is the same in all three; the desk fits in a cab.
+
+  - type: note
+    headline: Before anything is booked
+    stamp: Not booked
+    body: The name must clear first; the desk sign, the stamp and the cards all carry it. Fire safety and permits are the host's. Nothing here is a cost estimate.
+
+  - type: next
+    headline: Next
+    action: Pick a format and a host; the agency drafts the cards, the ledger and the two-metre form the same week.
+    date: Decide by 15 January 2027

@@ -18,6 +18,7 @@ brands/                   the studio's own labels (Freeport): brief, codes, drop
 pipeline/                 leads, outreach templates, follow-up cadence
 marketing/instagram/      content pillars, post queue, published log
 marketing/campaigns/      promotions and launches
+marketing/site/           copy for the site pages, pasted into Squarespace after approval
 store/                    product catalog (source of truth for Squarespace)
 research/                 dated briefs, ideation, competitor and trend notes
 decks/                    proposals and pitch decks

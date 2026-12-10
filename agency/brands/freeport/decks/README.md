@@ -6,5 +6,7 @@
 
 | `drop-001-stockist/deck.html` / `.pdf` | stockist and press preview deck: working-name note, house codes, the four cleared pieces, the line, market position, calendar, draft terms. 16:9, 13 slides, freeport theme. | `python3 tools/freeport_deck.py --pdf` (edit the script; `deck.yaml` is generated) |
 
+| `drop-001-popup/deck.html` / `.pdf` | Customs Desk: a one-table pop-up concept for launch day in the studio's pop-up format (why, idea, space, visit, the thing to do, what they leave with, formats, next). 10 slides. | `python3 tools/deck_build.py brands/freeport/decks/drop-001-popup/deck.yaml --pdf` |
+
 Wholesale prices and minimums in the sheet and the deck are placeholders (50% of retail, 12 units) until Leo sets them.
 Nothing is sent to a stockist or printer without Leo's approval.
