@@ -9,7 +9,7 @@ Freeport's drop-week stories are in `brands/freeport/assets/stories/`. `stories.
 
 Publishing goes through `tools/instagram_publish.py` (Meta Graph API, Business or
 Creator account linked to a Facebook Page). The image must be at a public URL at
-publish time. Stories cannot be posted by API.
+publish time. Stories cannot be posted by API. Getting the token, the user ID and a host for the images: `credentials.md`.
 
 ## Queue file template
 

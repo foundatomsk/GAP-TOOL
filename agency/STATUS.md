@@ -16,7 +16,7 @@ Generated 2026-12-10 by `tools/status_report.py`. Do not edit; change the source
 4. The public name (High Tide Studios or Hitai Studio) and whether both offer lists stand; then the site copy's headers.
 5. Wholesale share, minimum, payment terms and consignment yes or no for the stockist sheet (norms in `research/2026-12-10-wholesale-terms.md`: keystone would put the four pieces at $31 to $75; trial orders about $500 or six units a style; first orders usually prepaid).
 6. Clear a first batch of leads (13 vetted; prep blocks ready) so the first-touch drafts can be written.
-7. Credentials through the secure form: Instagram token and user ID, Squarespace API key. Never in chat.
+7. Credentials through the secure form: Instagram token and user ID (the steps and the image host choice are in `marketing/instagram/credentials.md`), Squarespace API key. Never in chat.
 8. Certificate renewal on hightidestudios.com; then the drop-list page.
 9. Customs Desk: a format and a host (hosts and fees in `research/2026-12-10-popup-hosts.md`), by 15 January.
 10. Studio: wordmark draft 01, the about-page route, the one tee number for the site, client-name and photo permission for the feed, the Instagram bio (three options in `marketing/instagram/profile.md`).
@@ -89,6 +89,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Open items and two decisions from today's work
 - 2026-12-10 Calendar preview marks hand-posted story frames
 - 2026-12-10 Margin calculator for the quotes; START-HERE page for Leo; weekly routine starts from the scaffold
 - 2026-12-10 Freeport sample-day sheet; client how-to-use note in the template
@@ -96,4 +97,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Weekly review scaffold reads the numbers from the files and carries the open list
 - 2026-12-10 Prose check for outward copy runs in check.sh
 - 2026-12-10 Shipping brief folded into policies, store README, drop day and the weekly review
-- 2026-12-10 Client skill; Studio Monthly and store set-up sheets in the client template
