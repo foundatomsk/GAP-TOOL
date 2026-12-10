@@ -105,7 +105,7 @@ a typo you noticed, agree terms or pay anyone, or contact someone in
 ## Where things go
 
 - A new lead: a row in `pipeline/leads.md`; its first-touch block in `pipeline/first-touch-prep.md`; the day-4 sample frame from `python3 tools/lead_mock.py "Name" --render`.
-- A new client: `python3 tools/new_client.py "Name"` (copies `clients/_template/`: intake questions, brief, status, the five client emails, handoff checklist, the Studio Monthly and store set-up sheets, `brand.yaml` for the one-page guide via `tools/brand_guide.py --client` and the three post templates via `tools/client_templates.py --client`).
+- A new client: `python3 tools/new_client.py "Name"` (copies `clients/_template/`: intake questions, brief, status, the five client emails, handoff checklist, the Studio Monthly and store set-up sheets, `brand.yaml` for the one-page guide via `tools/brand_guide.py --client`, the three post templates via `tools/client_templates.py --client` and the launch email via `tools/client_email.py --client`).
 - A post idea: a file in `marketing/instagram/queue/` using the template.
 - A research finding: a dated file in `research/`.
 - A decision or lesson: `goals/decisions.md`, one line each, dated.

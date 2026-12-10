@@ -55,6 +55,10 @@ Setup once credentials exist:
 
 `python3 tools/client_templates.py --client <slug> --render`: the three Instagram post templates a Brand Sprint hands over (hook, photo, list) at 1080 x 1350, in the client's palette and type from `clients/<slug>/brand.yaml`, written to `clients/<slug>/deliverables/templates/`. The client edits the text in the HTML and re-renders with `render_asset.js`.
 
+## client_email.py
+
+`python3 tools/client_email.py --client <slug> --render`: the launch email a Launch Kit hands over, 600 px wide, table layout with inline styles so mail clients render it, in the client's palette and type from `clients/<slug>/brand.yaml`. Three subject lines and the preheader sit in a comment at the top; every bracket is for the client to replace; the footer carries the unsubscribe link and the postal-address line the law asks for. Writes `deliverables/launch-email.html` and a PNG preview. Nothing is sent.
+
 ## brand_guide.py
 
 `python3 tools/brand_guide.py` writes `brand/guide.html` and `guide.pdf`: the studio's brand on one letter page (name, palette swatches, type samples, voice, layout rules, marks). `--client <slug>` builds a client's Brand Sprint guide from `clients/<slug>/brand.yaml` (template copied in by `new_client.py`) and the marks in `clients/<slug>/assets/`, into `clients/<slug>/deliverables/`; the page does not change. Sample: `--client _sample-marlow-bakes`.

@@ -21,7 +21,8 @@ Input: a lead that said yes, or a client name and the package they asked about. 
      `python3 tools/brand_guide.py --client <slug>` and `python3 tools/client_templates.py --client <slug> --render`.
      Two routes for the first look (email 3), one recommended and why.
    - Launch Kit: Brand Sprint plus `store-setup.md`; products as drafts through `/sync-store` on the client's
-     own account; twelve posts with `/post` into the client's queue folder; the launch email as `.md`.
+     own account; twelve posts with `/post` into the client's queue folder; the launch email from
+     `python3 tools/client_email.py --client <slug> --render` (brackets filled, copy as `.md` beside it).
    - Studio Monthly: `monthly.md` each month; `/post` for the twelve; four reel covers and four store graphics; the
      monthly review note.
    - Deck: `/deck`.
