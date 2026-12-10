@@ -4,7 +4,7 @@
     python3 tools/reels.py            # write the HTML sources
     python3 tools/reels.py --render   # also render MP4 + 1080 x 1920 cover and write queue files
 
-Four reels today, six seconds each, 1080 x 1920, silent (Leo adds sound in the
+Ten reels (the four below, then one typeface, six pieces, contrast, three photos, one window, alt text), six seconds each, 1080 x 1920, silent (Leo adds sound in the
 app if he wants it; the API publishes the file as is):
 
   freeport  "The stamp lands"   the declaration form fills in, the stamp drops,
@@ -303,6 +303,50 @@ def studio_three_photos():
 </div></body></html>"""
 
 
+def studio_one_window():
+    # nine product squares lit from nine rooms (orange, blue, green casts) settle to one window: one tone, one shadow
+    tiles = "".join(f'<div class="t t{i}"><i></i></div>' for i in range(9))
+    casts = ["#e9c9a2", "#c9d6e6", "#cfe0c7", "#e6d2c0", "#d8d8d8", "#c4cfe0", "#e3cbb0", "#d0dccc", "#e0c7c7"]
+    tile_css = "".join(f".t{i}{{animation:cast{i} 6s both}}@keyframes cast{i}{{0%,25%{{background:{c}}}70%,100%{{background:#f4efe6}}}}" for i, c in enumerate(casts))
+    return f"""<!doctype html><html><head><meta charset="utf-8"><style>{STUDIO_CSS.format(W=W, H=H)}
+.grid{{position:absolute;left:90px;top:540px;width:660px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}}
+.t{{aspect-ratio:1;position:relative;border:2px solid #d9d2c4}}
+.t i{{position:absolute;left:30%;top:28%;width:40%;height:44%;background:#141414;border-radius:6px;animation:shadow 6s both}}
+{tile_css}
+@keyframes shadow{{0%,25%{{box-shadow:18px -12px 0 #0003}}70%,100%{{box-shadow:10px 14px 0 #0002}}}}
+.meter{{position:absolute;left:90px;top:1230px;font:500 24px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}}
+.meter i{{font-style:normal;color:var(--accent);animation:ratio 6s step-end both}}
+</style></head><body><div class="post">
+<div class="label">Teach · 29</div>
+<div class="hook">Shoot everything<br>in one <em>window</em>.</div>
+<div class="grid">{tiles}</div>
+<div class="meter">Nine rooms, nine casts. One window, one shop.</div>
+<div class="cap">Same window, same hour, lamps off, one sheet of paper under it all.<b>One rule a week · for small shops</b></div>
+<div class="foot"><span><b>High Tide Studios</b></span><span>New York</span></div>
+</div></body></html>"""
+
+
+def studio_alt_text():
+    # a line of hashtags fades; a sentence types itself in, as the alt text a reader hears
+    sentence = "A red customs stamp on a white tee, chest, printed at actual size."
+    return f"""<!doctype html><html><head><meta charset="utf-8"><style>{STUDIO_CSS.format(W=W, H=H)}
+.card{{position:absolute;left:90px;top:600px;width:900px;height:560px;border:4px solid var(--ink);padding:50px;box-sizing:border-box;background:#fff}}
+.tags{{font:500 36px/1.5 var(--mono);color:#a6a39c;animation:tags 6s both}}
+.alt{{margin-top:40px;font:400 52px/1.3 Georgia,'Times New Roman',serif;color:var(--ink);white-space:normal;overflow:hidden;max-height:0;animation:alt 6s both}}
+.alt::after{{content:"";display:inline-block;width:6px;height:52px;background:var(--accent);vertical-align:-8px;margin-left:6px}}
+@keyframes tags{{0%,25%{{opacity:1}}45%,100%{{opacity:.18}}}}
+@keyframes alt{{0%,35%{{max-height:0}}85%,100%{{max-height:300px}}}}
+.meter{{position:absolute;left:90px;top:1230px;font:500 24px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}}
+</style></head><body><div class="post">
+<div class="label">Teach · 25</div>
+<div class="hook">Alt text is a<br><em>sentence</em>.</div>
+<div class="card"><div class="tags">#tee #red #cotton #newyork #drop #streetwear #design</div><div class="alt">{sentence}</div></div>
+<div class="meter">Read aloud by a screen reader. Read by search.</div>
+<div class="cap">Say what is in the picture, six words or more, no hashtags, no “image of”.<b>One rule a week · for small shops</b></div>
+<div class="foot"><span><b>High Tide Studios</b></span><span>New York</span></div>
+</div></body></html>"""
+
+
 REELS = [
     dict(account="freeport", slug="2027-02-06-freeport-bonded-the-stamp-lands", pillar="bonded",
          out_dir=os.path.join(ROOT, "brands", "freeport", "assets", "reels"), name="the-stamp-lands", html=label_stamp_lands,
@@ -352,6 +396,18 @@ REELS = [
          hashtags="#smallbusinessdesign #productphotography #ecommerce #designtips #shoplocal",
          caption="Every product page needs three photos.\n\nThe object alone on paper, straight on. The object in a hand for scale. The detail that costs the money. Under three, the buyer has a question; over three is a choice.\n\nTag a shop that nails it.",
          note="Studio reel 04, the motion version of the 22 Jan teach post; drawn placeholders, not photos."),
+    dict(account="studio", slug="2027-03-19-teach-one-window-reel", pillar="teach",
+         out_dir=os.path.join(ROOT, "marketing", "instagram", "assets"), name="2027-03-19-teach-one-window-reel", html=studio_one_window,
+         alt="Nine small product squares, each tinted by a different room light with a different shadow, settle to the same warm tone and the same soft shadow under the words Shoot everything in one window.",
+         hashtags="#smallbusinessdesign #productphotography #ecommerce #designtips #shoplocal",
+         caption="Shoot everything in one window.\n\nSame window, same hour, lamps off, one sheet of paper under it all. Nine photos from one window look like a shop; nine from nine rooms look like a sale.\n\nThe cheapest brand rule there is. Save it.",
+         note="Studio reel 06, the motion version of the 10 Mar teach post; drawn squares, not photos."),
+    dict(account="studio", slug="2027-03-26-teach-alt-text-reel", pillar="teach",
+         out_dir=os.path.join(ROOT, "marketing", "instagram", "assets"), name="2027-03-26-teach-alt-text-reel", html=studio_alt_text,
+         alt="A line of hashtags fades to grey while a sentence appears below it on a white card: A red customs stamp on a white tee, chest, printed at actual size.",
+         hashtags="#smallbusinessdesign #accessibility #alttext #designtips #shoplocal",
+         caption="Alt text is a sentence.\n\nSay what is in the picture for someone who cannot see it: six words or more, no hashtags, no “image of”. Screen readers read it aloud; search reads it too.\n\nPaste yours below and we will rewrite it.",
+         note="Studio reel 07, the motion version of the 1 Mar teach post."),
 ]
 
 
