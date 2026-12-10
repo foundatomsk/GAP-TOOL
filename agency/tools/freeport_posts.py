@@ -370,7 +370,7 @@ def posts():
     for i, (img, cap, sub, (det, dlabel)) in enumerate(cleared):
         pages.append(page("Cleared: " + cap, full_slide(mock(img), cap, sub, (prev(det), dlabel)), "", "", ""))
     P.append(dict(date="2027-02-11", slug="cleared-drop-001", beat="cleared", fmt="carousel", time="11:00", pages=pages,
-        alt="The word Cleared on paper, then each piece of Drop 001 flat: white tees with red prints, a heather long sleeve with a sleeve manifest, a black hoodie with a red Bonded stamp.",
+        alt="The word Cleared on paper, then each piece of Drop 001 flat: white tees with red prints, a heather long sleeve with a sleeve manifest, a black hoodie with a red Bonded stamp, each with a framed close-up of its print.",
         caption="Cleared.\n\nDrop 001, Port of Entry. Six pieces, one ink, printed in New York. Every reference on every piece is on the label, with where it came from.\n\nShop open. Link in bio."))
 
     # ---- after the drop: three sell-through posts (stock numbers are placeholders for Leo to fill)
