@@ -19,7 +19,7 @@ Generated 2026-12-10 by `tools/status_report.py`. Do not edit; change the source
 7. Credentials through the secure form: Instagram token and user ID, Squarespace API key. Never in chat.
 8. Certificate renewal on hightidestudios.com; then the drop-list page.
 9. Customs Desk: a format and a host (hosts and fees in `research/2026-12-10-popup-hosts.md`), by 15 January.
-10. Studio: wordmark draft 01, the about-page route, the one tee number for the site, client-name and photo permission for the feed.
+10. Studio: wordmark draft 01, the about-page route, the one tee number for the site, client-name and photo permission for the feed, the Instagram bio (three options in `marketing/instagram/profile.md`).
 11. Freeport: the AI-content label rule per post (renders yes, typographic no), carrier and return-label cost for the policies page, Drop 002 yes to draw.
 12. Tax: apply for the Certificate of Authority (free, at least 20 days before the first sale) and name an accountant to confirm `research/2026-12-10-sales-tax.md`; packaging: kraft or white mailers, a box for the hoodie.
 
@@ -89,6 +89,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Drop-day online run sheet, drop-week replies, packaging rows on the quote comparison
 - 2026-12-10 Freeport packaging kit and spec; sales-tax brief folded into store, policies, run of show
 - 2026-12-10 Tools: clear pyflakes nits; stockist deck terms note lives in the generator
 - 2026-12-10 Freeport folder index; routine reminds of hand-posted stories
@@ -96,4 +97,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Stories schedule, listed by today.py
 - 2026-12-10 Wholesale order form: one page beside the line sheet
 - 2026-12-10 Quarter goals: lead measures name what is now ready
-- 2026-12-10 Weekly review W50 rewritten for both blocks; packet regenerated

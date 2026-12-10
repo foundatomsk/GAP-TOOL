@@ -32,3 +32,5 @@ One idea, two or three sentences at most.
 
 One ask.
 ```
+
+Profile: `profile.md` (name, bio options, highlights) and `assets/profile/` (avatar, highlight covers) from `tools/studio_profile.py`.
