@@ -23,6 +23,10 @@ Setup once credentials exist:
 
 `python3 tools/freeport_stories.py --render` writes six 1080 x 1920 story frames to `brands/freeport/assets/stories/` (seven days, declaration, three days, tomorrow, today, declared). Stories cannot be posted by API, so they are files for Leo's phone; the top 250 px and bottom 300 px stay clear for the story UI, and a dashed box marks where the countdown or link sticker goes in the app. Reuses the post CSS and the stamp.
 
+## brand_guide.py
+
+`python3 tools/brand_guide.py` writes `brand/guide.html` and `guide.pdf`: the studio's brand on one letter page (name, palette swatches, type samples, voice, layout rules, marks). Copy its `FACTS` and `LOGO` for a client's Brand Sprint guide; the page does not change.
+
 ## studio_stories.py
 
 `python3 tools/studio_stories.py --render` writes six 1080 x 1920 launch-week story frames to `marketing/instagram/assets/stories/` (hello, how a job runs, two routes, ask us, the folder, three jobs), for hand posting from 6 January 2027. Same safe zones and sticker boxes as the Freeport set.

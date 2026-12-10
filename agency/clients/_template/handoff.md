@@ -3,7 +3,7 @@
 Checked off before the final invoice. Everything in `deliverables/` with the source file next to each export.
 
 - [ ] Wordmark: SVG, PNG on light and dark, one-colour version
-- [ ] Palette and type: `guide.pdf` (one page) with hex values and font names and where to get them
+- [ ] Palette and type: `guide.pdf` (one page) with hex values and font names and where to get them; built with `tools/brand_guide.py` from the client's facts
 - [ ] Post templates: HTML or SVG sources plus one rendered example each, at the sizes in `brand/sizes.md`
 - [ ] Store: products pushed as drafts, image template, the client's own login on their own account (we hold no credentials after handoff)
 - [ ] Copy: site and launch email as `.md`, final

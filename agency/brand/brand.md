@@ -44,6 +44,7 @@ Freeport has its own palette (`brands/freeport/house-codes.md`); the two are rel
 
 ## Files
 - `post-template.html`: Instagram feed post, three themes; the paper theme is the brand. `tools/studio_posts.py` builds posts from it.
+- `guide.pdf`: this file as one letter page, built by `python3 tools/brand_guide.py`; the template for the one-page guide a Brand Sprint hands over.
 - `logo.svg`, `logo-mark.svg`, `palette.css`.
 - `samples/`: the same post in three directions, kept for the record.
 - Deck template: `decks/template.html` (built by `/deck`).
