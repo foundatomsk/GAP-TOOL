@@ -10,3 +10,4 @@
 - 2026-12-10: Runner names pre-screened from search excerpts (`research/2026-12-10-freeport-runner-names.md`): Port of Entry first, Declared second, Bonded dropped as a label name. Store catalog linted (`store/audit-2026-12.md`): six drafts, no problems, 001-02 has no image by design. Ball: Leo (book the lawyer's search with that order).
 - 2026-12-10: Stockist candidates listed (`stockists.md`: Extra Butter, Third of June, ESSX), none approached. Ball: Leo.
 - 2026-12-10: Press kit drafted (`press/`: release, fact sheet, image list, three pitch notes). Holds until the name clears; Leo picks outlets. Ball: Leo.
+- 2026-12-10: Production plan written backwards from 11 Feb (`production.md`): name by 19 Dec, quotes by 8 Jan, samples 22 Jan, strike-offs 27 Jan, run 1 Feb, stock 8 Feb. Open items table refreshed. Ball: Leo (lawyer booking is the critical path).

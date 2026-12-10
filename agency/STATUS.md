@@ -39,7 +39,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: Press kit drafted (`press/`: release, fact sheet, image list, three pitch notes). Holds until the name clears; Leo picks outlets. Ball: Leo.
+- **freeport**: 2026-12-10: Production plan written backwards from 11 Feb (`production.md`): name by 19 Dec, quotes by 8 Jan, samples 22 Jan, strike-offs 27 Jan, run 1 Feb, stock 8 Feb. Open items table refreshed. Ball: Leo (lawyer booking is the critical path).
   (`brands/freeport/status.md`)
 
 ## Instagram queue
@@ -79,11 +79,11 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Approval packet: one PDF of everything waiting on Leo, with thumbnails
+- 2026-12-10 Label rename tool (tested end to end on a copy), Freeport press kit drafts, one post wording fix
 - 2026-12-10 Drop-list form spec for the Freeport site; brand-side first-touch template
 - 2026-12-10 Brand-side lead list for the deck's audience, Freeport stockist candidates, goal lead measures updated
 - 2026-12-10 Studio feed: Work posts from real case studies, samples labelled, Gap Tool claims softened
 - 2026-12-10 Gap Tool sell sheet and a studio capabilities deck in the editorial theme
 - 2026-12-10 Runner-name pre-screen, store catalog lint and the December store audit
 - 2026-12-10 Deck builder themes (studio, editorial, freeport), grid and note slides; Freeport stockist and press deck
-- 2026-12-10 Status board: STATUS.md generated from the folder by tools/status_report.py
-- 2026-12-10 Research: tee dataset worked from the dashboard rows; the studio's own capabilities deck
