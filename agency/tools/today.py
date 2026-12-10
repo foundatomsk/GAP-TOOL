@@ -58,6 +58,20 @@ def stories_due(today, days=1):
     return out
 
 
+def token_expiry(today, days=10):
+    """The Instagram token expiry written in marketing/instagram/credentials.md, if within `days` (or past)."""
+    path = os.path.join(ROOT, "marketing", "instagram", "credentials.md")
+    if not os.path.exists(path):
+        return None
+    for ln in open(path, encoding="utf-8"):
+        m = re.search(r"expires:\s*(\d{4}-\d{2}-\d{2})", ln)
+        if m:
+            exp = date.fromisoformat(m.group(1))
+            if exp - today <= timedelta(days=days):
+                return exp
+    return None
+
+
 def leads_due(today):
     out = []
     path = os.path.join(ROOT, "pipeline", "leads.md")
@@ -149,6 +163,9 @@ def main():
             print("\n".join(f"- {d}: {step}" for d, step in sorted(P)) + "\n")
     print("## Blockers")
     b = sr.blockers()
+    exp = token_expiry(today)
+    if exp:
+        b = [f"Instagram token {'expired' if exp < today else 'expires'} {exp.isoformat()}: refresh it (marketing/instagram/credentials.md)"] + list(b)
     print("\n".join(f"- {x[:140]}" for x in b) if b else "- none")
     print("\nThen: run the routine, write the status line, `python3 tools/status_report.py`.")
 

@@ -45,6 +45,6 @@ until Instagram has fetched it (minutes). Reels need the MP4 and the cover both 
 
 ## Written here when done
 
-- Token generated: _(date)_ · expires: _(date)_ · refreshed: _(date)_
-- Hosting chosen: _(which)_ · base URL: _(not the files, only where)_
-- First dry run passed: _(date)_
+- Token generated: [date] · expires: [date] · refreshed: [date]
+- Hosting chosen: [which] · base URL: [where, not the files]
+- First dry run passed: [date]
