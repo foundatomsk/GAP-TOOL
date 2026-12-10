@@ -260,6 +260,14 @@ def posts():
             body("A model drafts. A person decides what leaves, and signs it. The list is short because the rules are old."))],
         alt="The words What the model is not allowed to do, then four rules: no renders as photos, no pictures of people, no unlicensed marks, no typos.",
         caption="What the model is not allowed to do.\n\nPass a render off as a photograph. Make a picture of a person. Ship another company's mark without a legal path. Post anything with a typo we noticed.\n\nA person decides what leaves and signs it. Ask what else is on the list."))
+    # 24 Studio: what the drop taught, two weeks on (counts filled from the store on 24 Feb; story 09 points here)
+    P.append(dict(date="2027-02-25", slug="studio-what-a-drop-teaches", pillar="studio", fmt="single",
+        pages=[page("Studio · 24", hook("What a drop <em>teaches</em>.") +
+            '<ul class="list"><li><b>01</b>What sold: [piece], [n] of [n] by [date].</li><li><b>02</b>What the label did: [n] people read it back to us.</li><li><b>03</b>What we would change: [one line].</li></ul>' +
+            body("Two weeks after our own label's first drop. A model counted, a person checked. The same three questions we ask after a client's launch."))],
+        alt="The words What a drop teaches, then three numbered lines: what sold, what the label did, what we would change, with the counts left blank until the day.",
+        caption="What a drop teaches.\n\nTwo weeks after our own label's first drop: what sold, what the label did, what we would change. [Three lines with the counts, filled on 24 February.]\n\nA model counted, a person checked. The same three questions we ask after a client's launch.",
+        note="counts in brackets are filled from the store on 24 Feb; uses the Freeport name only if the name has cleared\n"))
 
     return P
 
