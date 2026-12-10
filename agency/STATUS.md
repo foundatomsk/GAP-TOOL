@@ -10,22 +10,25 @@ Generated 2026-12-10 by `tools/status_report.py`. Do not edit; change the source
 
 ## Waiting on Leo
 
-1. The name. A live FREEPORT class 25 registration showed up (Academy, Ltd.). Book the lawyer's search with runners Port of Entry, Declared, Bonded. Nothing posts until this clears.
-2. Yes/no per piece for 001-03 to 001-06 (then fonts outlined, separations exported, three printer quotes).
-3. Legal path for 001-01 and 001-02 (recommendation: house-mark variant for 001 and revisit later).
-4. Wordmark draft 01 for the studio: confirm or redirect.
-5. Wholesale price and minimums for the line sheet.
-6. Certificate renewal on hightidestudios.com (still expired on 10 Dec).
-7. Credentials, when ready: Instagram (Meta token, IG user ID) and Squarespace API key, through the secure form, never chat.
-8. A first batch of leads to clear for outreach, or a yes to the agency proposing ten.
+1. The name: book the lawyer's search (pack in `brands/freeport/legal/`, runners Port of Entry, Declared, Bonded). Everything with the name waits.
+2. Yes / no per piece for 001-03 to 001-06; then the quote pack goes to three printers and three label makers (`brands/freeport/quotes/`).
+3. Legal path for 001-01 and 001-02 (recommendation: the house-mark variant now, the originals later or never).
+4. The public name (High Tide Studios or Hitai Studio) and whether both offer lists stand; then the site copy's headers.
+5. Wholesale share, minimum and payment terms for the stockist sheet (norms in `research/2026-12-10-wholesale-terms.md` once written).
+6. Clear a first batch of leads (13 vetted; prep blocks ready) so the first-touch drafts can be written.
+7. Credentials through the secure form: Instagram token and user ID, Squarespace API key. Never in chat.
+8. Certificate renewal on hightidestudios.com; then the drop-list page.
+9. Customs Desk: a format and a host (hosts and fees in `research/2026-12-10-popup-hosts.md`), by 15 January.
+10. Studio: wordmark draft 01, the about-page route, the one tee number for the site, client-name and photo permission for the feed.
+11. Freeport: the AI-content label rule per post (renders yes, typographic no), carrier and return-label cost for the policies page, Drop 002 yes to draw.
 
 From `goals/weekly/2026-W50.md`.
 
 ## This week's targets
 
-1. Name decision taken and the rename, if any, run through the generators (one edit).
-2. Drop list sign-up form specified and built on the site once the certificate is renewed; the run-up posts all point to it.
-3. Ten leads researched and written to `pipeline/leads.md` for Leo to clear, with one mock post each.
+1. Name decision taken and the rename, if any, run through the generators (Leo decides, agency runs; by Tuesday 23 December).
+2. Quote pack sent to three printers and three label makers once the pieces are cleared (Leo sends, agency compares; by 8 January at the latest).
+3. First batch of leads cleared and twelve first-touch drafts in Gmail (Leo clears, agency drafts; the week of 5 January).
 
 ## Goals (current quarter)
 
@@ -84,6 +87,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Status board shows the newest decisions, not the oldest
 - 2026-12-10 new_client.py; post skill and designer agent name the previews and stories
 - 2026-12-10 Pop-up hosts brief folded into the Customs Desk plan
 - 2026-12-10 Studio queue to 24 posts: the not-allowed list and the one-typeface reel
@@ -91,4 +95,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Stockist email draft; check.sh smoke-runs the day list, calendar and rename
 - 2026-12-10 Press outlet list by angle with evidence and a proposed order
 - 2026-12-10 Research index and the agency README map brought up to date
-- 2026-12-10 Queue check warns on a gap over a week; today.py gains --week
