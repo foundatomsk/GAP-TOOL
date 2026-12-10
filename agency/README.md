@@ -9,20 +9,23 @@ folder's contents to the repository root and nothing else changes.
 
 ```
 STATUS.md                 generated one-page board: blockers, waiting on Leo, goals, queue, pipeline
+                          (python3 tools/today.py prints the day's list; --week the week ahead)
 CLAUDE.md                 standing brief: who we are, voice, rules, approval boundaries
 ROUTINES.md               the scheduled jobs and the prompts they run
 goals/                    quarterly goals, weekly reviews, approval packets for Leo
-brand/                    identity: palette, type, voice, templates
-clients/                  one folder per client: brief, status, deliverables
-brands/                   the studio's own labels (Freeport): brief, codes, drops, artwork
-pipeline/                 leads, outreach templates, follow-up cadence
-marketing/instagram/      content pillars, post queue, published log
+brand/                    identity: palette, type, voice, templates, the one-page guide
+clients/                  one folder per client: intake, brief, status, emails, handoff; a filled sample
+brands/                   the studio's own labels (Freeport): brief, codes, drops, spec, print, artwork,
+                          stories, press kit, legal pack, quote pack, production plan
+pipeline/                 leads, first-touch prep per lead, outreach templates, follow-up cadence
+marketing/instagram/      content pillars, post queue, published log, grid and calendar previews, stories
 marketing/campaigns/      promotions and launches
 marketing/site/           copy for the site pages, pasted into Squarespace after approval
 store/                    product catalog (source of truth for Squarespace)
 research/                 dated briefs, ideation, competitor and trend notes
-decks/                    proposals and pitch decks
-tools/                    scripts: publish, sync, render
+decks/                    proposals, case studies and sell sheets, built from deck.yaml specs
+tools/                    scripts: the day's list, status board, queue check, publish, sync, render,
+                          artwork, posts, reels, stories, decks, PDFs, rename (tools/README.md lists them)
 .claude/skills/           department playbooks (/post, /outreach, /deck, ...)
 .claude/agents/           staff roles (researcher, copywriter, designer, account manager)
 ```
