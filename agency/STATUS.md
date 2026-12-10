@@ -91,6 +91,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Drop 002 declarations carry the stripe spec's millimetre orders; thin bands unlabelled
 - 2026-12-10 Close of the block: weekly review, status board and review packet refreshed
 - 2026-12-10 Routines: the check gate before the weekly review, the re-tag diff, package re-time, palette change and sample day
 - 2026-12-10 check.sh requires every tool to be in tools/README.md; status lines for Freeport and the sample client
@@ -98,4 +99,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Two March teach reels (one window, alt text) rendered and queued; previews and status refreshed
 - 2026-12-10 check.sh smoke-runs contrast, margin and the launch email (and fails if the sample email drifts); START-HERE points at the new sheets
 - 2026-12-10 Eight March studio posts queued and rendered (teach, process, work, studio, offer); previews refreshed
-- 2026-12-10 Freeport lookbook shell: eight pages from the catalog, photo slots named for the sample-day selects

@@ -42,7 +42,7 @@ promoted or dropped.
 - ~~2026-12-10: **Launch email template**~~ built 10 Dec (`tools/client_email.py`, sample in `clients/_sample-marlow-bakes/deliverables/`). Number: one template, one sample render.
 - 2026-12-10: **Pillar label contrast fix**: the 22 px muted label on the post template (`brand/contrast.md`); needs Leo's pick (ink at 22 px or muted at 28 px), then one regenerate. Number: 25 posts regenerated, grid preview re-rendered.
 - 2026-12-10: **Gap Tool plug-in: first real build** against the Illustrator SDK on a Mac with Xcode (`plugin/BUILDING.md`); the stub check passes but no binary exists. Number: one `.aip` that loads. Needs Leo's machine (Remote Control) or a CI runner with the SDK.
-- 2026-12-10: **A mock post per cleared lead**, once Leo clears a batch (W50 target 3): one image each in the lead's own words, labelled as a sample. Number: one per cleared lead. The placeholder frame is one command (`tools/lead_mock.py`, two rendered in `pipeline/mocks/`); the bespoke day-4 mock is the real work.
+- 2026-12-10: **A mock post per cleared lead**, once Leo clears a batch (W50 target 3): one image each in the lead's own words, labelled as a sample. Number: one per cleared lead. The placeholder frame is one command (`tools/lead_mock.py`; all twelve rendered in `pipeline/mocks/`, Monshe held at verify); the bespoke day-4 mock is the real work.
 
 ## Blocked on Leo
 - 2026-12-10: Outreach first touches for the 19 cleared leads (needs the batch cleared): 10 Gmail drafts a week.

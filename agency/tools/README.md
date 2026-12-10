@@ -25,7 +25,7 @@ Setup once credentials exist:
 
 ## lead_mock.py
 
-`python3 tools/lead_mock.py "Lead name" --render` draws a labelled SAMPLE frame (1080 x 1350) from the lead's block in `pipeline/first-touch-prep.md` into `pipeline/mocks/`: subject as the hook, idea and gap as the body, the day-4 asset named in a well, a red band that says it is a sample. The placeholder `/outreach` attaches on day 4 until the bespoke mock replaces it. `--list` shows the leads with a block.
+`python3 tools/lead_mock.py "Lead name" --render` draws a labelled SAMPLE frame (1080 x 1350) from the lead's block in `pipeline/first-touch-prep.md` into `pipeline/mocks/` (twelve rendered, one per prep block): subject as the hook, idea and gap as the body, the day-4 asset named in a well, a red band that says it is a sample. The placeholder `/outreach` attaches on day 4 until the bespoke mock replaces it. `--list` shows the leads with a block.
 
 ## new_client.py
 
