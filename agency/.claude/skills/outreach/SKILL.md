@@ -21,7 +21,7 @@ Before a row is put to Leo to clear. Research only; nobody is contacted.
 
 ## First
 1. Spend the equivalent of 10 minutes on the lead: their site, their last 9 posts, their products.
-2. Write the first-touch email from `pipeline/outreach-templates.md`. Under 120 words.
+2. Write the first-touch email from `pipeline/outreach-templates.md`, starting from the lead's block in `pipeline/first-touch-prep.md` if it has one (subject, specific thing, idea, checks). Under 120 words.
 3. Create it as a Gmail draft. Update the row: status `contacted` once Leo sends it, `Last touch`, `Next` = +4 days.
 
 ## Follow-up
