@@ -288,10 +288,10 @@ def posts():
         caption="Last two bonded.\n\nA manifest down the left sleeve, shoulder to cuff. A five-inch stamp on fourteen-ounce fleece. The quiet piece and the long one.\n\nThe list hears first. Link in bio."))
 
     P.append(dict(date="2027-02-08", slug="manifest-thursday", beat="manifest", fmt="single",
-        pages=[page("Manifest: Thursday", manifest_page("Thursday, 11:00.", "Port of entry opens " + DROP_DAY + ". Six pieces, one ink, every reference declared.",
+        pages=[page("Manifest: Thursday", manifest_page("Thursday, 11:00.", "Drop 001 opens " + DROP_DAY + ". Six pieces, one ink, every reference declared.",
             "Set an alarm or join the list.", "Manifest · drop 001 · 11 Feb 2027", table=False, extra=fig_stamp()), "Held until cleared", "Freeport · Manifest · Drop 001")],
         alt="A page on paper headed Thursday 11:00 with the drop time and a large red FREEPORT customs stamp.",
-        caption="Thursday, 11:00.\n\nPort of entry opens 11 February, 11:00 New York. Six pieces, one ink, every reference declared on the label.\n\nSet an alarm or join the list. Link in bio."))
+        caption="Thursday, 11:00.\n\nDrop 001 opens 11 February, 11:00 New York. Six pieces, one ink, every reference declared on the label.\n\nSet an alarm or join the list. Link in bio."))
 
     P.append(dict(date="2027-02-10", slug="manifest-tomorrow", beat="manifest", fmt="single",
         pages=[page("Manifest: tomorrow", manifest_page("Tomorrow.", "11:00 New York. The list gets the link at 10:00.",

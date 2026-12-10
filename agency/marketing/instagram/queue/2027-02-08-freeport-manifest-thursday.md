@@ -12,6 +12,6 @@ hashtags: #freeport #newyork #streetwear #declaration #portofentry
 ---
 Thursday, 11:00.
 
-Port of entry opens 11 February, 11:00 New York. Six pieces, one ink, every reference declared on the label.
+Drop 001 opens 11 February, 11:00 New York. Six pieces, one ink, every reference declared on the label.
 
 Set an alarm or join the list. Link in bio.

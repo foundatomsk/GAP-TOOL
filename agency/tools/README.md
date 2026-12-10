@@ -46,3 +46,7 @@ The studio's first 13 Instagram posts (ideation section 5) as draft queue files 
 ## squarespace_sync.py
 
 `diff`, `push` (after approval) and `audit` talk to the Squarespace Commerce API and need `SQUARESPACE_API_KEY`. `lint` checks `store/catalog.yaml` on its own (fields, statuses, prices, image files, variant SKUs, legal holds) and exits 1 on a problem; run it before every diff and in the monthly audit.
+
+## rename_label.py
+
+`python3 tools/rename_label.py --to "New Name"` shows what a label rename touches; `--apply` does it (every name, the `brands/freeport/` folder, queue file names, account, hashtag, catalog), `--regenerate` then rebuilds artwork, posts, campaign kit, stockist deck, queue check and the status board. History (`research/`, weekly reviews, decisions) is left as written. Tested end to end in a scratch copy on 10 Dec 2026 with "Port of Entry".

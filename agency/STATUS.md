@@ -5,7 +5,7 @@ Generated 2026-12-10 by `tools/status_report.py`. Do not edit; change the source
 ## Blockers
 
 - hightidestudios.com serves an expired certificate (ZeroSSL, 10 Sep to 9 Dec 2026). Confirmed still expired 10 Dec 2026. Leo renews; then read the site and fold its voice into this brief.
-- Freeport name: a search excerpt shows a live USPTO class 25 registration FREEPORT (reg. 5237222, Academy, Ltd., 2017). Lawyer to confirm in TSDR and search the runners; pre-screen says Port of Entry first, Declared second, drop Bonded (see `research/2026-12-10-freeport-runner-names.md`). Nothing printed or posted with the name until cleared.
+- Freeport name: a search excerpt shows a live USPTO class 25 registration FREEPORT (reg. 5237222, Academy, Ltd., 2017). Lawyer to confirm in TSDR and search the runners; pre-screen says Port of Entry first, Declared second, drop Bonded (see `research/2026-12-10-freeport-runner-names.md`). Nothing printed or posted with the name until cleared. A rename is `python3 tools/rename_label.py --to "New Name" --apply --regenerate`.
 - Freeport 001-01 and 001-02 use other companies' marks and a lyric: legal path to be chosen (see `brands/freeport/open-items.md`).
 
 ## Waiting on Leo
@@ -39,7 +39,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: Stockist candidates listed (`stockists.md`: Extra Butter, Third of June, ESSX), none approached. Ball: Leo.
+- **freeport**: 2026-12-10: Press kit drafted (`press/`: release, fact sheet, image list, three pitch notes). Holds until the name clears; Leo picks outlets. Ball: Leo.
   (`brands/freeport/status.md`)
 
 ## Instagram queue
@@ -79,11 +79,11 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Drop-list form spec for the Freeport site; brand-side first-touch template
+- 2026-12-10 Brand-side lead list for the deck's audience, Freeport stockist candidates, goal lead measures updated
 - 2026-12-10 Studio feed: Work posts from real case studies, samples labelled, Gap Tool claims softened
 - 2026-12-10 Gap Tool sell sheet and a studio capabilities deck in the editorial theme
 - 2026-12-10 Runner-name pre-screen, store catalog lint and the December store audit
 - 2026-12-10 Deck builder themes (studio, editorial, freeport), grid and note slides; Freeport stockist and press deck
 - 2026-12-10 Status board: STATUS.md generated from the folder by tools/status_report.py
 - 2026-12-10 Research: tee dataset worked from the dashboard rows; the studio's own capabilities deck
-- 2026-12-10 Freeport Drop 001 campaign kit: avatar, highlight covers, holding page, OG image, launch email
-- 2026-12-10 Research: first streetwear scan and ten unvetted lead candidates
