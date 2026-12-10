@@ -23,7 +23,9 @@ One page on how to run the studio from this folder. The model reads `CLAUDE.md`;
 | the Instagram plan | `marketing/instagram/calendar.png`, `grid-studio.png`, `grid-freeport.png` |
 | Freeport, everything | `brands/freeport/README.md` |
 | a client job | `clients/<name>/status.md` |
-| the price list and the rules | `CLAUDE.md` |
+| the price list and the rules | `CLAUDE.md`; hours and rate per package in `goals/package-hours.md` |
+| which colour may sit on which | `brand/contrast.md` |
+| what Drop 001 looks like on paper | `brands/freeport/decks/lookbook.pdf` (photo slots fill after sample day) |
 | the research behind a number | `research/README.md` |
 
 ## Commands you might type yourself
@@ -32,6 +34,7 @@ python3 tools/today.py              # what is due today
 python3 tools/status_report.py      # rebuild STATUS.md
 sh ../check.sh agency               # every check (queue, catalog, prose, tools)
 python3 tools/new_client.py "Name"  # open a client folder
+python3 tools/path_check.py         # every path named in the Markdown exists
 ```
 
 ## When the name clears

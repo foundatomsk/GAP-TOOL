@@ -40,7 +40,9 @@ if want agency && [ -d agency ]; then
     (cd agency && python3 tools/status_report.py --print >/dev/null)
     echo "== agency: day list, calendar and rename dry run"
     (cd agency && python3 tools/today.py >/dev/null && python3 tools/today.py --week >/dev/null \
-        && python3 tools/calendar_preview.py --text >/dev/null && python3 tools/rename_label.py --to "Smoke Test" >/dev/null && python3 tools/weekly_scaffold.py >/dev/null)
+        && python3 tools/calendar_preview.py --text >/dev/null && python3 tools/rename_label.py --to "Smoke Test" >/dev/null && python3 tools/weekly_scaffold.py >/dev/null \
+        && python3 tools/contrast.py --table >/dev/null && python3 tools/freeport_margin.py 001-03=14.80 --label 1.10 --pack 1.60 >/dev/null \
+        && python3 tools/client_email.py --client _sample-marlow-bakes >/dev/null && git -C . diff --quiet -- clients/_sample-marlow-bakes/deliverables/launch-email.html)
     echo "== agency: deck specs parse"
     (cd agency && python3 - <<'PY'
 import glob, sys, yaml
