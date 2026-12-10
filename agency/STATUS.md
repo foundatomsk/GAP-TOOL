@@ -19,9 +19,10 @@ Generated 2026-12-10 by `tools/status_report.py`. Do not edit; change the source
 7. Credentials through the secure form: Instagram token and user ID (the steps and the image host choice are in `marketing/instagram/credentials.md`), Squarespace API key. Never in chat. With the key: confirm the Products API path on the developer site from your browser (`research/2026-12-10-squarespace-api.md`).
 8. Certificate renewal on hightidestudios.com; then the drop-list page.
 9. Customs Desk: a format and a host (hosts and fees in `research/2026-12-10-popup-hosts.md`), by 15 January.
-10. Studio: wordmark draft 01, the about-page route, the one tee number for the site, client-name and photo permission for the feed, the Instagram bio (three options in `marketing/instagram/profile.md`), the pillar-label contrast fix (ink at 22 px or muted at 28 px, `brand/contrast.md`).
+10. Studio: wordmark draft 01, the about-page route, the one tee number for the site, client-name and photo permission for the feed, the Instagram bio (three options in `marketing/instagram/profile.md`), the pillar-label contrast fix as applied in the design pass (ink at 22 px; muted at 28 px is the alternative, `brand/contrast.md`).
 11. Freeport: the AI-content label rule per post (renders yes, typographic no), carrier and return-label cost for the policies page (the shipping brief's default is USPS Ground Advantage through a label service, pay-on-use return labels), Drop 002 yes to draw.
 12. Tax: apply for the Certificate of Authority (free, at least 20 days before the first sale) and name an accountant to confirm `research/2026-12-10-sales-tax.md`; packaging: kraft or white mailers, a box for the hoodie.
+13. Design pass: route A or B per Drop 001 piece (board `brands/freeport/assets/routes/garments-a-vs-b.png`; recommended B for the 001-03 back, the 001-04 back and the 001-05 chest), the black colourways (`brands/freeport/assets/routes/colourways.png`), the carousel covers (A recommended), and whether 001-01b stays black. All in `brand/samples/routes/README.md`.
 
 From `goals/weekly/2026-W50.md`.
 
@@ -43,7 +44,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: Lookbook shell built (`decks/lookbook.pdf`, eight pages; photo slots fill from `assets/photos/` after sample day, `python3 tools/freeport_lookbook.py`). Four Drop 002 declaration posts queued for March (awning stripe, tube sock, lashing strap, barrier tape), held on the name and the yes to draw. Waiting on Leo: the same list as `STATUS.md`. Next: sample day 22 Jan, then rebuild the lookbook.
+- **freeport**: 2026-12-10: Route B garments drawn (`print/route-b/`, board `assets/routes/garments-a-vs-b.png`): 001-03 stub and large form, 001-04 drawing sheet, 001-05 data plate, 001-06 seal and back stamp, B labels with the new references. Mockups now at true size, chest and sleeve prints on the wearer's left. Waiting on Leo: A or B per piece (recommendation: B for 001-03 back, 001-04 back, 001-05 chest; A for the rest), then the yes to sample.
   (`brands/freeport/status.md`)
 
 ## Instagram queue
@@ -82,20 +83,20 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Latest decisions
 
-- 2026-12-10: The commit is gated on the check's exit code (`if [ $rc -eq 0 ]`), not run after it: one commit went in with a failing path check because `git add` followed the echo.
-- 2026-12-10: A package must clear $60 an hour on the estimated hours (`goals/package-hours.md`); re-time after each real job. Studio Monthly fails on the first estimate and waits on Leo.
-- 2026-12-10: Muted (#7a756d) on paper is 4.0:1, so muted is a large-text colour only (28 px and up on a post, 12 pt in print); small text is ink. Measured in `brand/contrast.md`; the 22 px pillar label on the post template is the one place that breaks it, fix owed to Leo.
-- 2026-12-10: A product is visible on the store only when the catalog says `live`; `draft` and `retired` both stay hidden on push and on diff. The first review of the sync tool found it would have flipped every draft visible.
+- 2026-12-10: Cleared carousel slides pair the true-size garment with a framed close-up of its print, placed on the viewer's left so it never covers the left-chest hit.
+- 2026-12-10: The woven declaration label redrawn: goods numbered with a count in the header, coordinates in a right-aligned ledger column, the sign-off and care lines pinned to the foot like the bottom of a form (it was top-heavy with a quarter of the label empty).
+- 2026-12-10: Second colourways rendered for every piece, both routes (`brands/freeport/assets/routes/colourways.png`). Red on black is 3.0:1: route A's 001-03 back form does not read on the black tee and route B's does; the 001-05 chest hits vanish on black. Recommendation to Leo: route B back for 001-03 if black stays, and a larger chest hit or heather only for 001-05.
+- 2026-12-10: Composition A carried into the studio stories (content stops above the sticker box, hook 124 px) and the client post templates a Brand Sprint hands over (labels in ink, since a client's muted may fail as small text). The ten reels are hand-positioned animations and keep their layouts for now.
 
 All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
-- 2026-12-10 Open items: Drop 002 widths by eye and the ink switch; quarter lead measure for the lookbook
-- 2026-12-10 Sizes table and the client how-to-use sheet cover the launch email
-- 2026-12-10 A day-4 sample frame rendered for every prepped lead (twelve in pipeline/mocks)
-- 2026-12-10 Drop 002 declarations carry the stripe spec's millimetre orders; thin bands unlabelled
-- 2026-12-10 Close of the block: weekly review, status board and review packet refreshed
-- 2026-12-10 Routines: the check gate before the weekly review, the re-tag diff, package re-time, palette change and sample day
-- 2026-12-10 check.sh requires every tool to be in tools/README.md; status lines for Freeport and the sample client
-- 2026-12-10 Four Drop 002 declaration posts for March (awning stripe, tube sock, lashing strap, barrier tape), held on the name and the yes to draw
+- 2026-12-10 Cleared carousel alt text names the close-ups
+- 2026-12-10 Cleared slides: a framed close-up of each print beside the true-size garment
+- 2026-12-10 Woven declaration label redrawn as a ledger: numbered goods, coordinate column, sign-off at the foot; Freeport outputs regenerated
+- 2026-12-10 Freeport colourways: every piece in its second colour, both routes, one board; red-on-black legibility flagged
+- 2026-12-10 Studio stories and client post templates take composition A
+- 2026-12-10 001-01b house stack re-heaped so every mark reads
+- 2026-12-10 Freeport garments: route B drawn for every Drop 001 piece beside A, with labels and a board; mockups at true size and on the wearer's left
+- 2026-12-10 Freeport posts and stories fill the frame; stamp lands on the figure; carousel covers show the goods (route B kept); transparent previews
