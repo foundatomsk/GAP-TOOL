@@ -79,11 +79,16 @@ def main():
     if not token or not ig_user:
         sys.exit("META_ACCESS_TOKEN and IG_USER_ID must be set")
 
+    # Meta's AI-content disclosure (changelog 2026): label posts whose artwork a model made.
+    # Freeport posts say "Designed by a model" on the image, so the label goes on by default there.
+    ai = meta.get("ai_generated", "true" if meta.get("account") == "freeport" else "false").lower() == "true"
+    extra = {"is_ai_generated": "true"} if ai else {}
+
     if fmt == "single":
-        c = api("POST", f"{ig_user}/media", {"image_url": urls[0], "caption": caption, "alt_text": meta.get("alt", "")}, token)
+        c = api("POST", f"{ig_user}/media", {"image_url": urls[0], "caption": caption, "alt_text": meta.get("alt", ""), **extra}, token)
         container = c["id"]
     elif fmt == "reel":
-        c = api("POST", f"{ig_user}/media", {"media_type": "REELS", "video_url": urls[0], "caption": caption}, token)
+        c = api("POST", f"{ig_user}/media", {"media_type": "REELS", "video_url": urls[0], "caption": caption, **extra}, token)
         container = c["id"]
         wait_ready(container, token, timeout=600)
     elif fmt == "carousel":
@@ -91,7 +96,7 @@ def main():
         for u in urls:
             child = api("POST", f"{ig_user}/media", {"image_url": u, "is_carousel_item": "true"}, token)
             children.append(child["id"])
-        c = api("POST", f"{ig_user}/media", {"media_type": "CAROUSEL", "children": ",".join(children), "caption": caption}, token)
+        c = api("POST", f"{ig_user}/media", {"media_type": "CAROUSEL", "children": ",".join(children), "caption": caption, **extra}, token)
         container = c["id"]
     else:
         sys.exit(f"unknown format {fmt}")

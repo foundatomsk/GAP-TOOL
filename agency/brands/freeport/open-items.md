@@ -14,3 +14,6 @@
 3. **Clear it.** A lyric licence through the publisher is realistic. Licences from Old Navy and Dior are not.
 
 Nothing else in Drop 001 uses anyone's mark; the stud grid is drawn in the brand's own proportions for that reason.
+
+## Added 10 Dec: name conflict
+Search excerpt: FREEPORT, class 25, reg. 5237222, Academy, Ltd., live since 2017. Needs a lawyer's TSDR check and a search on two runner names before the January run-up. Details and runners in `research/2026-12-10-freeport-name-and-calendar.md`.

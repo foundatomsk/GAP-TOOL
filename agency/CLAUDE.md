@@ -83,7 +83,7 @@ a typo you noticed, agree terms or pay anyone, or contact someone in
 ## Known blockers (clear these, then delete the line)
 
 - hightidestudios.com serves an expired certificate (ZeroSSL, 10 Sep to 9 Dec 2026). Confirmed still expired 10 Dec 2026. Leo renews; then read the site and fold its voice into this brief.
-- Freeport name: USPTO class 25 search by a lawyer before anything is printed with it.
+- Freeport name: a search excerpt shows a live USPTO class 25 registration FREEPORT (reg. 5237222, Academy, Ltd., 2017). Lawyer to confirm in TSDR and search two runner names (see `research/2026-12-10-freeport-name-and-calendar.md`). Nothing printed or posted with the name until cleared.
 - Freeport 001-01 and 001-02 use other companies' marks and a lyric: legal path to be chosen (see `brands/freeport/open-items.md`).
 
 ## Where things go
