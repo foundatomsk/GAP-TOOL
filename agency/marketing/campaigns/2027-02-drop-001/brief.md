@@ -24,7 +24,7 @@ Secondary: press and two stockists that do not run their own label (see `researc
 No discount. The list gets the link an hour early. Runs printed once.
 
 ## Channels and assets
-- Instagram: 14 queued posts; avatar `assets/avatar.png`; highlight covers `assets/highlight-*.png`; bio in `brands/freeport/copy/boilerplate.md`; six drop-week stories in `brands/freeport/assets/stories/` (posted by hand: 4, 8, 10, 11 and 12 Feb; the countdown and link stickers are added in the app).
+- Instagram: 14 queued posts; avatar `assets/avatar.png`; highlight covers `assets/highlight-*.png`; bio in `brands/freeport/copy/boilerplate.md`; six drop-week stories in `brands/freeport/assets/stories/` (posted by hand per `marketing/instagram/stories.md`: 4, 6, 8, 10, 11 and 12 Feb; the countdown and link stickers are added in the app).
 - Site: holding page `assets/holding-page.html` (Squarespace code block + Newsletter Block); OG image `assets/og.png`.
 - Email: `assets/launch-email.html` with `assets/email-header.png`; sent from Squarespace Email Campaigns or whatever Leo uses; the unsubscribe token is the platform's.
 - Store: products and images in `store/catalog.yaml`; line sheet for stockists in `brands/freeport/decks/`.

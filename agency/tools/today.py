@@ -6,6 +6,7 @@
     python3 tools/today.py --week       # the next seven days of posts and production steps
 
 Reads the Instagram queue (posts due today and tomorrow, and their status),
+the stories schedule (marketing/instagram/stories.md, posted by hand),
 pipeline/leads.md (rows whose Next is today or earlier, by status),
 brands/freeport/production.md (calendar steps due this week), the routines
 table (which routine runs today), and the blockers in CLAUDE.md. Prints only;
@@ -41,6 +42,19 @@ def queue_due(today, days=1):
             continue
         if today <= d <= today + timedelta(days=days):
             out.append((d, meta.get("time", ""), meta.get("account", ""), meta.get("status", ""), os.path.basename(f)))
+    return out
+
+
+def stories_due(today, days=1):
+    """Rows of marketing/instagram/stories.md dated today..today+days: (date, account, frame, sticker)."""
+    path = os.path.join(ROOT, "marketing", "instagram", "stories.md")
+    out = []
+    if not os.path.exists(path):
+        return out
+    for ln in open(path, encoding="utf-8"):
+        m = re.match(r"\|\s*(\d{4}-\d{2}-\d{2})\s*\|\s*([^|]+?)\s*\|\s*([^|]+?)\s*\|\s*([^|]*?)\s*\|", ln)
+        if m and today <= date.fromisoformat(m.group(1)) <= today + timedelta(days=days):
+            out.append((m.group(1), m.group(2), m.group(3), m.group(4)))
     return out
 
 
@@ -90,6 +104,8 @@ def week(today):
     print("## Posts")
     q = queue_due(today, 7)
     print("\n".join(f"- {d} {t} @{acct} [{status}] {name}" for d, t, acct, status, name in q) if q else "- none")
+    for d, acct, frame, sticker in stories_due(today, 7):
+        print(f"- {d} @{acct} story {frame} by hand (sticker: {sticker or 'none'})")
     print()
     labels = [os.path.basename(p) for p in sorted(glob.glob(os.path.join(ROOT, "brands", "*"))) if os.path.isdir(p)]
     for lab in labels:
@@ -118,6 +134,8 @@ def main():
             print(f"- {d} {t} @{acct} [{status}] {name}{flag}")
     else:
         print("- none")
+    for d, acct, frame, sticker in stories_due(today):
+        print(f"- {d} @{acct} story {frame} by hand (sticker: {sticker or 'none'})")
     print()
     L = leads_due(today)
     print("## Leads with a next action due")

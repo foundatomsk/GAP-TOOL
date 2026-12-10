@@ -42,7 +42,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: Wholesale order form built beside the line sheet (`decks/wholesale-order-form.pdf`: size grid per colourway, ship window, cancel date, terms blank, two signatures).
+- **freeport**: 2026-12-10: Stories schedule written (`marketing/instagram/stories.md`, twelve rows); today.py lists the frames due with their sticker.
   (`brands/freeport/status.md`)
 
 ## Instagram queue
@@ -88,6 +88,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Wholesale order form: one page beside the line sheet
 - 2026-12-10 Quarter goals: lead measures name what is now ready
 - 2026-12-10 Weekly review W50 rewritten for both blocks; packet regenerated
 - 2026-12-10 Status board shows the newest decisions, not the oldest
@@ -95,4 +96,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Pop-up hosts brief folded into the Customs Desk plan
 - 2026-12-10 Studio queue to 24 posts: the not-allowed list and the one-typeface reel
 - 2026-12-10 Gap Tool demo GIF for the site page; ai_generated field documented and checked
-- 2026-12-10 Stockist email draft; check.sh smoke-runs the day list, calendar and rename

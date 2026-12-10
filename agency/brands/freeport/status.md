@@ -44,3 +44,4 @@
 - 2026-12-10: Pop-up hosts researched (`research/2026-12-10-popup-hosts.md`): Grand Bazaar Sundays at $85 a space, Artists & Fleas Williamsburg at $600 a weekend, windows from about $567 a day, Certificate of Authority 20 days ahead; folded into the run of show. All from excerpts; re-read live before any fee.
 - 2026-12-10: `tools/new_client.py` opens a client folder from the template; designer agent and post skill now name the previews and the stories.
 - 2026-12-10: Wholesale order form built beside the line sheet (`decks/wholesale-order-form.pdf`: size grid per colourway, ship window, cancel date, terms blank, two signatures).
+- 2026-12-10: Stories schedule written (`marketing/instagram/stories.md`, twelve rows); today.py lists the frames due with their sticker.
