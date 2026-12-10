@@ -89,7 +89,7 @@ Checks every file in `marketing/instagram/queue/` against the house rules (field
 
 ## render_reel.js and reels.py
 
-`node tools/render_reel.js in.html out.mp4 [seconds] [fps]` seeks every CSS animation on a page frame by frame and encodes an H.264 MP4 (1080 x 1920) plus a `-cover.png`; deterministic, no screen recording. `python3 tools/reels.py --render` writes the seven reel sources (Freeport "The stamp lands", "The ledger" and "Six pieces"; studio "Drag the space", "One edge", "Contrast" and "Three photos"), renders them and writes their queue files (`format: reel`, `video:` field for the publisher).
+`node tools/render_reel.js in.html out.mp4 [seconds] [fps]` seeks every CSS animation on a page frame by frame and encodes an H.264 MP4 (1080 x 1920) plus a `-cover.png`; deterministic, no screen recording. `python3 tools/reels.py --render` writes the ten reel sources (Freeport "The stamp lands", "The ledger" and "Six pieces"; studio "Drag the space", "One edge", "Contrast", "Three photos", "One typeface", "One window" and "Alt text"), renders them and writes their queue files (`format: reel`, `video:` field for the publisher).
 
 ## grid_preview.py
 
@@ -97,7 +97,7 @@ Checks every file in `marketing/instagram/queue/` against the house rules (field
 
 ## freeport_artwork.py and freeport_posts.py
 
-Freeport Drop 001 generators: print files, previews and flat mockups (`freeport_artwork.py --render`), then the Instagram run-up queue and slides (`freeport_posts.py --render`). Edit the scripts, not their outputs.
+Freeport Drop 001 generators: print files, previews and flat mockups (`freeport_artwork.py --render`), then the Instagram run-up queue and slides (`freeport_posts.py --render`; the four March posts declare Drop 002 references and hold on Leo's yes to draw). Edit the scripts, not their outputs.
 
 ## studio_posts.py
 

@@ -8,3 +8,4 @@ Newest first. One line per update: date, what happened, what is next, who has th
 - 2027-01-11: Kickoff (email 2 sent by Leo); photos and wordmark file received; approver is the owner. Next: two routes by 13 Jan. Ball: agency.
 - 2027-01-06: Scope and quote sent (email 1); signed 8 Jan; start invoice paid. Next: kickoff 11 Jan. Ball: agency.
 - 2026-12-10: Intake call (invented). Next: brief and quote. Ball: agency.
+- 2026-12-10: Launch email template generated (`deliverables/launch-email.html`, from `tools/client_email.py`); brackets to fill in the invented job's week 2. Ball: agency.

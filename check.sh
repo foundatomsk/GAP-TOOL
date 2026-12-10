@@ -32,6 +32,8 @@ if want agency && [ -d agency ]; then
     (cd agency && python3 tools/queue_check.py)
     echo "== agency: outward prose (hype words, exclamation marks, doubled words, placeholders)"
     (cd agency && python3 tools/prose_check.py)
+    echo "== agency: every tool is in tools/README.md"
+    (cd agency && for f in tools/*.py tools/*.js; do n=$(basename "$f"); grep -q "$n" tools/README.md || { echo "  $n is not in tools/README.md"; exit 1; }; done)
     echo "== agency: paths named in Markdown exist"
     (cd agency && python3 tools/path_check.py)
     echo "== agency: store catalog"
