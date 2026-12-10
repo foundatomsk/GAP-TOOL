@@ -89,6 +89,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Fix eight tool defects from review: production dates with a year, store visibility only when live, bad-file and bad-date guards, rename protect, scaffold row, trailing-space check
 - 2026-12-10 Packaging contact sheet: labels on two lines
 - 2026-12-10 Packaging kit contact sheet at the top of the spec
 - 2026-12-10 Quarter goals: lead measures carry today's additions
@@ -96,4 +97,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Site contact page copy, draft 01
 - 2026-12-10 Freeport folder index covers the new sheets; photo folders ready for sample day
 - 2026-12-10 Weekly review and packet refreshed for the block's later work
-- 2026-12-10 today.py warns when the Instagram token is about to expire; credentials page uses house brackets

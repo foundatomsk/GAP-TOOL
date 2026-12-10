@@ -76,6 +76,17 @@ def frames():
     f.append(("06-three-jobs", frame("Three jobs · 06", sp.hook("Drop graphic. Capsule. Pop-up.", small=True)
              + '<ol class="steps"><li><b>01</b>One to three graphics for a tee or hoodie, print-ready, with placement and ink.</li><li><b>02</b>A small collection that looks like one thing, plus the pictures that launch it.</li><li><b>03</b>A weekend shop or a booth, with one thing for people to do.</li></ol>',
              "Link sticker here · the services page")))
+    # Drop week, February: the studio account points at its own label (the rules it sells, tested on itself).
+    f.append(("07-our-label", frame("Our label · 07", sp.hook("The rules, tested on <em>ourselves</em>.", small=True)
+             + sp.body("Today our own label opens its first drop: four pieces, one ink, every reference declared on the label. The same rules we sell to clients, run on our own money first."),
+             "Link sticker here · the label's shop")))
+    f.append(("08-customs-desk", frame("This weekend · 08", sp.hook("A desk, a stamp, a ledger.", small=True)
+             + '<ol class="steps"><li><b>01</b>Tell the officer one thing you are wearing that came from somewhere else.</li><li><b>02</b>It goes in the ledger with its coordinates.</li><li><b>03</b>Your card is stamped. You keep it.</li></ol>'
+             + sp.body("A pop-up with one thing to do. Address and hours on the label\'s account."),
+             "Link sticker here · the label\'s account")))
+    f.append(("09-what-we-learned", frame("Two weeks on · 09", sp.hook("What a drop <em>teaches</em>.", small=True)
+             + sp.body("Three things we learned running our own drop, in one post on the feed: what sold, what the label did, what we would change. Numbers included; a model counted, a person checked."),
+             "Link sticker here · the post")))
     return f
 
 

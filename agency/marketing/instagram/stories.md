@@ -18,4 +18,7 @@ Freeport, before the name clears.
 | 2027-02-08 | freeport | 03-three-days | countdown: 11 Feb 11:00 | |
 | 2027-02-10 | freeport | 04-tomorrow | countdown: 11 Feb 11:00 | |
 | 2027-02-11 | freeport | 05-today | link: the shop | at 11:00, with the Cleared carousel |
+| 2027-02-11 | studio | 07-our-label | link: the label's shop | at 11:30, after the label's own story |
 | 2027-02-12 | freeport | 06-declared | link: what is left | fill the counts from the store first |
+| 2027-02-13 | studio | 08-customs-desk | link: the label's account | only if the Customs Desk is booked for 13 to 14 Feb |
+| 2027-02-25 | studio | 09-what-we-learned | link: the post | same day as the last sell-through post |

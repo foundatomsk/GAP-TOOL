@@ -49,7 +49,7 @@ Setup once credentials exist:
 
 ## studio_stories.py
 
-`python3 tools/studio_stories.py --render` writes six 1080 x 1920 launch-week story frames to `marketing/instagram/assets/stories/` (hello, how a job runs, two routes, ask us, the folder, three jobs), for hand posting from 6 January 2027. Same safe zones and sticker boxes as the Freeport set.
+`python3 tools/studio_stories.py --render` writes nine 1080 x 1920 story frames (six for launch week, three for the label's drop week) to `marketing/instagram/assets/stories/` (hello, how a job runs, two routes, ask us, the folder, three jobs), for hand posting from 6 January 2027. Same safe zones and sticker boxes as the Freeport set.
 
 ## calendar_preview.py
 
