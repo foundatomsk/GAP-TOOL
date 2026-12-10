@@ -87,6 +87,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Weekly review W50 rewritten for both blocks; packet regenerated
 - 2026-12-10 Status board shows the newest decisions, not the oldest
 - 2026-12-10 new_client.py; post skill and designer agent name the previews and stories
 - 2026-12-10 Pop-up hosts brief folded into the Customs Desk plan
@@ -94,4 +95,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Gap Tool demo GIF for the site page; ai_generated field documented and checked
 - 2026-12-10 Stockist email draft; check.sh smoke-runs the day list, calendar and rename
 - 2026-12-10 Press outlet list by angle with evidence and a proposed order
-- 2026-12-10 Research index and the agency README map brought up to date
