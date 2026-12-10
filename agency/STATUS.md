@@ -39,7 +39,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: two more reels ("The ledger" Freeport 30 Jan, "One edge" studio 8 Feb). Queue 34 files, 0 errors; two reels per account in the run-up.
+- **freeport**: 2026-12-10: store policies page drafted (`store/policies.md`: shipping, returns, size chart with blanks, care, how it is made); pitch 2 gains "no brand we have found says who decided". Waiting on Leo: carrier, return label cost, the blank's measurements.
   (`brands/freeport/status.md`)
 
 ## Instagram queue
@@ -80,11 +80,11 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 What-we-cut post: name the held tee and the unconfirmed name accurately
+- 2026-12-10 Five February studio posts; the January Gap Tool reel gets a stand-in video
 - 2026-12-10 Two more reels: the Freeport ledger and the studio one-edge rule
 - 2026-12-10 AI disclosure brief and case-studies page copy
 - 2026-12-10 Reels: a deterministic CSS-animation renderer and the first two clips
 - 2026-12-10 tee_data.py: the Tee Design Breakdown numbers recomputed from the CSV
 - 2026-12-10 Outreach skill gains a vet mode; client template gains intake and handoff
 - 2026-12-10 Small-shop leads vetted from press: two parked, eight with a specific gap
-- 2026-12-10 Freeport wholesale line sheet, one page, rows from the store catalog
-- 2026-12-10 Freeport: clearance brief and draft email for the trademark lawyer

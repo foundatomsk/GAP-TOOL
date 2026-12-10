@@ -24,7 +24,7 @@ Hi [first name],
 
 Freeport is designed by an AI model and cleared, produced and signed off by a person, and it says so inside every
 neck, next to the fabric weight. The method is the product: a model drafts the paperwork, a person decides what
-ships, and the garment declares both.
+ships, and the garment declares both. No brand we have found says who decided.
 
 First drop is 11 February: six pieces, one ink, runs of 100 to 150. Happy to walk you through what the model does
 and what it is not allowed to do, with the files open.

@@ -22,3 +22,4 @@
 - 2026-12-10: wholesale line sheet built from the catalog (`decks/line-sheet.pdf`, one page); wholesale, minimums and payment are blanks. Waiting on Leo: those three numbers, then whether the sheet and the stockist deck may go out once the name clears.
 - 2026-12-10: first reels: "The stamp lands" (Freeport, 6 s, queued 6 Feb) and "Drag the space" (studio Gap Tool, queued 5 Feb), CSS animations rendered to MP4 by `tools/render_reel.js`; silent, drafts. Queue 32 files, 0 errors.
 - 2026-12-10: two more reels ("The ledger" Freeport 30 Jan, "One edge" studio 8 Feb). Queue 34 files, 0 errors; two reels per account in the run-up.
+- 2026-12-10: store policies page drafted (`store/policies.md`: shipping, returns, size chart with blanks, care, how it is made); pitch 2 gains "no brand we have found says who decided". Waiting on Leo: carrier, return label cost, the blank's measurements.
