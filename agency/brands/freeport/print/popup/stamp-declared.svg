@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2.5in" height="1.5in" viewBox="0 0 750.0 450.0">
+<style><![CDATA[@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap');]]></style>
+
+<g transform="rotate(0 375.0 225.0)">
+<rect x="22.5" y="22.5" width="705.0" height="405.0" rx="32.4" ry="32.4" fill="none" stroke="#C4161C" stroke-width="14.175"/>
+<rect x="53.685" y="53.685" width="642.63" height="342.63" rx="24.3" ry="24.3" fill="none" stroke="#C4161C" stroke-width="7.0875"/>
+<text x="375.0" y="127.8" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="23.969534050179213" font-weight="500" fill="#C4161C" text-anchor="middle" letter-spacing="8.1" >FREEPORT · PORT OF NEW YORK</text>
+<text x="375.0" y="289.8" font-family="Archivo, Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="113.96139705882354" font-weight="900" fill="#C4161C" text-anchor="middle" letter-spacing="-4.05" >DECLARED</text>
+<text x="375.0" y="370.8" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="40.5" font-weight="500" fill="#C4161C" text-anchor="middle" letter-spacing="8.1" >11 FEB 2027</text>
+</g>
+</svg>

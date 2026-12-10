@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="8.5in" height="11in" viewBox="0 0 2550.0 3300">
+<style><![CDATA[@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap');]]></style>
+
+<text x="180.0" y="244.0" font-family="Archivo, Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="104" font-weight="900" fill="#C4161C" text-anchor="start" letter-spacing="-3" >FREEPORT</text>
+<text x="2370.0" y="208.0" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="26" font-weight="500" fill="#C4161C" text-anchor="end" letter-spacing="3" >DECLARATIONS LEDGER</text>
+<text x="2370.0" y="242.0" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="22" font-weight="400" fill="#C4161C" text-anchor="end" letter-spacing="2" >DROP 001 · PORT OF NEW YORK · 11 FEB 2027 · PAGE ____</text>
+<line x1="180.0" y1="272.0" x2="2370.0" y2="272.0" stroke="#C4161C" stroke-width="8"/>
+<rect x="180.0" y="310.0" width="2190.0" height="64" rx="0" ry="0" fill="#C4161C" stroke="#C4161C" stroke-width="4"/>
+<text x="198.0" y="352.24" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="24" font-weight="500" fill="#F2F1EC" text-anchor="start" letter-spacing="3" >NO.</text>
+<text x="408.0" y="352.24" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="24" font-weight="500" fill="#F2F1EC" text-anchor="start" letter-spacing="3" >ITEM</text>
+<text x="1218.0" y="352.24" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="24" font-weight="500" fill="#F2F1EC" text-anchor="start" letter-spacing="3" >ORIGIN</text>
+<text x="1788.0" y="352.24" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="24" font-weight="500" fill="#F2F1EC" text-anchor="start" letter-spacing="3" >COORDINATES</text>
+<text x="2178.0" y="352.24" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="24" font-weight="500" fill="#F2F1EC" text-anchor="start" letter-spacing="3" >TIME</text>
+<rect x="180.0" y="374.0" width="2190.0" height="118" rx="0" ry="0" fill="none" stroke="#C4161C" stroke-width="4"/>
+<line x1="390.0" y1="374.0" x2="390.0" y2="492.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1200.0" y1="374.0" x2="1200.0" y2="492.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1770.0" y1="374.0" x2="1770.0" y2="492.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="2160.0" y1="374.0" x2="2160.0" y2="492.0" stroke="#C4161C" stroke-width="4"/>
+<text x="198.0" y="447.15999999999997" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="30" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="0" >001</text>
+<rect x="180.0" y="492.0" width="2190.0" height="118" rx="0" ry="0" fill="none" stroke="#C4161C" stroke-width="4"/>
+<line x1="390.0" y1="492.0" x2="390.0" y2="610.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1200.0" y1="492.0" x2="1200.0" y2="610.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1770.0" y1="492.0" x2="1770.0" y2="610.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="2160.0" y1="492.0" x2="2160.0" y2="610.0" stroke="#C4161C" stroke-width="4"/>
+<text x="198.0" y="565.16" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="30" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="0" >002</text>
+<rect x="180.0" y="610.0" width="2190.0" height="118" rx="0" ry="0" fill="none" stroke="#C4161C" stroke-width="4"/>
+<line x1="390.0" y1="610.0" x2="390.0" y2="728.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1200.0" y1="610.0" x2="1200.0" y2="728.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1770.0" y1="610.0" x2="1770.0" y2="728.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="2160.0" y1="610.0" x2="2160.0" y2="728.0" stroke="#C4161C" stroke-width="4"/>
+<text x="198.0" y="683.16" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="30" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="0" >003</text>
+<rect x="180.0" y="728.0" width="2190.0" height="118" rx="0" ry="0" fill="none" stroke="#C4161C" stroke-width="4"/>
+<line x1="390.0" y1="728.0" x2="390.0" y2="846.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1200.0" y1="728.0" x2="1200.0" y2="846.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1770.0" y1="728.0" x2="1770.0" y2="846.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="2160.0" y1="728.0" x2="2160.0" y2="846.0" stroke="#C4161C" stroke-width="4"/>
+<text x="198.0" y="801.16" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="30" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="0" >004</text>
+<rect x="180.0" y="846.0" width="2190.0" height="118" rx="0" ry="0" fill="none" stroke="#C4161C" stroke-width="4"/>
+<line x1="390.0" y1="846.0" x2="390.0" y2="964.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1200.0" y1="846.0" x2="1200.0" y2="964.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1770.0" y1="846.0" x2="1770.0" y2="964.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="2160.0" y1="846.0" x2="2160.0" y2="964.0" stroke="#C4161C" stroke-width="4"/>
+<text x="198.0" y="919.16" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="30" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="0" >005</text>
+<rect x="180.0" y="964.0" width="2190.0" height="118" rx="0" ry="0" fill="none" stroke="#C4161C" stroke-width="4"/>
+<line x1="390.0" y1="964.0" x2="390.0" y2="1082.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1200.0" y1="964.0" x2="1200.0" y2="1082.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1770.0" y1="964.0" x2="1770.0" y2="1082.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="2160.0" y1="964.0" x2="2160.0" y2="1082.0" stroke="#C4161C" stroke-width="4"/>
+<text x="198.0" y="1037.16" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="30" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="0" >006</text>
+<rect x="180.0" y="1082.0" width="2190.0" height="118" rx="0" ry="0" fill="none" stroke="#C4161C" stroke-width="4"/>
+<line x1="390.0" y1="1082.0" x2="390.0" y2="1200.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1200.0" y1="1082.0" x2="1200.0" y2="1200.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1770.0" y1="1082.0" x2="1770.0" y2="1200.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="2160.0" y1="1082.0" x2="2160.0" y2="1200.0" stroke="#C4161C" stroke-width="4"/>
+<text x="198.0" y="1155.16" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="30" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="0" >007</text>
+<rect x="180.0" y="1200.0" width="2190.0" height="118" rx="0" ry="0" fill="none" stroke="#C4161C" stroke-width="4"/>
+<line x1="390.0" y1="1200.0" x2="390.0" y2="1318.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1200.0" y1="1200.0" x2="1200.0" y2="1318.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1770.0" y1="1200.0" x2="1770.0" y2="1318.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="2160.0" y1="1200.0" x2="2160.0" y2="1318.0" stroke="#C4161C" stroke-width="4"/>
+<text x="198.0" y="1273.16" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="30" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="0" >008</text>
+<rect x="180.0" y="1318.0" width="2190.0" height="118" rx="0" ry="0" fill="none" stroke="#C4161C" stroke-width="4"/>
+<line x1="390.0" y1="1318.0" x2="390.0" y2="1436.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1200.0" y1="1318.0" x2="1200.0" y2="1436.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1770.0" y1="1318.0" x2="1770.0" y2="1436.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="2160.0" y1="1318.0" x2="2160.0" y2="1436.0" stroke="#C4161C" stroke-width="4"/>
+<text x="198.0" y="1391.16" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="30" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="0" >009</text>
+<rect x="180.0" y="1436.0" width="2190.0" height="118" rx="0" ry="0" fill="none" stroke="#C4161C" stroke-width="4"/>
+<line x1="390.0" y1="1436.0" x2="390.0" y2="1554.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1200.0" y1="1436.0" x2="1200.0" y2="1554.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1770.0" y1="1436.0" x2="1770.0" y2="1554.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="2160.0" y1="1436.0" x2="2160.0" y2="1554.0" stroke="#C4161C" stroke-width="4"/>
+<text x="198.0" y="1509.16" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="30" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="0" >010</text>
+<rect x="180.0" y="1554.0" width="2190.0" height="118" rx="0" ry="0" fill="none" stroke="#C4161C" stroke-width="4"/>
+<line x1="390.0" y1="1554.0" x2="390.0" y2="1672.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1200.0" y1="1554.0" x2="1200.0" y2="1672.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1770.0" y1="1554.0" x2="1770.0" y2="1672.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="2160.0" y1="1554.0" x2="2160.0" y2="1672.0" stroke="#C4161C" stroke-width="4"/>
+<text x="198.0" y="1627.16" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="30" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="0" >011</text>
+<rect x="180.0" y="1672.0" width="2190.0" height="118" rx="0" ry="0" fill="none" stroke="#C4161C" stroke-width="4"/>
+<line x1="390.0" y1="1672.0" x2="390.0" y2="1790.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1200.0" y1="1672.0" x2="1200.0" y2="1790.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1770.0" y1="1672.0" x2="1770.0" y2="1790.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="2160.0" y1="1672.0" x2="2160.0" y2="1790.0" stroke="#C4161C" stroke-width="4"/>
+<text x="198.0" y="1745.16" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="30" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="0" >012</text>
+<rect x="180.0" y="1790.0" width="2190.0" height="118" rx="0" ry="0" fill="none" stroke="#C4161C" stroke-width="4"/>
+<line x1="390.0" y1="1790.0" x2="390.0" y2="1908.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1200.0" y1="1790.0" x2="1200.0" y2="1908.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1770.0" y1="1790.0" x2="1770.0" y2="1908.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="2160.0" y1="1790.0" x2="2160.0" y2="1908.0" stroke="#C4161C" stroke-width="4"/>
+<text x="198.0" y="1863.16" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="30" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="0" >013</text>
+<rect x="180.0" y="1908.0" width="2190.0" height="118" rx="0" ry="0" fill="none" stroke="#C4161C" stroke-width="4"/>
+<line x1="390.0" y1="1908.0" x2="390.0" y2="2026.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1200.0" y1="1908.0" x2="1200.0" y2="2026.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1770.0" y1="1908.0" x2="1770.0" y2="2026.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="2160.0" y1="1908.0" x2="2160.0" y2="2026.0" stroke="#C4161C" stroke-width="4"/>
+<text x="198.0" y="1981.16" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="30" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="0" >014</text>
+<rect x="180.0" y="2026.0" width="2190.0" height="118" rx="0" ry="0" fill="none" stroke="#C4161C" stroke-width="4"/>
+<line x1="390.0" y1="2026.0" x2="390.0" y2="2144.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1200.0" y1="2026.0" x2="1200.0" y2="2144.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1770.0" y1="2026.0" x2="1770.0" y2="2144.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="2160.0" y1="2026.0" x2="2160.0" y2="2144.0" stroke="#C4161C" stroke-width="4"/>
+<text x="198.0" y="2099.16" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="30" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="0" >015</text>
+<rect x="180.0" y="2144.0" width="2190.0" height="118" rx="0" ry="0" fill="none" stroke="#C4161C" stroke-width="4"/>
+<line x1="390.0" y1="2144.0" x2="390.0" y2="2262.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1200.0" y1="2144.0" x2="1200.0" y2="2262.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1770.0" y1="2144.0" x2="1770.0" y2="2262.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="2160.0" y1="2144.0" x2="2160.0" y2="2262.0" stroke="#C4161C" stroke-width="4"/>
+<text x="198.0" y="2217.16" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="30" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="0" >016</text>
+<rect x="180.0" y="2262.0" width="2190.0" height="118" rx="0" ry="0" fill="none" stroke="#C4161C" stroke-width="4"/>
+<line x1="390.0" y1="2262.0" x2="390.0" y2="2380.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1200.0" y1="2262.0" x2="1200.0" y2="2380.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1770.0" y1="2262.0" x2="1770.0" y2="2380.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="2160.0" y1="2262.0" x2="2160.0" y2="2380.0" stroke="#C4161C" stroke-width="4"/>
+<text x="198.0" y="2335.16" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="30" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="0" >017</text>
+<rect x="180.0" y="2380.0" width="2190.0" height="118" rx="0" ry="0" fill="none" stroke="#C4161C" stroke-width="4"/>
+<line x1="390.0" y1="2380.0" x2="390.0" y2="2498.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1200.0" y1="2380.0" x2="1200.0" y2="2498.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1770.0" y1="2380.0" x2="1770.0" y2="2498.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="2160.0" y1="2380.0" x2="2160.0" y2="2498.0" stroke="#C4161C" stroke-width="4"/>
+<text x="198.0" y="2453.16" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="30" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="0" >018</text>
+<rect x="180.0" y="2498.0" width="2190.0" height="118" rx="0" ry="0" fill="none" stroke="#C4161C" stroke-width="4"/>
+<line x1="390.0" y1="2498.0" x2="390.0" y2="2616.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1200.0" y1="2498.0" x2="1200.0" y2="2616.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1770.0" y1="2498.0" x2="1770.0" y2="2616.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="2160.0" y1="2498.0" x2="2160.0" y2="2616.0" stroke="#C4161C" stroke-width="4"/>
+<text x="198.0" y="2571.16" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="30" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="0" >019</text>
+<rect x="180.0" y="2616.0" width="2190.0" height="118" rx="0" ry="0" fill="none" stroke="#C4161C" stroke-width="4"/>
+<line x1="390.0" y1="2616.0" x2="390.0" y2="2734.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1200.0" y1="2616.0" x2="1200.0" y2="2734.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="1770.0" y1="2616.0" x2="1770.0" y2="2734.0" stroke="#C4161C" stroke-width="4"/>
+<line x1="2160.0" y1="2616.0" x2="2160.0" y2="2734.0" stroke="#C4161C" stroke-width="4"/>
+<text x="198.0" y="2689.16" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="30" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="0" >020</text>
+<line x1="180.0" y1="3070.0" x2="2370.0" y2="3070.0" stroke="#C4161C" stroke-width="8"/>
+<text x="180.0" y="3106.0" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="22" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="2" >ONE LINE PER OBJECT DECLARED · THE OFFICER WRITES, THE VISITOR SPELLS</text>
+<text x="2370.0" y="3106.0" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="22" font-weight="400" fill="#C4161C" text-anchor="end" letter-spacing="1" >20 lines · 40 people an hour · 5 pages a day</text>
+</svg>

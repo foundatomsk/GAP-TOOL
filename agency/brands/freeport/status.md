@@ -15,3 +15,4 @@
 - 2026-12-10: Three sell-through posts queued for 12, 18 and 25 Feb (thank-you, the label read, what is left with blank counts). Ball: Leo (approve with the rest of the run-up).
 - 2026-12-10: Pop-up concept for launch day, Customs Desk (`decks/drop-001-popup/`): one table, declare an item, get a stamped card; three formats. Ball: Leo (pick a format and host by 15 Jan).
 - 2026-12-10: `check.sh` at the repository root runs every fast check (queue, catalog lint, status report, deck specs, plug-in and script tests); a GitHub Actions workflow runs it on every push. Nothing outward.
+- 2026-12-10: Customs Desk kit drawn (`print/popup/`: visitor declaration card FP-2, ledger page, desk sign, DECLARED stamp die, wall-print note) via `tools/freeport_popup.py`; rename tool covers it. Waiting on Leo: pop-up format and host; name clearance before any of it is printed.

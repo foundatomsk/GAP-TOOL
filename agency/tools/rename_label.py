@@ -33,7 +33,7 @@ SKIP_DIRS = {"research", os.path.join("goals", "weekly"), "__pycache__", "node_m
 SKIP_FILES = {os.path.join("goals", "decisions.md"), "STATUS.md", os.path.join("tools", "rename_label.py")}
 TEXT_EXT = {".md", ".yaml", ".yml", ".py", ".html", ".css", ".js", ".txt", ".svg"}
 # code identifiers that keep the old word
-PROTECT = ["freeport_artwork", "freeport_posts", "freeport_campaign", "freeport_deck",
+PROTECT = ["freeport_artwork", "freeport_posts", "freeport_campaign", "freeport_deck", "freeport_popup",
            'theme: freeport', '"theme": "freeport"', '"freeport": dict', '`freeport`', 'editorial or freeport']
 
 
@@ -137,7 +137,7 @@ def main():
     print("read by hand: CLAUDE.md (Known blockers), brands/%s/open-items.md and brief.md" % new["slug"])
     if "--regenerate" in args:
         py = sys.executable
-        for cmd in (["freeport_artwork.py", "--render"], ["freeport_posts.py", "--render"], ["freeport_campaign.py"],
+        for cmd in (["freeport_artwork.py", "--render"], ["freeport_popup.py", "--render"], ["freeport_posts.py", "--render"], ["freeport_campaign.py"],
                     ["freeport_deck.py", "--pdf"], ["queue_check.py"], ["status_report.py"]):
             print("run", " ".join(cmd))
             subprocess.run([py, os.path.join(HERE, cmd[0])] + cmd[1:], check=True, cwd=ROOT)

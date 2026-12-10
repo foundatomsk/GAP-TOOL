@@ -18,6 +18,8 @@ promoted or dropped.
 - ~~2026-12-10: **A pop-up concept for Freeport Drop 001 launch day**~~ drafted 10 Dec (`brands/freeport/decks/drop-001-popup/`, Customs Desk) (a weekend table, one thing to do: stamp your own
   declaration), in the studio's pop-up format. Number: one four-slide concept.
 
+- ~~2026-12-10: **Customs Desk kit artwork**~~ drawn 10 Dec (`brands/freeport/print/popup/`): the visitor card, ledger page, desk sign and stamp die from the pop-up deck. Number: four print files.
+
 ## Blocked on Leo
 - 2026-12-10: Outreach first touches for the 19 cleared leads (needs the batch cleared): 10 Gmail drafts a week.
 - 2026-12-10: Instagram publishing (needs credentials and per-post approval): first studio post 6 January.
