@@ -91,6 +91,8 @@ def check(path):
         errors.append(f"time not HH:MM: {meta['time']}")
     if meta.get("format") not in FORMATS:
         errors.append(f"format must be one of {sorted(FORMATS)}")
+    if str(meta.get("ai_generated", "true")).lower() not in ("true", "false"):
+        errors.append("ai_generated must be true or false")
     if meta.get("status") not in STATUSES:
         errors.append(f"status must be one of {sorted(STATUSES)}")
 

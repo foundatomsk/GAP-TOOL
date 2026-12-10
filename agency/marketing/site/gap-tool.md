@@ -29,5 +29,6 @@ within a week, the real thing with source, one round of changes after a month. S
 often; we will tell you in a day whether a tool is worth building. [email]
 
 ## Notes
+- `assets/gap-tool-demo.gif` (540 px wide, 6 s, from the studio's drawn reel) can sit under the first paragraph with the caption "A drawing of the tool, not a screen capture"; replace it with a real capture once the plug-in has run.
 - "A signed build for your version" needs a Developer ID certificate on Leo's side (see `plugin/BUILDING.md`).
 - The download itself is not on the page until the build exists; until then the page ends at the email.

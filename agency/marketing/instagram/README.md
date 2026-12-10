@@ -24,6 +24,7 @@ asset: marketing/instagram/assets/2027-01-06-teach-contrast.png   # relative to 
 asset_url:            # public URL, filled at publish time
 alt: Two versions of the same poster, one with low contrast and one fixed.
 hashtags: #smallbusinessdesign #branding #typography #designtips #logo
+ai_generated: true   # optional; Meta's AI-content label at publish time. Default: true on freeport, false on studio. Decision pending with Leo: set it on renders, not on typographic posts (research/2026-12-10-ai-disclosure.md)
 ---
 Hook line here.
 
