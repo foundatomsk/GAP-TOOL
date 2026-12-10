@@ -19,7 +19,7 @@ Generated 2026-12-10 by `tools/status_report.py`. Do not edit; change the source
 7. Credentials through the secure form: Instagram token and user ID (the steps and the image host choice are in `marketing/instagram/credentials.md`), Squarespace API key. Never in chat. With the key: confirm the Products API path on the developer site from your browser (`research/2026-12-10-squarespace-api.md`).
 8. Certificate renewal on hightidestudios.com; then the drop-list page.
 9. Customs Desk: a format and a host (hosts and fees in `research/2026-12-10-popup-hosts.md`), by 15 January.
-10. Studio: wordmark draft 01, the about-page route, the one tee number for the site, client-name and photo permission for the feed, the Instagram bio (three options in `marketing/instagram/profile.md`).
+10. Studio: wordmark draft 01, the about-page route, the one tee number for the site, client-name and photo permission for the feed, the Instagram bio (three options in `marketing/instagram/profile.md`), the pillar-label contrast fix (ink at 22 px or muted at 28 px, `brand/contrast.md`).
 11. Freeport: the AI-content label rule per post (renders yes, typographic no), carrier and return-label cost for the policies page (the shipping brief's default is USPS Ground Advantage through a label service, pay-on-use return labels), Drop 002 yes to draw.
 12. Tax: apply for the Certificate of Authority (free, at least 20 days before the first sale) and name an accountant to confirm `research/2026-12-10-sales-tax.md`; packaging: kraft or white mailers, a box for the hoodie.
 
@@ -81,20 +81,20 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Latest decisions
 
+- 2026-12-10: Muted (#7a756d) on paper is 4.0:1, so muted is a large-text colour only (28 px and up on a post, 12 pt in print); small text is ink. Measured in `brand/contrast.md`; the 22 px pillar label on the post template is the one place that breaks it, fix owed to Leo.
 - 2026-12-10: A product is visible on the store only when the catalog says `live`; `draft` and `retired` both stay hidden on push and on diff. The first review of the sync tool found it would have flipped every draft visible.
 - 2026-12-10: Costs and rates are arguments or quotes, never defaults in a tool: the margin calculator takes every cost on the command line and the research briefs mark every figure as an excerpt with its date.
 - 2026-12-10: A check's exit code is read directly, never through a pipe: `sh check.sh agency > log; echo $?`. One broken tool was pushed because `| tail -1` hid a traceback.
-- 2026-12-10: A tool that is not run by `check.sh` rots; every read-only tool gets a smoke run there (today, calendar, rename dry run), and every renderer goes in the rename tool's regenerate list.
 
 All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Backlog refilled: seven unblocked goals with a number each for the next sessions
+- 2026-12-10 Contrast sheet and tool: measured ratios for both palettes, muted is large-text only, one template fix owed
+- 2026-12-10 path_check.py: every path named in the agency Markdown must exist; eight stale paths fixed, store sync log added
+- 2026-12-10 Store skill carries the browser-only tax step; parked leads get a Q1 revisit date that today.py surfaces
 - 2026-12-10 Store README: the API brief's sources are second-hand; confirm before the first push
 - 2026-12-10 Production calendar page; sync tool sends store page, tags and two-decimal prices per the Squarespace API brief
 - 2026-12-10 Brief and map point at the lead sample frames
 - 2026-12-10 Lead sample frame from the first-touch prep block; cadence points at it for day 4
-- 2026-12-10 Studio post for 25 Feb: what a drop teaches, counts filled on the day
-- 2026-12-10 Three studio story frames for the label's drop week, scheduled by hand
-- 2026-12-10 Fix eight tool defects from review: production dates with a year, store visibility only when live, bad-file and bad-date guards, rename protect, scaffold row, trailing-space check
-- 2026-12-10 Packaging contact sheet: labels on two lines
