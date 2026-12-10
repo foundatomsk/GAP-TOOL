@@ -5,7 +5,7 @@ Generated 2026-12-10 by `tools/status_report.py`. Do not edit; change the source
 ## Blockers
 
 - hightidestudios.com serves an expired certificate (ZeroSSL, 10 Sep to 9 Dec 2026). Confirmed still expired 10 Dec 2026. Leo renews; then read the site and fold its voice into this brief.
-- Freeport name: a search excerpt shows a live USPTO class 25 registration FREEPORT (reg. 5237222, Academy, Ltd., 2017). Lawyer to confirm in TSDR and search two runner names (see `research/2026-12-10-freeport-name-and-calendar.md`). Nothing printed or posted with the name until cleared.
+- Freeport name: a search excerpt shows a live USPTO class 25 registration FREEPORT (reg. 5237222, Academy, Ltd., 2017). Lawyer to confirm in TSDR and search the runners; pre-screen says Port of Entry first, Declared second, drop Bonded (see `research/2026-12-10-freeport-runner-names.md`). Nothing printed or posted with the name until cleared.
 - Freeport 001-01 and 001-02 use other companies' marks and a lyric: legal path to be chosen (see `brands/freeport/open-items.md`).
 
 ## Waiting on Leo
@@ -39,7 +39,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: Stockist and press preview deck (13 slides, 16:9, freeport theme of the deck builder) in `decks/drop-001-stockist/`, from `tools/freeport_deck.py`. Carries a working-name hold slide; wholesale and minimums still placeholders. Ball: Leo (name, terms, whether it may go out).
+- **freeport**: 2026-12-10: Runner names pre-screened from search excerpts (`research/2026-12-10-freeport-runner-names.md`): Port of Entry first, Declared second, Bonded dropped as a label name. Store catalog linted (`store/audit-2026-12.md`): six drafts, no problems, 001-02 has no image by design. Ball: Leo (book the lawyer's search with that order).
   (`brands/freeport/status.md`)
 
 ## Instagram queue
@@ -68,15 +68,16 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Latest decisions
 
+- 2026-12-10: Runner-name pre-screen from search excerpts: Port of Entry is the cleanest (its only class 25 registration lapsed in 2010), Declared has close neighbours, Bonded is crowded and stays a stamp word only. Lawyer's search decides.
 - 2026-12-10: The agency runs out of this folder. Sessions are staff, Routines are the calendar, Leo approves anything outward-facing by default.
 - 2026-12-10: The studio is High Tide Studios, New York. Its first own label is Freeport (working name), per Draft 01 of the brief. The agency naming options in the ideation doc now apply only to future sub-brands.
 - 2026-12-10: Nothing that carries another company's mark or a lyric ships without Leo choosing a legal path first (house rule, from the Freeport brief, section 7).
-- 2026-12-10: Freeport name has a live class 25 conflict on paper (Academy, Ltd.). Decision owed by Leo: book the lawyer's search with runners Port of Entry, Declared, Bonded. Artwork isolates the name to one string per piece so a rename is cheap.
 
 All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Deck builder themes (studio, editorial, freeport), grid and note slides; Freeport stockist and press deck
 - 2026-12-10 Status board: STATUS.md generated from the folder by tools/status_report.py
 - 2026-12-10 Research: tee dataset worked from the dashboard rows; the studio's own capabilities deck
 - 2026-12-10 Freeport Drop 001 campaign kit: avatar, highlight covers, holding page, OG image, launch email
@@ -84,4 +85,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 First weekly review (2026-W50) and quarter goal metrics updated
 - 2026-12-10 Deck builder: YAML spec to branded 16:9 HTML and PDF, with a sample proposal
 - 2026-12-10 Studio brand draft 01 and Freeport store product images
-- 2026-12-10 Studio: first 12 Instagram posts queued with rendered slides; one-string label rename

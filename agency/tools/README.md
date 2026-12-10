@@ -42,3 +42,7 @@ The studio's first 12 Instagram posts (ideation section 5) as draft queue files 
 ## freeport_deck.py
 
 `python3 tools/freeport_deck.py --pdf`: the Freeport Drop 001 stockist and press deck in `brands/freeport/decks/drop-001-stockist/`, written as a `deck_build.py` spec so the label name stays one string (`freeport_artwork.NAME`).
+
+## squarespace_sync.py
+
+`diff`, `push` (after approval) and `audit` talk to the Squarespace Commerce API and need `SQUARESPACE_API_KEY`. `lint` checks `store/catalog.yaml` on its own (fields, statuses, prices, image files, variant SKUs, legal holds) and exits 1 on a problem; run it before every diff and in the monthly audit.

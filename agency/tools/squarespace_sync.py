@@ -3,7 +3,8 @@
 
     python3 tools/squarespace_sync.py diff     # what would change (never writes)
     python3 tools/squarespace_sync.py push     # apply the diff (after approval)
-    python3 tools/squarespace_sync.py audit    # stock, stale listings, missing content
+    python3 tools/squarespace_sync.py audit    # stock, stale listings, missing content (live store)
+    python3 tools/squarespace_sync.py lint     # the catalog file alone, no API: fields, images, holds
 
 Needs SQUARESPACE_API_KEY. Uses the Commerce API (products, inventory, orders).
 Site pages and the blog have no API and are out of scope.
@@ -156,5 +157,60 @@ def cmd_audit():
             print(p.get("name"), "->", "; ".join(flags))
 
 
+def cmd_lint():
+    """Check catalog.yaml on its own: no credentials, no network. Exit 1 on problems."""
+    root = os.path.dirname(CATALOG)
+    root = os.path.dirname(root)  # agency/
+    products = load_catalog()
+    problems, notes = [], []
+    seen = set()
+    for p in products:
+        sku = p.get("sku", "?")
+        if sku in seen:
+            problems.append(f"{sku}: duplicate sku")
+        seen.add(sku)
+        for k in ("name", "status", "price", "description"):
+            if p.get(k) in (None, "", []):
+                problems.append(f"{sku}: missing {k}")
+        if p.get("status") not in ("draft", "live", "retired"):
+            problems.append(f"{sku}: status must be draft, live or retired (is {p.get('status')!r})")
+        if p.get("legal_hold") and p.get("status") == "live":
+            problems.append(f"{sku}: live with a legal hold")
+        try:
+            if float(p.get("price", 0)) <= 0:
+                problems.append(f"{sku}: price must be positive")
+        except (TypeError, ValueError):
+            problems.append(f"{sku}: price is not a number")
+        imgs = p.get("images") or []
+        if not imgs:
+            notes.append(f"{sku}: no image")
+        for im in imgs:
+            if not os.path.exists(os.path.join(root, im)):
+                problems.append(f"{sku}: image file missing: {im}")
+        d = (p.get("description") or "").strip()
+        if len(d.split()) > 60:
+            notes.append(f"{sku}: description is {len(d.split())} words (store cards cut around 60)")
+        vs = p.get("variants") or []
+        if not vs:
+            notes.append(f"{sku}: no variants")
+        vskus = [v.get("sku") for v in vs]
+        if len(set(vskus)) != len(vskus):
+            problems.append(f"{sku}: duplicate variant skus")
+        for v in vs:
+            if sku and not str(v.get("sku", "")).startswith(sku):
+                problems.append(f"{sku}: variant {v.get('sku')} does not start with the product sku")
+        stock = sum(int(v.get("stock") or 0) for v in vs)
+        if p.get("status") == "live" and stock == 0:
+            notes.append(f"{sku}: live with zero stock")
+    live = sum(1 for p in products if p.get("status") == "live")
+    print(f"{len(products)} products ({live} live), {len(problems)} problems, {len(notes)} notes")
+    for x in problems:
+        print("PROBLEM", x)
+    for x in notes:
+        print("note", x)
+    if problems:
+        sys.exit(1)
+
+
 if __name__ == "__main__":
-    {"diff": cmd_diff, "push": cmd_push, "audit": cmd_audit}.get(sys.argv[1] if len(sys.argv) > 1 else "", lambda: sys.exit(__doc__))()
+    {"diff": cmd_diff, "push": cmd_push, "audit": cmd_audit, "lint": cmd_lint}.get(sys.argv[1] if len(sys.argv) > 1 else "", lambda: sys.exit(__doc__))()
