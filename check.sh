@@ -30,6 +30,8 @@ if want agency && [ -d agency ]; then
     python3 -m py_compile agency/tools/*.py
     echo "== agency: Instagram queue"
     (cd agency && python3 tools/queue_check.py)
+    echo "== agency: outward prose (hype words, exclamation marks, doubled words, placeholders)"
+    (cd agency && python3 tools/prose_check.py)
     echo "== agency: store catalog"
     (cd agency && python3 tools/squarespace_sync.py lint)
     echo "== agency: status report builds"
