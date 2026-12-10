@@ -39,12 +39,12 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: Stockist first-touch email drafted in `stockists.md` (attach the wholesale sheet; Extra Butter handled by Leo); check.sh now smoke-runs today.py, the calendar and a rename dry run.
+- **freeport**: 2026-12-10: Studio queue to 24 (a 24 Feb studio post on what the model is not allowed to do; the one-typeface teach reel on 26 Feb). Freeport unchanged at 20.
   (`brands/freeport/status.md`)
 
 ## Instagram queue
 
-- 42 queue files (draft 42); by account: freeport 20, studio 22. All pass `tools/queue_check.py`.
+- 44 queue files (draft 44); by account: freeport 20, studio 24. All pass `tools/queue_check.py`.
 - Nothing publishes without Leo's approval per post (`status: approved`).
 
 | Date | Account | Pillar | Status | File |
@@ -84,11 +84,11 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Gap Tool demo GIF for the site page; ai_generated field documented and checked
+- 2026-12-10 Stockist email draft; check.sh smoke-runs the day list, calendar and rename
 - 2026-12-10 Press outlet list by angle with evidence and a proposed order
 - 2026-12-10 Research index and the agency README map brought up to date
 - 2026-12-10 Queue check warns on a gap over a week; today.py gains --week
 - 2026-12-10 Proposed size grade for Drop 001 around the M anchors
 - 2026-12-10 Sample client folder: the template filled for a fictional bakery
 - 2026-12-10 One-page brand guide: brand/guide.pdf from the brand facts
-- 2026-12-10 Studio launch-week stories: six 1080 x 1920 frames for hand posting
-- 2026-12-10 Sample case-study deck: the Metrocard Tee in the deck's own facts

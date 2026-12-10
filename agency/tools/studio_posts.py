@@ -253,6 +253,14 @@ def posts():
         alt="Two slides: the words Our own label, a week out; and the back of a white tee carrying a red customs declaration form.",
         caption="Our own label, a week out.\n\nFreeport, Drop 001 dropped last Thursday: six pieces, one red ink, printed in New York, every reference declared on the label. Designed by a model, cleared by a person.\n\nThe same method we sell to brands. Link in bio for what is left.",
         note="uses the Freeport name: hold until the name clears; replace the render with a sample photo\n"))
+    # 23 Studio: what the model is not allowed to do (the about page's rules, in public words)
+    P.append(dict(date="2027-02-24", slug="studio-not-allowed", pillar="studio", fmt="single",
+        pages=[page("Studio · 23", hook("What the model is <em>not</em> allowed to do.") +
+            '<ul class="list"><li><b>01</b>Pass a render off as a photograph.</li><li><b>02</b>Make a picture of a person.</li><li><b>03</b>Ship another company\'s mark without a legal path.</li><li><b>04</b>Post anything with a typo we noticed.</li></ul>' +
+            body("A model drafts. A person decides what leaves, and signs it. The list is short because the rules are old."))],
+        alt="The words What the model is not allowed to do, then four rules: no renders as photos, no pictures of people, no unlicensed marks, no typos.",
+        caption="What the model is not allowed to do.\n\nPass a render off as a photograph. Make a picture of a person. Ship another company's mark without a legal path. Post anything with a typo we noticed.\n\nA person decides what leaves and signs it. Ask what else is on the list."))
+
     return P
 
 

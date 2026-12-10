@@ -180,6 +180,33 @@ html,body{{margin:0;width:{W}px;height:{H}px;background:var(--paper);color:var(-
 </div></body></html>"""
 
 
+def studio_one_typeface():
+    # a sign set in two faces (serif headline, sans small print) cross-fades to one family in two weights
+    card = lambda cls, h, b: (f'<div class="card {cls}"><div class="h">{h}</div><div class="b">OPEN DAILY 8 TO 6<br>EST. 2019<br>COFFEE, BREAD, THE PAPER</div></div>')
+    return f"""<!doctype html><html><head><meta charset="utf-8"><style>{STUDIO_CSS.format(W=W, H=H)}
+.card{{position:absolute;left:90px;top:600px;width:900px;height:620px;background:#fff;border:2px solid var(--field);padding:70px 80px;box-sizing:border-box}}
+.card .h{{font-size:96px;line-height:1;letter-spacing:-.02em}}
+.card .b{{margin-top:50px;font-size:34px;line-height:1.5;letter-spacing:.06em}}
+.two .h{{font:400 96px/1 Georgia,'Times New Roman',serif;font-style:italic}}
+.two .b{{font:400 34px/1.5 Arial,sans-serif}}
+.one .h{{font:700 96px/1 var(--display)}}
+.one .b{{font:400 34px/1.5 var(--display)}}
+.two{{animation:out 6s both}} .one{{animation:in 6s both}}
+.count{{position:absolute;left:90px;top:1230px;white-space:nowrap;font:500 24px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}}
+.count i{{font-style:normal;color:var(--accent)}}
+.count .a{{animation:out 6s both}} .count .z{{animation:in 6s both;position:absolute;left:0;top:0}}
+@keyframes out{{0%,40%{{opacity:1}}52%,100%{{opacity:0}}}}
+@keyframes in{{0%,40%{{opacity:0}}52%,100%{{opacity:1}}}}
+</style></head><body><div class="post">
+<div class="label">Teach · 04</div>
+<div class="hook">One typeface<br>is <em>enough.</em></div>
+{card("two", "Marlow Bakes", "")}{card("one", "Marlow Bakes", "")}
+<div class="count"><span class="a">Two faces · <i>two decisions</i></span><span class="z">One family, two weights · <i>one decision</i></span></div>
+<div class="cap">Headlines bold, everything else regular. Size and spacing do the rest.<b>One rule a week · for small shops</b></div>
+<div class="foot"><span><b>High Tide Studios</b></span><span>New York</span></div>
+</div></body></html>"""
+
+
 def label_six_pieces():
     pieces = [("001-03", "Declaration tee", "001-03-front.png"), ("001-03", "Declaration tee, back", "001-03-back.png"),
               ("001-04", "Stud tee", "001-04-front.png"), ("001-05", "Manifest long sleeve", "001-05-front.png"),
@@ -313,6 +340,12 @@ REELS = [
          hashtags="#smallbusinessdesign #signage #designtips #shoplocal #contrast",
          caption="Your sign is fine. The contrast is not.\n\nGrey on light grey reads on your screen and vanishes on the street. Dark ink on a warm paper tone fixes most signs without touching the logo.\n\nSend a photo of yours; one line back.",
          note="Studio reel 03, the motion version of the 6 Jan teach post."),
+    dict(account="studio", slug="2027-02-26-teach-one-typeface-reel", pillar="teach",
+         out_dir=os.path.join(ROOT, "marketing", "instagram", "assets"), name="2027-02-26-teach-one-typeface-reel", html=studio_one_typeface,
+         alt="A bakery sign set in an italic serif over small sans print cross-fades to the same words in one bold and regular family; a counter reads two faces, then one family.",
+         hashtags="#smallbusinessdesign #typography #designtips #shoplocal #branding",
+         caption="One typeface is enough.\n\nPick one family with a bold and a regular. Headlines bold, everything else regular. Size and spacing do the rest. Two faces is a decision you have to get right; one is a decision you make once.\n\nReply with your brand's typeface; one line back on whether it carries.",
+         note="Studio reel 05, the motion version of the 13 Jan teach post. Marlow Bakes is the studio's fictional sample bakery."),
     dict(account="studio", slug="2027-02-20-teach-three-photos-reel", pillar="teach",
          out_dir=os.path.join(ROOT, "marketing", "instagram", "assets"), name="2027-02-20-teach-three-photos-reel", html=studio_three_photos,
          alt="Three photo frames appear one after another: a cup alone on paper, the cup in a hand for scale, and a close crop of its detail with a red mark.",
