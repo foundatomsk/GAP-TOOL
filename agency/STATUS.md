@@ -39,7 +39,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: Store product images rendered (2000 x 2000 flat mockups on paper, `assets/products/`) and linked in `store/catalog.yaml`; placeholders until photography. Ball: nothing new; waits on the name and the yes per piece.
+- **freeport**: 2026-12-10: Stockist and press preview deck (13 slides, 16:9, freeport theme of the deck builder) in `decks/drop-001-stockist/`, from `tools/freeport_deck.py`. Carries a working-name hold slide; wholesale and minimums still placeholders. Ball: Leo (name, terms, whether it may go out).
   (`brands/freeport/status.md`)
 
 ## Instagram queue
@@ -77,6 +77,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Status board: STATUS.md generated from the folder by tools/status_report.py
 - 2026-12-10 Research: tee dataset worked from the dashboard rows; the studio's own capabilities deck
 - 2026-12-10 Freeport Drop 001 campaign kit: avatar, highlight covers, holding page, OG image, launch email
 - 2026-12-10 Research: first streetwear scan and ten unvetted lead candidates
@@ -84,4 +85,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Deck builder: YAML spec to branded 16:9 HTML and PDF, with a sample proposal
 - 2026-12-10 Studio brand draft 01 and Freeport store product images
 - 2026-12-10 Studio: first 12 Instagram posts queued with rendered slides; one-string label rename
-- 2026-12-10 Research: Freeport name conflict, NYFW 2027 dates, print costs, platform notes
