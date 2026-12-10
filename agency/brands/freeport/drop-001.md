@@ -15,4 +15,4 @@ Prices sit at the top of the dataset's range ($65 upper quartile).
 ## Next for the agency (needs Leo's yes per piece before sampling)
 1. ~~Draw 001-03 to 001-06~~ Drawn 10 Dec; see `print/README.md`. Outline fonts and export separations once Leo approves each piece.
 2. Proof the woven label (artwork drawn: `print/label-declaration-*.svg`).
-3. Product pages and drop notes in the Freeport voice; the Instagram run-up (see `marketing/instagram/content-pillars.md`).
+3. ~~Product pages and drop notes~~ Drafted 10 Dec in `copy/`; spec sheets for the printer in `spec/`. Still to do: the Instagram run-up (see `marketing/instagram/content-pillars.md`).
