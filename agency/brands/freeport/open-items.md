@@ -3,7 +3,7 @@
 | Item | Who | State |
 |---|---|---|
 | Renew the certificate on hightidestudios.com (ZeroSSL, expired 9 Dec 2026; confirmed still expired 10 Dec) | Leo | open |
-| Pick the name; have a USPTO class 25 search run. Pre-screen (10 Dec): FREEPORT has a live conflict on paper; runners in order Port of Entry, Declared; Bonded dropped (`research/2026-12-10-freeport-runner-names.md`) | Leo + lawyer | open, by 19 Dec per `production.md` |
+| Pick the name; have a USPTO class 25 search run. Pre-screen (10 Dec): FREEPORT has a live conflict on paper; runners in order Port of Entry, Declared; Bonded dropped (`research/2026-12-10-freeport-runner-names.md`) | Leo + lawyer | open, by 19 Dec per `production.md`; the pack is ready in `legal/` (brief and a draft email) |
 | Choose the legal path for 001-01 and 001-02 | Leo | open |
 | Connect Remote Control so Hypebeast and brand sites can be browsed from Leo's computer | Leo | open |
 | ~~Say yes to drawing 001-03 to 001-06~~ drawn 10 Dec; now: yes/no per piece to sample (see the packet in `goals/packets/`) | Leo | open |
