@@ -14,7 +14,7 @@ Generated 2026-12-10 by `tools/status_report.py`. Do not edit; change the source
 2. Yes / no per piece for 001-03 to 001-06; then the quote pack goes to three printers and three label makers (`brands/freeport/quotes/`).
 3. Legal path for 001-01 and 001-02 (recommendation: the house-mark variant now, the originals later or never).
 4. The public name (High Tide Studios or Hitai Studio) and whether both offer lists stand; then the site copy's headers.
-5. Wholesale share, minimum and payment terms for the stockist sheet (norms in `research/2026-12-10-wholesale-terms.md` once written).
+5. Wholesale share, minimum, payment terms and consignment yes or no for the stockist sheet (norms in `research/2026-12-10-wholesale-terms.md`: keystone would put the four pieces at $31 to $75; trial orders about $500 or six units a style; first orders usually prepaid).
 6. Clear a first batch of leads (13 vetted; prep blocks ready) so the first-touch drafts can be written.
 7. Credentials through the secure form: Instagram token and user ID, Squarespace API key. Never in chat.
 8. Certificate renewal on hightidestudios.com; then the drop-list page.
@@ -42,7 +42,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: Stories schedule written (`marketing/instagram/stories.md`, twelve rows); today.py lists the frames due with their sticker.
+- **freeport**: 2026-12-10: Wholesale norms researched (`research/2026-12-10-wholesale-terms.md`, excerpts only): keystone, about $500 or six units a style for a trial, first orders prepaid, ST-120 on file; the four numbers stay Leo's.
   (`brands/freeport/status.md`)
 
 ## Instagram queue
@@ -88,6 +88,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Stories schedule, listed by today.py
 - 2026-12-10 Wholesale order form: one page beside the line sheet
 - 2026-12-10 Quarter goals: lead measures name what is now ready
 - 2026-12-10 Weekly review W50 rewritten for both blocks; packet regenerated
@@ -95,4 +96,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 new_client.py; post skill and designer agent name the previews and stories
 - 2026-12-10 Pop-up hosts brief folded into the Customs Desk plan
 - 2026-12-10 Studio queue to 24 posts: the not-allowed list and the one-typeface reel
-- 2026-12-10 Gap Tool demo GIF for the site page; ai_generated field documented and checked

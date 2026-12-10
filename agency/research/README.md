@@ -19,6 +19,7 @@ and which goal it serves. `data/` holds the CSV exports the briefs are computed 
 | `2026-12-10-platform-changes.md` | Instagram and Squarespace API and policy changes that touch the tools | publishing, store sync |
 | `2026-12-10-ai-disclosure.md` | What the law asks and the market does about saying AI made it | the voice, the lawyer's question 6 |
 | `2026-12-10-printers.md` | Eight screen printers and four label makers near New York | production step 4, the quote pack |
+| `2026-12-10-wholesale-terms.md` | What a first stockist order usually costs, needs and pays, so Leo can set four numbers | the stockist sheet, goal 1 |
 | `2026-12-10-popup-hosts.md` | Where a one-day table can go in February and what it costs | the Customs Desk pop-up |
 
 Reads that could not be done from the studio's container (sites that block automated readers, the tee dashboard's

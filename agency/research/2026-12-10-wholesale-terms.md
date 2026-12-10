@@ -11,9 +11,8 @@
 | Keystone | Wholesale = 50% of retail; the standard baseline | "sets the wholesale price of a product at 50% of the retail price" (undated) | Faire, Wholesale basics |
 | Retailer margin | Boutiques expect 30–50% on apparel | "Apparel retail brands... typically aim for a 30% to 50% wholesale profit margin" (undated); "most middle-range boutiques have about a 30- 50% markup" (3 Jul 2024) | Shopify, Product pricing; Faire, How to buy wholesale clothing |
 | Brand markup on cost | Fashion wholesalers price 2.2x–2.6x cost | "markup of 120–160%... aim for 50–60% margins" (31 May 2024) | Joor, Markup vs margin |
-| Above-keystone retail | Some categories run higher | jacket "around 2.7x the wholesale price" (Oct 2023) | FashionUnited |
 
-No source says a 4-piece drop at $62–$150 is "usually" sold at 50%; keystone is the baseline every trade source names, and a 30–50% retailer margin implies wholesale at 50–70% of retail also occurs. Unverified: whether NY streetwear boutiques accept less than keystone.
+No source says a 4-piece drop at $62–$150 is "usually" sold at 50%; keystone is the baseline every trade source names. Unverified: whether NY streetwear boutiques accept less.
 
 ## 2. Minimum first order
 
@@ -24,8 +23,6 @@ No source says a 4-piece drop at $62–$150 is "usually" sold at 50%; keystone i
 | Marketplace minimums | Very low or none | "range from $0 to $250" (undated); minimums "aren't required" (undated) | Shopify; Faire support |
 | Size run | Prepacks (brand sets size mix) or open sizing (store mixes sizes within a per-style minimum); six per style/colour recurs | Hayden LA "pre-packed size runs, minimum of one prepack per style"; Faire open sizing lets "retailers choose various sizes of a style and still meet your minimum"; Trendsi "six pieces per color variant" (undated) | Hayden LA; Faire support; Shopify |
 
-No full-size-run rule for boutiques was found; each brand sets its own.
-
 ## 3. Payment terms
 
 | Term | Usual practice | Range as quoted (date) | Source |
@@ -34,7 +31,6 @@ No full-size-run rule for boutiques was found; each brand sets its own.
 | Established account | Net 30 | "Net 30 (industry standard, manageable for most brands)" (undated) | RepSpark |
 | Faire | Store picks "Payment on shipment" or Net 60 (Faire credit); brand paid regardless | retailer terms "do not affect the timing of your payout"; payouts "as fast as a day or up to 60 days" (undated); third party: "15% plus payment processing fees 1.9% to 3.5%" (Sacra, unverified) | Faire support; Sacra |
 | Consignment | Paid only on sale | "50/50 to 60/40 in favor of the consignor" (2026); one guide "would not make a consignment agreement with a split of less than 60/40, and would offer wholesale pricing, usually a 50% discount, instead" (undated) | Closo; Craft Professional |
-| Trade caution | Young brands told to hold terms | "insist on clear payment terms and up-front deposits" (undated); CFDA "How To Get Paid" (Mar 2025) | BoF; CFDA |
 
 No public source says which New York boutiques ask new labels for consignment rather than wholesale. Unverified.
 
@@ -57,7 +53,6 @@ No public source says which New York boutiques ask new labels for consignment ra
 | Lateness | Invites cancellation | "even three business days past the start of the window get cancelled at a much higher rate" (undated, anecdotal) | Uphance |
 | Unsold stock | Not returnable on wholesale; final sale except faulty | "all wholesale orders are final... only faulty items can be returned"; "returns are not accepted except for damaged or defective goods" (undated) | Emily Hsu; Mondo |
 | Damages window | Short | Hayden LA "within 5 business days of receipt"; Faire "14 days of receipt" (7 Apr 2026) | Hayden LA; Faire |
-| Restocking | Where returns allowed | "Industry standards range from 15-25%" (undated) | Hayden LA |
 
 ## 6. Current examples (press only)
 
@@ -87,7 +82,6 @@ No public source says which New York boutiques ask new labels for consignment ra
 - https://www.shopify.com/blog/wholesale-clothing-vendors
 - https://www.shopify.com/blog/how-to-get-your-clothing-in-stores
 - https://joor.com/insights/markup-vs-margin-a-guide-for-wholesale-fashion-brands
-- https://fashionunited.com/news/background/wholesale-and-retail-explained-definitions-examples-and-pricing-strategies/2023101156307
 - https://www.repspark.com/how-to-get-your-clothing-brand-into-retail-stores-step-by-step-guide
 - https://www.repspark.com/wholesale-payment-terms-explained-net-30-net-60-more
 - https://uphance.com/blog/net-terms-vs-deposits-apparel-wholesale-decision/
@@ -96,7 +90,6 @@ No public source says which New York boutiques ask new labels for consignment ra
 - https://closo.co/blogs/inventory-liquidation/consignment-price
 - https://www.craftprofessional.com/what-is-a-fair-consignment-percentage.html
 - https://cfda.com/news-and-insights/industry-insights/fashion-retail-currently-how-to-get-paid/
-- https://www.businessoffashion.com/opinions/retail/op-ed-how-retailers-squeeze-young-designers
 - https://tax.ny.gov/pubs_and_bulls/tg_bulletins/st/exemption_certificates_for_sales_tax.htm
 - https://www.tax.ny.gov/pdf/current_forms/st/st120_fill_in.pdf
 - https://www.tax.ny.gov/enforcement/audit/bwlresalealert.pdf

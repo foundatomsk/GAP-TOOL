@@ -33,6 +33,7 @@ promoted or dropped.
 - ~~2026-12-10: **Studio teach reels**~~ three rendered 10 Dec (contrast 16 Jan, three photos 20 Feb, one typeface 26 Feb after a 24 Feb studio post). Number: three of three.
 - ~~2026-12-10: **Drop 002 stripe-order diagrams**~~ drawn 10 Dec (`brands/freeport/print/drop-002/stripe-orders.svg`). Number: one page.
 - ~~2026-12-10: **First-touch prep per vetted lead**~~ written 10 Dec (`pipeline/first-touch-prep.md`, 12 blocks, Monshe held at verify). Number: one block per lead.
+- ~~2026-12-10: **Wholesale terms brief**~~ researched 10 Dec (`research/2026-12-10-wholesale-terms.md`: keystone, trial minimums, prepaid first orders, ST-120). Number: one brief.
 - ~~2026-12-10: **Pop-up hosts brief**~~ researched 10 Dec (`research/2026-12-10-popup-hosts.md`: two February markets, window platforms, the Certificate of Authority lead time). Number: one brief.
 - 2026-12-10: **A mock post per cleared lead**, once Leo clears a batch (W50 target 3): one image each in the lead's own words, labelled as a sample. Number: one per cleared lead.
 

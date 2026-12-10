@@ -35,6 +35,10 @@ piece. It is on the label too.
 [Leo]
 [label name, New York]
 
+Terms: Leo sets four numbers before this goes out (wholesale share, minimum, payment for door one, consignment
+yes or no); the norms and what they imply for these four pieces are in `research/2026-12-10-wholesale-terms.md`.
+Paperwork: our Certificate of Authority, the store's ST-120 on file, the order form with ship and cancel dates.
+
 Attach: `decks/wholesale-line-sheet.pdf` (one page) and `decks/wholesale-order-form.pdf` (one page: size grid per
 colourway, ship window, cancel date, terms, two signatures; the stockist deck `decks/drop-001-stockist/` only if they
 ask for more). Terms on the sheet are Leo's to fill (wholesale price, minimums, payment); nothing is quoted in the
