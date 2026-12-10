@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3.4in" height="3.4in" viewBox="0 0 1020.0 1020.0">
+<style><![CDATA[@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap');]]></style>
+
+<g transform="translate(510.0 510.0) scale(0.8) translate(-510.0 -510.0)"><g transform="rotate(-8 510.0 510.0)"><text x="510.0" y="550.0" font-family="Archivo, Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="190" font-weight="900" fill="#161616" text-anchor="middle" letter-spacing="-8" >FREEPORT</text></g>
+<g transform="rotate(9 280.0 700.0)">
+<rect x="20.0" y="585.0" width="520" height="230" rx="18.400000000000002" ry="18.400000000000002" fill="none" stroke="#161616" stroke-width="8.05"/>
+<rect x="37.71000000000001" y="602.71" width="484.58" height="194.57999999999998" rx="13.799999999999999" ry="13.799999999999999" fill="none" stroke="#161616" stroke-width="4.025"/>
+<text x="280.0" y="644.8" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="24.84" font-weight="500" fill="#161616" text-anchor="middle" letter-spacing="4.6000000000000005" >NEW YORK</text>
+<text x="280.0" y="736.8" font-family="Archivo, Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="82.8" font-weight="900" fill="#161616" text-anchor="middle" letter-spacing="-2.3000000000000003" >BONDED</text>
+<text x="280.0" y="782.8" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="20.7" font-weight="500" fill="#161616" text-anchor="middle" letter-spacing="4.6000000000000005" >NO. 001</text>
+</g>
+<g transform="rotate(12 760.0 210.0)"><rect x="570.0" y="140.0" width="380" height="206.4840182648402" rx="6.940639269406392" ry="6.940639269406392" fill="none" stroke="#161616" stroke-width="6.073059360730594"/>
+<circle cx="629.8630136986301" cy="199.86301369863014" r="26.894977168949772" fill="#161616"/>
+<circle cx="716.6210045662101" cy="199.86301369863014" r="26.894977168949772" fill="#161616"/>
+<circle cx="803.3789954337899" cy="199.86301369863014" r="26.894977168949772" fill="#161616"/>
+<circle cx="890.1369863013699" cy="199.86301369863014" r="26.894977168949772" fill="#161616"/>
+<circle cx="629.8630136986301" cy="286.62100456621005" r="26.894977168949772" fill="#161616"/>
+<circle cx="716.6210045662101" cy="286.62100456621005" r="26.894977168949772" fill="#161616"/>
+<circle cx="803.3789954337899" cy="286.62100456621005" r="26.894977168949772" fill="#161616"/>
+<circle cx="890.1369863013699" cy="286.62100456621005" r="26.894977168949772" fill="#161616"/></g>
+<g transform="rotate(-20 210.0 250.0)"><text x="210.0" y="280.0" font-family="Archivo, Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="96" font-weight="700" fill="#161616" text-anchor="middle" letter-spacing="4" >DECLARED</text></g>
+<g transform="rotate(4 740.0 810.0)"><text x="740.0" y="820.0" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="84" font-weight="500" fill="#161616" text-anchor="middle" letter-spacing="2" >40.7N 74.0W</text></g>
+<g transform="rotate(-3 510.0 390.0)"><rect x="90.0" y="350.0" width="840" height="80" fill="#161616"/><text x="510.0" y="410.0" font-family="Archivo, Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#F2F1EC" text-anchor="middle" letter-spacing="8" >PORT OF ENTRY</text></g>
+<g transform="rotate(16 550.0 370.0)">
+<rect x="400.0" y="305.0" width="300" height="130" rx="10.4" ry="10.4" fill="none" stroke="#161616" stroke-width="4.550000000000001"/>
+<rect x="410.01" y="315.01" width="279.98" height="109.97999999999999" rx="7.8" ry="7.8" fill="none" stroke="#161616" stroke-width="2.2750000000000004"/>
+<text x="550.0" y="338.8" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14.04" font-weight="500" fill="#161616" text-anchor="middle" letter-spacing="2.6" >DROP</text>
+<text x="550.0" y="390.8" font-family="Archivo, Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="46.800000000000004" font-weight="900" fill="#161616" text-anchor="middle" letter-spacing="-1.3" >001</text>
+<text x="550.0" y="416.8" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11.700000000000001" font-weight="500" fill="#161616" text-anchor="middle" letter-spacing="2.6" >CLEARED</text>
+</g></g>
+</svg>

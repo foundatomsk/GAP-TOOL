@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="5.5in" height="2.7in" viewBox="0 0 1650.0 810.0">
+<style><![CDATA[@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap');]]></style>
+
+<g transform="rotate(-4 825.0 405.0)">
+<rect x="75.0" y="60.0" width="1500" height="690.0" rx="55.2" ry="55.2" fill="none" stroke="#C4161C" stroke-width="24.150000000000002"/>
+<rect x="128.13" y="113.13000000000001" width="1393.74" height="583.74" rx="41.4" ry="41.4" fill="none" stroke="#C4161C" stroke-width="12.075000000000001"/>
+<text x="825.0" y="239.4" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="35.25891341256366" font-weight="500" fill="#C4161C" text-anchor="middle" letter-spacing="13.8" >FREEPORT · BONDED WAREHOUSE · NEW YORK</text>
+<text x="825.0" y="515.4000000000001" font-family="Archivo, Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="276.0" font-weight="900" fill="#C4161C" text-anchor="middle" letter-spacing="-6.9" >BONDED</text>
+<text x="825.0" y="653.4" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="48.24661810613944" font-weight="500" fill="#C4161C" text-anchor="middle" letter-spacing="13.8" >NO. 001-06 · HELD UNTIL CLEARED</text>
+</g>
+</svg>

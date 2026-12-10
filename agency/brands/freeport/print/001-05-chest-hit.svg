@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2.5in" height="1.4in" viewBox="0 0 750.0 420.0">
+<style><![CDATA[@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap');]]></style>
+
+<g transform="rotate(-4 375.0 210.0)">
+<rect x="45.0" y="60.0" width="660.0" height="300.0" rx="24.0" ry="24.0" fill="none" stroke="#C4161C" stroke-width="10.500000000000002"/>
+<rect x="68.10000000000001" y="83.10000000000001" width="613.8" height="253.79999999999998" rx="18.0" ry="18.0" fill="none" stroke="#C4161C" stroke-width="5.250000000000001"/>
+<text x="375.0" y="138.0" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="34.199999999999996" font-weight="500" fill="#C4161C" text-anchor="middle" letter-spacing="6.0" >DROP 001</text>
+<text x="375.0" y="258.0" font-family="Archivo, Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="109.74264705882352" font-weight="900" fill="#C4161C" text-anchor="middle" letter-spacing="-3.0" >FREEPORT</text>
+<text x="375.0" y="318.0" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="28.5" font-weight="500" fill="#C4161C" text-anchor="middle" letter-spacing="6.0" >MANIFEST · 001-05</text>
+</g>
+</svg>
