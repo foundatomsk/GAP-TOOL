@@ -83,9 +83,9 @@ Read the Tee Design Breakdown's rows: ArtifactData list on the dashboard
 (https://claude.ai/artifact/1saaFyQg6mxMmcGeTCPoYn), collection datasets,
 document tees, then fetch the asset it names with Artifact read. Save a slim
 copy as research/data/tees-YYYY-MM.csv and diff it against last month's file:
-new rows, dropped rows, changed prices. Recompute the twelve numbers in
-research/2026-12-10-tee-data.md for the new file and write
-research/YYYY-MM-DD-tee-data.md with the two tables side by side. Say in one
+new rows, dropped rows, changed prices. Run `python3 tools/tee_data.py research/data/tees-YYYY-MM.csv --diff
+research/data/tees-<previous>.csv` and paste its table and row changes into
+research/YYYY-MM-DD-tee-data.md. Say in one
 paragraph whether the three findings (the empty cell for forms and stamps,
 one ink is normal, boxy plus one colour prices at a $58 median) still hold.
 If the dashboard has not been re-tagged since last month, say so and stop;

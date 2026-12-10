@@ -80,6 +80,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Outreach skill gains a vet mode; client template gains intake and handoff
 - 2026-12-10 Small-shop leads vetted from press: two parked, eight with a specific gap
 - 2026-12-10 Freeport wholesale line sheet, one page, rows from the store catalog
 - 2026-12-10 Freeport: clearance brief and draft email for the trademark lawyer
@@ -87,4 +88,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Brand-side leads vetted from press: four parked, six with a specific gap
 - 2026-12-10 Platform-changes brief: Graph API version pin, grid crop, Squarespace API
 - 2026-12-10 Freeport press kit as one six-page PDF, built from the press folder
-- 2026-12-10 Customs Desk kit: visitor declaration card, ledger page, desk sign and stamp die
