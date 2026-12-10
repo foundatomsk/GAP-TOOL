@@ -80,20 +80,20 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Latest decisions
 
+- 2026-12-10: Costs and rates are arguments or quotes, never defaults in a tool: the margin calculator takes every cost on the command line and the research briefs mark every figure as an excerpt with its date.
+- 2026-12-10: A check's exit code is read directly, never through a pipe: `sh check.sh agency > log; echo $?`. One broken tool was pushed because `| tail -1` hid a traceback.
 - 2026-12-10: A tool that is not run by `check.sh` rots; every read-only tool gets a smoke run there (today, calendar, rename dry run), and every renderer goes in the rename tool's regenerate list.
 - 2026-12-10: The AI part is said once, first, in the scope email to a client and in the first line of the about page, then not repeated unless asked; the garment and the caption carry it for the label.
-- 2026-12-10: Stories are files for Leo's phone, never API posts: every story frame keeps the top 250 px and bottom 300 px clear and marks where the sticker goes, so the app adds the countdown or link and nothing is redrawn.
-- 2026-12-10: Say the AI part first, on the garment and in the caption; never let a render pass as a photo; never generate a photo of a person. The 2024 to 2026 backlashes (Selkie, Baggu, Gucci) came from AI found out or standing in for a real thing, not from AI said plainly (`research/2026-12-10-ai-disclosure.md`).
 
 All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Calendar preview marks hand-posted story frames
+- 2026-12-10 Margin calculator for the quotes; START-HERE page for Leo; weekly routine starts from the scaffold
 - 2026-12-10 Freeport sample-day sheet; client how-to-use note in the template
 - 2026-12-10 Weekly scaffold: fix a variable clash in the leads row
 - 2026-12-10 Weekly review scaffold reads the numbers from the files and carries the open list
 - 2026-12-10 Prose check for outward copy runs in check.sh
 - 2026-12-10 Shipping brief folded into policies, store README, drop day and the weekly review
 - 2026-12-10 Client skill; Studio Monthly and store set-up sheets in the client template
-- 2026-12-10 Client post templates (hook, photo, list) from brand.yaml; sample client rendered
-- 2026-12-10 Brand guide builds per client from brand.yaml; sample client gets its guide and marks
