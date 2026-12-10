@@ -14,3 +14,27 @@ Not candidates: WOODstack and ONLY NY run their own labels; Awake NY, Kith and S
 
 Next: open each store's site and feed, note what labels they carry and at what prices, and whether Drop 001's
 $62 to $150 fits. Then the stockist deck, by email draft, after Leo's yes.
+
+## The stockist email (draft; a Gmail draft for Leo after the name clears and the samples exist)
+
+Subject: A New York label for [store], six pieces, February
+
+Hi [first name],
+
+[One line on the store from its own shelves: a label it carries that tells us the fit, or the way the back room
+is hung.] We run a small label from a New York studio: every reference on a piece is declared on the woven label
+with its origin and coordinates, one red ink, printed here. The first drop is four pieces at $62 to $150, out
+Thursday 11 February.
+
+The line sheet is attached, with the wholesale terms we are proposing. Samples land [date]; we would bring them by
+rather than ship, if you would see them.
+
+One thing we say first: the drawing is done by an AI model at our studio, and a person decides and signs every
+piece. It is on the label too.
+
+[Leo]
+[label name, New York]
+
+Attach: `decks/wholesale-line-sheet.pdf` (one page; the stockist deck `decks/drop-001-stockist/` only if they ask
+for more). Terms on the sheet are Leo's to fill (wholesale price, minimums, payment); nothing is quoted in the
+email. One store per draft; Extra Butter's draft is a different email, written by Leo, because they are a client.

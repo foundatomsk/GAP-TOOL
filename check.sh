@@ -34,6 +34,9 @@ if want agency && [ -d agency ]; then
     (cd agency && python3 tools/squarespace_sync.py lint)
     echo "== agency: status report builds"
     (cd agency && python3 tools/status_report.py --print >/dev/null)
+    echo "== agency: day list, calendar and rename dry run"
+    (cd agency && python3 tools/today.py >/dev/null && python3 tools/today.py --week >/dev/null \
+        && python3 tools/calendar_preview.py --text >/dev/null && python3 tools/rename_label.py --to "Smoke Test" >/dev/null)
     echo "== agency: deck specs parse"
     (cd agency && python3 - <<'PY'
 import glob, sys, yaml

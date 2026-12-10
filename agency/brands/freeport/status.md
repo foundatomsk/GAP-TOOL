@@ -39,3 +39,4 @@
 - 2026-12-10: Sample client folder filled for the fictional Marlow Bakes (`clients/_sample-marlow-bakes/`): intake answered, brief, six status lines, email 1 as sent, handoff half ticked.
 - 2026-12-10: Proposed size grade written (`spec/size-grade.md`, S to XL around the M anchors, hoodie one inch wider); the blank's sheet replaces it, then the policies chart and catalog are filled.
 - 2026-12-10: Press outlet list written (`press/outlets.md`, fifteen desks by angle with evidence and a proposed order); no names, nobody contacted.
+- 2026-12-10: Stockist first-touch email drafted in `stockists.md` (attach the wholesale sheet; Extra Butter handled by Leo); check.sh now smoke-runs today.py, the calendar and a rename dry run.
