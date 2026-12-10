@@ -15,6 +15,7 @@ import calendar
 import datetime as dt
 import glob
 import os
+import re
 import sys
 from collections import defaultdict
 
@@ -59,6 +60,22 @@ def posts():
     return out
 
 
+def stories():
+    """{(date, account): n} hand-posted story frames from marketing/instagram/stories.md."""
+    out = defaultdict(int)
+    path = os.path.join(ROOT, "marketing", "instagram", "stories.md")
+    if not os.path.exists(path):
+        return out
+    for ln in open(path, encoding="utf-8"):
+        m = re.match(r"\|\s*(\d{4}-\d{2}-\d{2})\s*\|\s*([^|]+?)\s*\|", ln)
+        if m:
+            try:
+                out[(dt.date.fromisoformat(m.group(1)), m.group(2).strip().lower())] += 1
+            except ValueError:
+                pass
+    return out
+
+
 def months_of(rows):
     ms = sorted({(d.year, d.month) for d, *_ in rows})
     if not ms:
@@ -87,8 +104,9 @@ def text_table(rows):
     return "\n".join(lines).rstrip()
 
 
-def draw_month(img, x0, y0, y, m, rows, acct):
+def draw_month(img, x0, y0, y, m, rows, acct, story_days=None):
     dr = ImageDraw.Draw(img)
+    story_days = story_days or {}
     f_head, f_day, f_pill = font(18, True), font(13), font(11, True)
     dr.text((x0, y0), f"{calendar.month_name[m]} {y}", fill=INK, font=f_head)
     for i, wd in enumerate("M T W T F S S".split()):
@@ -105,6 +123,12 @@ def draw_month(img, x0, y0, y, m, rows, acct):
             cx, cy = x0 + col * CELL, top + week_i * CELL
             dr.rectangle([cx, cy, cx + CELL - 3, cy + CELL - 3], fill=FIELD if col >= 5 else PAPER, outline="#D6CFC2")
             dr.text((cx + 5, cy + 3), str(day), fill=MUTE, font=f_day)
+            n_st = story_days.get((dt.date(y, m, day), acct), 0)
+            if n_st:
+                # a small ring per story frame, top right of the cell: posted by hand, not by the API
+                for k in range(min(n_st, 3)):
+                    rx = cx + CELL - 14 - k * 9
+                    dr.ellipse([rx, cy + 5, rx + 6, cy + 11], outline=ACCOUNT_INK.get(acct, INK), width=1)
             for k, (pillar, fmt, status) in enumerate(by_day.get(day, [])[:2]):
                 col_ink = ACCOUNT_INK.get(acct, INK)
                 filled = status in ("approved", "published")
@@ -122,6 +146,7 @@ def draw_month(img, x0, y0, y, m, rows, acct):
 
 def render(rows, out=OUT):
     months = months_of(rows)
+    story_days = stories()
     accounts = [a for a in ("studio", "freeport") if any(r[1] == a for r in rows)]
     accounts += sorted({r[1] for r in rows} - set(accounts))
     mw = 7 * CELL + PAD
@@ -131,13 +156,13 @@ def render(rows, out=OUT):
     img = Image.new("RGB", (w, h), PAPER)
     dr = ImageDraw.Draw(img)
     dr.text((PAD, PAD), "Instagram calendar", fill=INK, font=font(22, True))
-    dr.text((PAD, PAD + 30), "outline draft, filled approved or published; square carousel, triangle reel", fill=MUTE, font=font(13))
+    dr.text((PAD, PAD + 30), "outline draft, filled approved or published; square carousel, triangle reel; rings are story frames posted by hand", fill=MUTE, font=font(13))
     y = PAD + 64
     for acct in accounts:
         n = sum(1 for r in rows if r[1] == acct)
         dr.text((PAD, y), f"@{acct}  {n} posts", fill=ACCOUNT_INK.get(acct, INK), font=font(16, True))
         for i, (yy, mm) in enumerate(months):
-            draw_month(img, PAD + i * mw, y + 28, yy, mm, rows, acct)
+            draw_month(img, PAD + i * mw, y + 28, yy, mm, rows, acct, story_days)
         y += block_h
     img.save(out)
     return out, len(rows), accounts, months
