@@ -57,7 +57,7 @@ Setup once credentials exist:
 
 ## client_email.py
 
-`python3 tools/client_email.py --client <slug> --render`: the launch email a Launch Kit hands over, 600 px wide, table layout with inline styles so mail clients render it, in the client's palette and type from `clients/<slug>/brand.yaml`. Three subject lines and the preheader sit in a comment at the top; every bracket is for the client to replace; the footer carries the unsubscribe link and the postal-address line the law asks for. Writes `deliverables/launch-email.html` and a PNG preview. Nothing is sent.
+`python3 tools/client_email.py --client <slug> --render`: the launch email a Launch Kit hands over, 600 px wide, table layout with inline styles so mail clients render it, in the client's palette and type from `clients/<slug>/brand.yaml`. Three subject lines and the preheader sit in a comment at the top; every bracket is for the client to replace; the footer carries the unsubscribe link and the postal-address line the law asks for. Writes `clients/<slug>/deliverables/launch-email.html` and a PNG preview. Nothing is sent.
 
 ## brand_guide.py
 
