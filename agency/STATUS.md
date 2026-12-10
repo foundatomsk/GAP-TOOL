@@ -91,11 +91,11 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Open items: Drop 002 widths by eye and the ink switch; quarter lead measure for the lookbook
+- 2026-12-10 Sizes table and the client how-to-use sheet cover the launch email
+- 2026-12-10 A day-4 sample frame rendered for every prepped lead (twelve in pipeline/mocks)
 - 2026-12-10 Drop 002 declarations carry the stripe spec's millimetre orders; thin bands unlabelled
 - 2026-12-10 Close of the block: weekly review, status board and review packet refreshed
 - 2026-12-10 Routines: the check gate before the weekly review, the re-tag diff, package re-time, palette change and sample day
 - 2026-12-10 check.sh requires every tool to be in tools/README.md; status lines for Freeport and the sample client
 - 2026-12-10 Four Drop 002 declaration posts for March (awning stripe, tube sock, lashing strap, barrier tape), held on the name and the yes to draw
-- 2026-12-10 Two March teach reels (one window, alt text) rendered and queued; previews and status refreshed
-- 2026-12-10 check.sh smoke-runs contrast, margin and the launch email (and fails if the sample email drifts); START-HERE points at the new sheets
-- 2026-12-10 Eight March studio posts queued and rendered (teach, process, work, studio, offer); previews refreshed
