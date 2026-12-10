@@ -231,7 +231,7 @@ def piece_001_04_back():
 
 def piece_001_05():
     # Cargo manifest, 16 x 3 in landscape strip, laid along the left sleeve
-    W, H = inch(16), inch(3)
+    W = inch(16)
     ink = RED
     g = []
     m = 60

@@ -104,7 +104,7 @@ h1{margin:56px 0 0;font:900 clamp(56px,10vw,132px)/.92 var(--display);letter-spa
 .foot{margin-top:80px;padding-top:20px;border-top:2px solid var(--ink);font:500 14px/1.6 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 @media (max-width:640px){.form{grid-template-columns:1fr}.form div:nth-child(odd){border-right:0}}
 """
-    body = f"""<div class="page">
+    body = """<div class="page">
 <div class="e"><span>Freeport · New York</span><span>Drop 001 · Port of Entry · opens 11 February 2027, 11:00</span></div>
 <h1>Goods from everywhere, declared in New York.</h1>
 <p class="lede">Six pieces, one red ink, printed in New York. Every reference on every piece is listed on a woven label at the hem, with where it came from.</p>

@@ -98,7 +98,7 @@ spec = {
         {"type": "table", "headline": "Terms (draft)",
          "head": ["Item", "Draft"],
          "rows": [
-             ["Wholesale", "To be set by Leo (placeholder: 50% of retail)"],
+             ["Wholesale", "To be set by Leo (placeholder: 50% of retail; norms in research/2026-12-10-wholesale-terms.md)"],
              ["Minimum", "To be set by Leo (placeholder: 12 units per style, two sizes)"],
              ["Sizes", "S to XL"],
              ["Run", "100 to 150 units per piece, one print run"],
@@ -106,7 +106,7 @@ spec = {
          ],
          "body": "Orders are confirmed by a person at the studio. Nothing in this deck is a contract."},
         {"type": "next", "headline": "Next",
-         "action": f"Tell us which pieces and sizes you want to see when samples land.",
+         "action": "Tell us which pieces and sizes you want to see when samples land.",
          "date": "Reply by 20 January 2027"},
     ],
 }
