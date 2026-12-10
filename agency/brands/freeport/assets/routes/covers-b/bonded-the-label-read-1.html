@@ -41,7 +41,7 @@ html,body { margin:0; width:1080px; height:1350px; background:var(--paper); colo
 /* Design pass, 10 Dec 2026: the content fills the frame down to the stamp, and the stamp lands on the paper it clears. */
 .post { padding-bottom:196px; }
 .stamp { font-size:28px; padding:16px 22px; bottom:128px; z-index:2; }
-.post > .figure:has(+ .stamp) { flex:1 1 auto; height:auto !important; min-height:240px; }
+.post > .figure:has(+ .stamp), .post > .crop:has(+ .stamp) { flex:1 1 auto; height:auto !important; min-height:240px; }
 .post > .big + .lede + .table, .post > .big + .lede + .figure { margin-top:auto; }
 .post > .big + .lede + .table ~ .ask { margin-bottom:24px; }
 .cover-art { margin-top:40px; flex:1 1 auto; min-height:300px; border:2px solid var(--ink); position:relative; overflow:hidden; background:var(--paper); }

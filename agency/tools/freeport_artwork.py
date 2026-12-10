@@ -283,7 +283,8 @@ def piece_001_06():
 
 
 def label(piece_no, goods):
-    # Woven label, 2 x 2.75 in, ink on label ground (ground colour is the thread base)
+    # Woven label, 2 x 2.75 in, ink on label ground (ground colour is the thread base). Design pass: the goods are
+    # numbered, the coordinates stand in a ledger column, the sign-off sits at the foot like the bottom of a form.
     W, H = inch(2), inch(2.75)
     ink = BLACK
     g = []
@@ -294,20 +295,24 @@ def label(piece_no, goods):
     g.append(line(m, m + 54, W - m, m + 54, ink, 3))
     y = m + 100
     g.append(text(m, y, "GOODS TO DECLARE", 24, 700, DISPLAY, ink, "start", 2))
-    y += 36
-    for desc, origin, coords in goods:
-        g.append(text(m, y, desc, 21, 400, MONO, ink))
-        y += 28
-        g.append(text(m, y, f"{origin} · {coords}", 21, 400, MONO, ink))
-        y += 40
-    y += 10
-    g.append(text(m, y, "Designed by a model.", 22, 500, MONO, ink))
-    y += 30
-    g.append(text(m, y, "Cleared by a person.", 22, 500, MONO, ink))
-    y += 46
-    g.append(text(m, y, "Printed in New York · 1 ink", 19, 400, MONO, ink))
-    y += 26
-    g.append(text(m, y, "7.5 oz cotton · wash cold", 19, 400, MONO, ink))
+    g.append(text(W - m, y, f"{len(goods):02d}", 24, 700, DISPLAY, ink, "end", 1))
+    y += 40
+    for i, (desc, origin, coords) in enumerate(goods):
+        g.append(text(m, y, f"{i + 1:02d}", 21, 500, MONO, ink))
+        g.append(text(m + 44, y, desc, 21, 400, MONO, ink))
+        y += 27
+        g.append(text(m + 44, y, origin, 21, 400, MONO, ink))
+        g.append(text(W - m, y, coords, 21, 400, MONO, ink, "end"))
+        y += 13
+        g.append(f'<line x1="{m + 44}" y1="{y}" x2="{W - m}" y2="{y}" stroke="{ink}" stroke-width="1.5" stroke-dasharray="3 5"/>')
+        y += 27
+    # the foot of the form
+    g.append(line(m, H - m - 158, W - m, H - m - 158, ink, 3))
+    g.append(text(m, H - m - 122, "Designed by a model.", 22, 500, MONO, ink))
+    g.append(text(m, H - m - 92, "Cleared by a person.", 22, 500, MONO, ink))
+    g.append(line(m, H - m - 70, W - m, H - m - 70, ink, 1.5))
+    g.append(text(m, H - m - 40, "Printed in New York · 1 ink", 19, 400, MONO, ink))
+    g.append(text(m, H - m - 14, "7.5 oz cotton · wash cold", 19, 400, MONO, ink))
     return f"label-declaration-{piece_no}.svg", svg(2, 2.75, "\n".join(g), bg=PAPER)
 
 

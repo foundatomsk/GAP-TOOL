@@ -6,12 +6,21 @@
 <text x="564" y="72" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="22" font-weight="500" fill="#C4161C" text-anchor="end" letter-spacing="1" >No. 001-06</text>
 <line x1="36" y1="90" x2="564" y2="90" stroke="#161616" stroke-width="3"/>
 <text x="36" y="136" font-family="Archivo, Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#161616" text-anchor="start" letter-spacing="2" >GOODS TO DECLARE</text>
-<text x="36" y="172" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="21" font-weight="400" fill="#161616" text-anchor="start" letter-spacing="0" >Bonded warehouse stamp</text>
-<text x="36" y="200" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="21" font-weight="400" fill="#161616" text-anchor="start" letter-spacing="0" >New York · 40.7N 74.0W</text>
-<text x="36" y="240" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="21" font-weight="400" fill="#161616" text-anchor="start" letter-spacing="0" >Hold until cleared</text>
-<text x="36" y="268" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="21" font-weight="400" fill="#161616" text-anchor="start" letter-spacing="0" >Everywhere · —</text>
-<text x="36" y="318" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="22" font-weight="500" fill="#161616" text-anchor="start" letter-spacing="0" >Designed by a model.</text>
-<text x="36" y="348" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="22" font-weight="500" fill="#161616" text-anchor="start" letter-spacing="0" >Cleared by a person.</text>
-<text x="36" y="394" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="19" font-weight="400" fill="#161616" text-anchor="start" letter-spacing="0" >Printed in New York · 1 ink</text>
-<text x="36" y="420" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="19" font-weight="400" fill="#161616" text-anchor="start" letter-spacing="0" >7.5 oz cotton · wash cold</text>
+<text x="564" y="136" font-family="Archivo, Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#161616" text-anchor="end" letter-spacing="1" >02</text>
+<text x="36" y="176" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="21" font-weight="500" fill="#161616" text-anchor="start" letter-spacing="0" >01</text>
+<text x="80" y="176" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="21" font-weight="400" fill="#161616" text-anchor="start" letter-spacing="0" >Bonded warehouse stamp</text>
+<text x="80" y="203" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="21" font-weight="400" fill="#161616" text-anchor="start" letter-spacing="0" >New York</text>
+<text x="564" y="203" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="21" font-weight="400" fill="#161616" text-anchor="end" letter-spacing="0" >40.7N 74.0W</text>
+<line x1="80" y1="216" x2="564" y2="216" stroke="#161616" stroke-width="1.5" stroke-dasharray="3 5"/>
+<text x="36" y="243" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="21" font-weight="500" fill="#161616" text-anchor="start" letter-spacing="0" >02</text>
+<text x="80" y="243" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="21" font-weight="400" fill="#161616" text-anchor="start" letter-spacing="0" >Hold until cleared</text>
+<text x="80" y="270" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="21" font-weight="400" fill="#161616" text-anchor="start" letter-spacing="0" >Everywhere</text>
+<text x="564" y="270" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="21" font-weight="400" fill="#161616" text-anchor="end" letter-spacing="0" >—</text>
+<line x1="80" y1="283" x2="564" y2="283" stroke="#161616" stroke-width="1.5" stroke-dasharray="3 5"/>
+<line x1="36" y1="631.0" x2="564" y2="631.0" stroke="#161616" stroke-width="3"/>
+<text x="36" y="667.0" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="22" font-weight="500" fill="#161616" text-anchor="start" letter-spacing="0" >Designed by a model.</text>
+<text x="36" y="697.0" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="22" font-weight="500" fill="#161616" text-anchor="start" letter-spacing="0" >Cleared by a person.</text>
+<line x1="36" y1="719.0" x2="564" y2="719.0" stroke="#161616" stroke-width="1.5"/>
+<text x="36" y="749.0" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="19" font-weight="400" fill="#161616" text-anchor="start" letter-spacing="0" >Printed in New York · 1 ink</text>
+<text x="36" y="775.0" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="19" font-weight="400" fill="#161616" text-anchor="start" letter-spacing="0" >7.5 oz cotton · wash cold</text>
 </svg>
