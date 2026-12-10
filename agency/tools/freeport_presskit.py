@@ -138,10 +138,10 @@ def fig(src, cap, sub=""):
     return f'<div class="fig"><img src="{rel}"><div class="cap"><b>{cap}</b>{" · " + sub if sub else ""}</div></div>'
 
 
-def page(body, foot_right, cls=""):
+def page(body, foot_right, cls="", kind="Press kit"):
     stamp = '<div class="stamp">DRAFT<small>NAME UNDER SEARCH · NOT FOR RELEASE</small></div>'
     head = ('<div class="head"><div class="n">FREEPORT</div>'
-            '<div class="r">Press kit · Drop 001 · Port of Entry<br>Thursday 11 February 2027</div></div>') if cls != "cover" else ""
+            f'<div class="r">{kind} · Drop 001 · Port of Entry<br>Thursday 11 February 2027</div></div>') if cls != "cover" else ""
     return (f'<section class="page {cls}">{head}{stamp}{body}'
             f'<div class="foot"><span>Freeport · High Tide Studios · New York</span><span>{foot_right}</span></div></section>')
 

@@ -39,7 +39,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: lawyer's clearance pack written (`legal/clearance-brief.md`, `legal/email-to-lawyer.md`): mark and goods, the four names with the excerpted records, five questions, the two held pieces. Waiting on Leo: pick counsel, fill the brackets, send.
+- **freeport**: 2026-12-10: wholesale line sheet built from the catalog (`decks/line-sheet.pdf`, one page); wholesale, minimums and payment are blanks. Waiting on Leo: those three numbers, then whether the sheet and the stockist deck may go out once the name clears.
   (`brands/freeport/status.md`)
 
 ## Instagram queue
@@ -67,6 +67,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 - `decks/2026-12-10-sample-proposal` (PDF)
 - `decks/2026-12-10-studio-capabilities` (PDF)
 - `brands/freeport/decks/drop-001-line-sheet.pdf` (PDF)
+- `brands/freeport/decks/line-sheet.pdf` (PDF)
 
 ## Latest decisions
 
@@ -79,6 +80,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Freeport: clearance brief and draft email for the trademark lawyer
 - 2026-12-10 Grid preview: each account's Instagram queue laid out as its profile grid
 - 2026-12-10 Brand-side leads vetted from press: four parked, six with a specific gap
 - 2026-12-10 Platform-changes brief: Graph API version pin, grid crop, Squarespace API
@@ -86,4 +88,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Customs Desk kit: visitor declaration card, ledger page, desk sign and stamp die
 - 2026-12-10 check.sh and a CI workflow: every fast check in the repository in one run
 - 2026-12-10 Customs Desk: a one-table pop-up concept for Drop 001 launch day
-- 2026-12-10 Three post-drop Freeport posts; studio site copy for services and the Gap Tool page
