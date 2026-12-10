@@ -5,6 +5,8 @@
 a cost estimate: packaging rows are blank in `quotes/comparison.md` until quotes land. The name must
 clear before any of it is printed.*
 
+![the kit](../assets/packaging/contact-sheet.png)
+
 ## The rule
 
 A Freeport order arrives the way goods arrive at a port: declared, sealed, stamped, and in plain
