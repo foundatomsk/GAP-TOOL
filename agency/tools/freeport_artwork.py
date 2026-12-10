@@ -21,6 +21,7 @@ ROOT = os.path.join(HERE, "..")
 OUT = os.path.join(ROOT, "brands", "freeport", "print")
 PREVIEWS = os.path.join(ROOT, "brands", "freeport", "assets", "previews")
 MOCKUPS = os.path.join(ROOT, "brands", "freeport", "assets", "mockups")
+PRODUCTS = os.path.join(ROOT, "brands", "freeport", "assets", "products")
 
 DPI = 300
 # The label's working name. Every print file, post and queue file is written with
@@ -415,6 +416,17 @@ def main():
         page = mockup(name, shape, colour, prints, title)
         render(page, os.path.join(MOCKUPS, name + ".png"), 1000, 1000)
         print("mockup", name)
+        # Store product image: the same mockup on paper at 2000 x 2000 (brand/sizes.md), no caption
+        os.makedirs(PRODUCTS, exist_ok=True)
+        with open(page, encoding="utf-8") as f:
+            html = f.read()
+        html = (html.replace("background:#E9E7E1", f"background:{PAPER}")
+                    .replace("<style>", "<style>html{zoom:2}.cap{display:none}", 1))
+        ppage = os.path.join(PRODUCTS, name + ".html")
+        with open(ppage, "w", encoding="utf-8") as f:
+            f.write(html)
+        render(ppage, os.path.join(PRODUCTS, name + ".png"), 2000, 2000)
+        print("product", name)
 
 
 if __name__ == "__main__":

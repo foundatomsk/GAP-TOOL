@@ -1,0 +1,11 @@
+/* High Tide Studios palette and type, direction D1 (paper & ink). Source of truth with brand.md. */
+:root {
+  --ink: #141414;      /* text, logo */
+  --paper: #f4efe6;    /* backgrounds */
+  --accent: #d8321f;   /* one per layout, max */
+  --muted: #7a756d;    /* captions, rules, labels */
+  --field: #e4ddd0;    /* placeholders, image wells */
+  --display: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --text: Georgia, "Times New Roman", serif;
+  --label: "SF Mono", Menlo, Consolas, monospace;
+}

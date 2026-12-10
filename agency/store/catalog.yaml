@@ -14,7 +14,8 @@ products:
       Seven marks heaped on the left chest, one ink, three inches. The back
       declares all seven and where each is from. 7.5 oz cotton, boxy.
       Designed by a model. Cleared by a person.
-    images: []
+    images:  # flat mockups, 2000 x 2000, until photography
+      - brands/freeport/assets/products/001-01b-front.png
     tags: [freeport, drop-001, tee]
     variants:
       - { sku: FP-001-01-OW-S, option: Colour/Size, value: Off-white / S, stock: 0 }
@@ -51,7 +52,9 @@ products:
       A three-inch FREEPORT stamp on the chest, tilted four degrees. The full
       customs declaration for the drop on the back, twelve inches tall, with
       coordinates. One red ink.
-    images: []
+    images:  # flat mockups, 2000 x 2000, until photography
+      - brands/freeport/assets/products/001-03-front.png
+      - brands/freeport/assets/products/001-03-back.png
     tags: [freeport, drop-001, tee]
     variants:
       - { sku: FP-001-03-WH-M, option: Colour/Size, value: White / M, stock: 0 }
@@ -64,7 +67,9 @@ products:
     description: >
       The house mark built from a 2x4 stud grid in our own proportions,
       puff-printed so the studs stand up. Declared: stud grid, Billund.
-    images: []
+    images:  # flat mockups, 2000 x 2000, until photography
+      - brands/freeport/assets/products/001-04-front.png
+      - brands/freeport/assets/products/001-04-back.png
     tags: [freeport, drop-001, tee]
     variants:
       - { sku: FP-001-04-OW-M, option: Colour/Size, value: Off-white / M, stock: 0 }
@@ -77,7 +82,8 @@ products:
     description: >
       A cargo manifest runs down the left sleeve, line by line: the drop's six
       pieces, weights and ports. Small chest hit on the front.
-    images: []
+    images:  # flat mockups, 2000 x 2000, until photography
+      - brands/freeport/assets/products/001-05-front.png
     tags: [freeport, drop-001, long-sleeve]
     variants:
       - { sku: FP-001-05-HT-M, option: Colour/Size, value: Heather / M, stock: 0 }
@@ -90,7 +96,8 @@ products:
     description: >
       Heavyweight hoodie, one red BONDED stamp on the chest, the declaration
       label at the hem. The quiet piece.
-    images: []
+    images:  # flat mockups, 2000 x 2000, until photography
+      - brands/freeport/assets/products/001-06-front.png
     tags: [freeport, drop-001, hoodie]
     variants:
       - { sku: FP-001-06-BK-M, option: Colour/Size, value: Black / M, stock: 0 }
