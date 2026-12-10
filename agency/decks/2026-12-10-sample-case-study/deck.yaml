@@ -1,0 +1,56 @@
+# Sample case-study deck: the third deck type the /deck skill names (proposal, pitch, case study). Text only,
+# in the capabilities deck's own facts and nothing more (research/2026-12-10-capabilities-deck.md). The two images
+# are the studio's own typographic Work posts, not client photographs; Leo confirms the client name and whether
+# the store's photos may be used before this leaves the building. Every claim is the deck's; no results beyond it.
+title: Extra Butter · The Metrocard Tee
+client: Extra Butter (case study, from the studio's own deck)
+kind: Case study
+theme: editorial
+date: 10 December 2026
+slides:
+  - type: cover
+    title: The Metrocard Tee
+    subtitle: Case study · Extra Butter, New York · summer 2026 · a drop graphic
+
+  - type: statement
+    headline: The brief
+    body: A store tee for Extra Butter that could only be from New York, without printing New York. One graphic, a tee and a baby tee, three colourways.
+
+  - type: three
+    headline: The method
+    cols:
+      - label: One object
+        text: The transit fare card everyone in the city carried and nobody looked at. A mundane object as the structure.
+      - label: The name inside it
+        text: The store's name set as the card itself, in the card's own proportions. The object does the saying.
+      - label: Printed small
+        text: On the chest, at the size of the real card. Pushed just far enough that it reads as a card first and a logo second.
+
+  - type: image
+    headline: The graphic
+    src: ../../marketing/instagram/assets/2027-01-11-work-metrocard-tee-1.png
+    caption: From the studio's Work post on the tee (typographic, not a product photograph)
+    body: Tee and baby tee. Navy, antique white, light blue. Summer 2026.
+
+  - type: statement
+    headline: What the store said
+    body: "“Gonna tell our kids this was city currency.” Extra Butter, 17 August 2026."
+
+  - type: bullets
+    headline: What was handed over
+    items:
+      - One print-ready graphic with placement and colour specs for the chest
+      - Two blanks, three colourways, specified for the printer
+      - Source files, the store's
+    body: Scoped as a drop graphic; quoted per job.
+
+  - type: image
+    headline: The same method, elsewhere
+    src: ../../marketing/instagram/assets/2027-01-11-work-metrocard-tee-2.png
+    caption: The second frame of the Work post
+    body: A mundane object as the structure is how the studio draws for clothes. The rule carries into our own label, where every object is declared on the garment.
+
+  - type: next
+    headline: Next
+    action: Tell us the drop, and the date it has to be ready.
+    date: Quoted after one call
