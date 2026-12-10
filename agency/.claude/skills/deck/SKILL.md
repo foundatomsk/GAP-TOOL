@@ -19,7 +19,7 @@ Input: a client folder or a one-line brief. Output: a folder in `decks/` with th
 9. Next step: one action, one date.
 
 ## Rules
-- Use `brand/deck-template.pptx` if it exists; otherwise build it first from `brand/brand.md` and save it there.
+- Build with `python3 tools/deck_build.py decks/<folder>/deck.yaml --pdf` (slide types in the script's docstring; brand palette and type built in). Copy `decks/2026-12-10-sample-proposal/deck.yaml` as the starting spec. Make a `.pptx` only if the client asks for one.
 - One idea per slide, headline states the point, body under 40 words.
 - Every number comes from `CLAUDE.md` or the brief. No invented metrics.
 - Save as `decks/YYYY-MM-DD-<client>-<type>/`, export PDF, write `notes.md`, draft the cover email in Gmail. Do not send.

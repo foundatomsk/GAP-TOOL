@@ -1,0 +1,69 @@
+# Sample proposal. The client is fictional (Marlow Bakes, the bakery from the studio's own posts);
+# it exists to show the deck template and the Launch Kit structure. Every number is from CLAUDE.md.
+title: Marlow Bakes · Proposal
+client: Marlow Bakes (sample, fictional)
+kind: Proposal
+date: 10 December 2026
+slides:
+  - type: cover
+    title: Marlow Bakes
+    subtitle: Proposal · Launch Kit · 10 December 2026
+
+  - type: statement
+    headline: What we heard
+    body: "“We’ve been open since 2019 and we want to look like we’ve been here since 1979. The shop sells out by noon; the website sells nothing.”"
+
+  - type: three
+    headline: The gap
+    cols:
+      - label: Identity
+        text: The wordmark is a default font set in a default colour. It says nothing the storefront doesn't say better.
+      - label: Store
+        text: Twelve products, nine without photos, prices in three formats. Nothing is findable from Instagram.
+      - label: Feed
+        text: Posts when there is time. No pattern, no ask, no link that works.
+
+  - type: statement
+    headline: The idea
+    body: A bakery that looks forty years older than it is. One serif, one line of facts under it, paper everywhere, and a store that reads like the counter.
+
+  - type: bullets
+    headline: What we'll make
+    items:
+      - Wordmark, palette, type and a one-page guide
+      - Squarespace set-up with 12 products and a product-image template
+      - 12 Instagram posts, scheduled, in the grid pattern
+      - One launch email
+
+  - type: image
+    headline: How it looks
+    src: ../../marketing/instagram/assets/2027-01-25-work-wordmark-five-slides-4.png
+    caption: Wordmark route, draft · from the studio's post queue
+
+  - type: table
+    headline: Fourteen days
+    head: [Days, Milestone, From you]
+    rows:
+      - ["1 to 2", "Discovery call, brief signed off", "One hour, the product list, your photos"]
+      - ["3 to 6", "Wordmark and palette, two routes", "Pick one by day 7"]
+      - ["7 to 10", "Store built, 12 products loaded", "Prices and stock"]
+      - ["11 to 13", "12 posts drafted and scheduled", "Approve in one sitting"]
+      - ["14", "Launch email goes out", "Press send"]
+
+  - type: price
+    headline: Price
+    price: $4,500
+    body: Fixed. Half on signing, half on launch.
+    included:
+      - Everything on the list, in 14 days
+      - Source files, yours
+      - Two rounds of changes on each piece
+    extra:
+      - Photography (we can book it)
+      - Studio Monthly after launch, $1,200 a month
+
+  - type: next
+    headline: Next step
+    body: A person at High Tide reviews this proposal before it is sent, and signs the work off at each milestone.
+    action: One call, thirty minutes, to confirm the product list and the start date.
+    date: This week

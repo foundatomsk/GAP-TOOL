@@ -30,3 +30,7 @@ The studio's first 12 Instagram posts (ideation section 5) as draft queue files 
 ## render_pdf.js
 
 `node tools/render_pdf.js in.html out.pdf [width] [height]`: HTML to PDF with Playwright, for line sheets and decks.
+
+## deck_build.py
+
+`python3 tools/deck_build.py decks/<folder>/deck.yaml --pdf`: a YAML spec (cover, statement, bullets, three, table, price, next, image) to a 16:9 HTML deck and PDF in the studio brand. Warns when a body passes 40 words.
