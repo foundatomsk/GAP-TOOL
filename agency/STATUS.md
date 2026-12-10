@@ -89,11 +89,11 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Tools README: the campaign kit entry
+- 2026-12-10 Site contact page copy, draft 01
+- 2026-12-10 Freeport folder index covers the new sheets; photo folders ready for sample day
+- 2026-12-10 Weekly review and packet refreshed for the block's later work
 - 2026-12-10 today.py warns when the Instagram token is about to expire; credentials page uses house brackets
 - 2026-12-10 Instagram credentials and image-hosting how-to for the first post
 - 2026-12-10 Open items and two decisions from today's work
 - 2026-12-10 Calendar preview marks hand-posted story frames
-- 2026-12-10 Margin calculator for the quotes; START-HERE page for Leo; weekly routine starts from the scaffold
-- 2026-12-10 Freeport sample-day sheet; client how-to-use note in the template
-- 2026-12-10 Weekly scaffold: fix a variable clash in the leads row
-- 2026-12-10 Weekly review scaffold reads the numbers from the files and carries the open list
