@@ -23,6 +23,10 @@ Setup once credentials exist:
 
 `python3 tools/freeport_stories.py --render` writes six 1080 x 1920 story frames to `brands/freeport/assets/stories/` (seven days, declaration, three days, tomorrow, today, declared). Stories cannot be posted by API, so they are files for Leo's phone; the top 250 px and bottom 300 px stay clear for the story UI, and a dashed box marks where the countdown or link sticker goes in the app. Reuses the post CSS and the stamp.
 
+## studio_stories.py
+
+`python3 tools/studio_stories.py --render` writes six 1080 x 1920 launch-week story frames to `marketing/instagram/assets/stories/` (hello, how a job runs, two routes, ask us, the folder, three jobs), for hand posting from 6 January 2027. Same safe zones and sticker boxes as the Freeport set.
+
 ## calendar_preview.py
 
 `python3 tools/calendar_preview.py` writes `marketing/instagram/calendar.png`: the queue as month grids, one row of months per account; outlined boxes are drafts, filled ones approved or published, a square marks a carousel and a triangle a reel. `--text` prints the same as a table. Read it for cadence (gaps over a week, the same pillar twice running, both accounts on one day); the grid preview shows how the feed looks, this shows when it moves.

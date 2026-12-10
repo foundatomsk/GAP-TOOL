@@ -39,7 +39,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: Sample case-study deck built (`decks/2026-12-10-sample-case-study/`, Metrocard Tee, eight slides, editorial theme); the /deck skill now has a starting spec for each deck type.
+- **freeport**: 2026-12-10: Studio launch-week stories rendered (six frames, `marketing/instagram/assets/stories/`, `tools/studio_stories.py`) for hand posting from 6 Jan; the first frame says the AI part first.
   (`brands/freeport/status.md`)
 
 ## Instagram queue
@@ -84,6 +84,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Sample case-study deck: the Metrocard Tee in the deck's own facts
 - 2026-12-10 Client template: the five emails a job needs
 - 2026-12-10 Drop 001 quote pack: printer and label RFQs, blank comparison
 - 2026-12-10 Freeport drop-week stories: six 1080 x 1920 frames for hand posting
@@ -91,4 +92,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Studio about page copy: the AI part first, two routes
 - 2026-12-10 Customs Desk run of show, kit list and ledger coordinate pages
 - 2026-12-10 Calendar preview: the queue as month grids per account
-- 2026-12-10 today.py: the day's list in one screen

@@ -34,3 +34,4 @@
 - 2026-12-10: Quote pack written (`quotes/`: printer RFQ with the twelve questions and the attachment list, label RFQ, blank comparison with a landed-cost table). Leo sends three of each after the name clears; nothing sent.
 - 2026-12-10: Client email templates added to the template folder (`clients/_template/emails.md`: scope and quote, kickoff, first look, handoff, a month on); the AI part is said in the first one.
 - 2026-12-10: Sample case-study deck built (`decks/2026-12-10-sample-case-study/`, Metrocard Tee, eight slides, editorial theme); the /deck skill now has a starting spec for each deck type.
+- 2026-12-10: Studio launch-week stories rendered (six frames, `marketing/instagram/assets/stories/`, `tools/studio_stories.py`) for hand posting from 6 Jan; the first frame says the AI part first.
