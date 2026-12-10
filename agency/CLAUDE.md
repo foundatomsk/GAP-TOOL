@@ -7,9 +7,14 @@ studio's memory; chat is not.
 
 ## Who we are
 
-- **Name:** High Tide Studios, New York. Site: hightidestudios.com.
-- **What we do:** design for brands and for ourselves: identity, Instagram,
-  store graphics, decks, and apparel under our own labels.
+- **Name:** High Tide Studios, New York. Site: hightidestudios.com. **Open:** the studio's
+  own capabilities deck says "Hitai Studio", hitaistudio.com, info@hitaistudio.com; Leo
+  confirms which is public (see `research/2026-12-10-capabilities-deck.md`).
+- **What we do:** experiential design and clothing graphics for independent
+  brands (the deck's words): drop graphics, capsules, pop-ups; plus identity,
+  Instagram, store graphics and decks for smaller clients, and apparel under our
+  own labels. Case studies: adidas × Runner's World, Nike × Notre, Extra Butter,
+  Grow-Good × Cardi B, New Balance, Merrell.
 - **Owner:** Leo, creative director. Final say on anything a client or the
   public sees, on money, on legal, and on anything with another company's mark.
 - **Run by:** Claude designs, writes, researches and schedules. A person
@@ -22,11 +27,18 @@ studio's memory; chat is not.
 | High Tide Studios | the studio itself: services, Instagram, site | this folder | live |
 | Freeport (working name) | New York streetwear sub-brand, "goods from everywhere, declared in New York" | `brands/freeport/` | proposal, Draft 01, not yet cleared |
 
-Still open from the intake: services and prices for client work, current
-clients, the studio's own voice beyond what the Freeport brief establishes.
+Still open from the intake: the public name (High Tide Studios or Hitai Studio),
+whether we sell packages, scoped jobs, or both, and current clients.
 See `research/2026-12-10-ideation.md` for options.
 
 ## Services and pricing (client work; draft, confirm with Leo)
+
+The capabilities deck sells three scoped jobs with no list price: **a drop graphic**
+(one to three print-ready graphics with placement and colour specs), **a capsule**
+(a set that holds together plus launch graphics), **a pop-up** (layout, fixtures,
+signage, one thing to do). Quote per job. The packages below are a draft for
+smaller clients; Leo decides whether both lists stand.
+
 
 | Package | What's included | Price | Turnaround |
 |---|---|---|---|
@@ -55,9 +67,13 @@ See `research/2026-12-10-ideation.md` for options.
 
 ## Data sources
 
-- **Tee Design Breakdown** (dashboard): 712 tees from 247 brands, tagged from
-  product photos on 2 and 3 December 2026. Price quartiles $34 / $48 / $65.
-  Re-tag monthly so the gap table in the Freeport brief stays current.
+- **Tee Design Breakdown** (dashboard, https://claude.ai/artifact/1saaFyQg6mxMmcGeTCPoYn):
+  712 tees from 247 brands, tagged from product photos on 2 and 3 December 2026.
+  Price quartiles $34 / $48 / $65. The rows live in the dashboard's `datasets/tees`
+  file (read it with the Artifact tools); a slim copy and the worked numbers are in
+  `research/2026-12-10-tee-data.md`. Re-tag monthly and diff.
+- **Hitai Studio capabilities deck** (Slides, https://claude.ai/artifact/4pKEt32EA6h4zkSihA5Bdw):
+  the studio's own case studies and offers; see `research/2026-12-10-capabilities-deck.md`.
 - **Freeport brief, Draft 01**: https://claude.ai/artifact/Bk36Xpu76BdK4aZ2hmnLGV
 - Hypebeast blocks automated readers. Use search excerpts, or browse it from
   Leo's computer via Remote Control.
