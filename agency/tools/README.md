@@ -131,6 +131,10 @@ The studio's first 13 Instagram posts (ideation section 5) as draft queue files 
 
 `python3 tools/freeport_linesheet.py`: the one-page wholesale line sheet in `brands/freeport/decks/wholesale-line-sheet.pdf`, rows from `store/catalog.yaml` (so it never disagrees with the store), wholesale and minimums left blank until Leo sets them, held pieces unpriced; and `wholesale-order-form.pdf`, the one-page order form with a size grid per colourway, ship window, cancel date and terms.
 
+## freeport_lookbook.py
+
+`python3 tools/freeport_lookbook.py`: the Drop 001 lookbook shell, eight letter pages (cover, the method, one per cleared piece with three photo slots, the Customs Desk, the fact sheet) from the catalog. A slot shows the sample-day select when `brands/freeport/assets/photos/` has it, else the flat render or a dashed box naming the frame it waits for. Rebuild after 22 January with the same command. Writes `brands/freeport/decks/lookbook.html` and `.pdf`.
+
 ## freeport_drop002.py
 
 `python3 tools/freeport_drop002.py --render`: the Drop 002 stripe orders as one spec page (six sequences as bars, millimetre widths, objects and ports) in `brands/freeport/print/drop-002/`. No garments.

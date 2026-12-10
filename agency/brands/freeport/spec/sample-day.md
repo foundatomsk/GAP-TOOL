@@ -28,7 +28,7 @@ line and to the printer the same day.
 
 Background: the label's paper (`#F2F1EC`, a roll or a sheet), daylight from one side, no mixed light. Camera or a phone
 on a stand; shoot RAW or the largest JPEG; square crop in mind for the store. File names:
-`001-0N-<view>-<nn>.jpg` into `assets/photos/raw/`, selects into `assets/photos/`.
+`001-0N-<view>-<nn>.jpg` into `assets/photos/raw/`, selects into `assets/photos/`, named as the lookbook reads them (`assets/photos/README.md`); then `python3 tools/freeport_lookbook.py` fills the slots.
 
 | Shot | Per piece | Use | Size delivered |
 |---|---|---|---|
