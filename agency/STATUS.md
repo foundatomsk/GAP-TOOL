@@ -39,7 +39,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: Customs Desk kit drawn (`print/popup/`: visitor declaration card FP-2, ledger page, desk sign, DECLARED stamp die, wall-print note) via `tools/freeport_popup.py`; rename tool covers it. Waiting on Leo: pop-up format and host; name clearance before any of it is printed.
+- **freeport**: 2026-12-10: press kit built as one PDF (`press/kit/press-kit.pdf`, 6 pages, DRAFT-stamped) from the release, fact sheet and renders; rename tool regenerates it. Waiting on Leo: name clearance, then page-by-page approval before any writer sees it.
   (`brands/freeport/status.md`)
 
 ## Instagram queue
@@ -79,6 +79,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Customs Desk kit: visitor declaration card, ledger page, desk sign and stamp die
 - 2026-12-10 check.sh and a CI workflow: every fast check in the repository in one run
 - 2026-12-10 Customs Desk: a one-table pop-up concept for Drop 001 launch day
 - 2026-12-10 Three post-drop Freeport posts; studio site copy for services and the Gap Tool page
@@ -86,4 +87,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Goal backlog, campaign results table, tee re-tag routine rewritten for the real data path, agent briefs point at the tools
 - 2026-12-10 Freeport production plan backwards from the drop date; open items refreshed
 - 2026-12-10 Approval packet: one PDF of everything waiting on Leo, with thumbnails
-- 2026-12-10 Label rename tool (tested end to end on a copy), Freeport press kit drafts, one post wording fix

@@ -8,6 +8,7 @@ The name in every file comes through `tools/rename_label.py` like the rest of th
 | `release-drop-001.md` | the release, for the morning of the drop (embargoed copy can go a week earlier to two writers Leo picks) |
 | `fact-sheet.md` | one page of facts a writer can lift without calling |
 | `images.md` | what images exist today and what replaces them |
+| `kit/press-kit.pdf` | the kit as one PDF (cover, release, fact sheet, pieces, label and prints, contact), built by `python3 tools/freeport_presskit.py` from the files above; every page stamped DRAFT until the name clears |
 | `pitches.md` | three short pitch notes by angle, under 120 words each, to become Gmail drafts after Leo picks outlets |
 
 Rule: a writer gets the release, the fact sheet and a folder link to the images. Never the spec sheets or the

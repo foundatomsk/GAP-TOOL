@@ -47,6 +47,10 @@ The studio's first 13 Instagram posts (ideation section 5) as draft queue files 
 
 `python3 tools/freeport_popup.py --render`: the Customs Desk kit for the Drop 001 pop-up (visitor declaration card, ledger page, desk sign, stamp die, wall-print note) in `brands/freeport/print/popup/`, drawn with `freeport_artwork.py`'s helpers so a rename covers it.
 
+## freeport_presskit.py
+
+`python3 tools/freeport_presskit.py`: the Drop 001 press kit as a six-page letter PDF in `brands/freeport/press/kit/`, from `release-drop-001.md`, `fact-sheet.md` and the product renders. Edit the Markdown, not the script; the DRAFT stamp stays until the name clears.
+
 ## freeport_deck.py
 
 `python3 tools/freeport_deck.py --pdf`: the Freeport Drop 001 stockist and press deck in `brands/freeport/decks/drop-001-stockist/`, written as a `deck_build.py` spec so the label name stays one string (`freeport_artwork.NAME`).
