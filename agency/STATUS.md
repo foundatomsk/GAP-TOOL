@@ -43,7 +43,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: Squarespace Commerce API checked against the sync tool (`research/2026-12-10-squarespace-api.md`, excerpts): push now sends the store page, tags and two-decimal prices; the tax code is browser-only, so every pushed product gets it by hand; stock and images wait for the first real run with the key. Waiting on Leo: the API key, and the Products path confirmed from his browser.
+- **freeport**: 2026-12-10: Lookbook shell built (`decks/lookbook.pdf`, eight pages; photo slots fill from `assets/photos/` after sample day, `python3 tools/freeport_lookbook.py`). Four Drop 002 declaration posts queued for March (awning stripe, tube sock, lashing strap, barrier tape), held on the name and the yes to draw. Waiting on Leo: the same list as `STATUS.md`. Next: sample day 22 Jan, then rebuild the lookbook.
   (`brands/freeport/status.md`)
 
 ## Instagram queue
@@ -91,11 +91,11 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Routines: the check gate before the weekly review, the re-tag diff, package re-time, palette change and sample day
+- 2026-12-10 check.sh requires every tool to be in tools/README.md; status lines for Freeport and the sample client
+- 2026-12-10 Four Drop 002 declaration posts for March (awning stripe, tube sock, lashing strap, barrier tape), held on the name and the yes to draw
 - 2026-12-10 Two March teach reels (one window, alt text) rendered and queued; previews and status refreshed
 - 2026-12-10 check.sh smoke-runs contrast, margin and the launch email (and fails if the sample email drifts); START-HERE points at the new sheets
 - 2026-12-10 Eight March studio posts queued and rendered (teach, process, work, studio, offer); previews refreshed
 - 2026-12-10 Freeport lookbook shell: eight pages from the catalog, photo slots named for the sample-day selects
 - 2026-12-10 Package hours check: estimated hours and rate per package; Studio Monthly under the floor, decision owed
-- 2026-12-10 tools README: the launch email path spelled in full so the path check passes
-- 2026-12-10 client_email.py: the Launch Kit launch email from brand.yaml, 600 px table layout, sample rendered
-- 2026-12-10 Weekly review, status board and review packet refreshed for the end of the block
