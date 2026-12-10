@@ -15,6 +15,7 @@ nowhere is reported.
     python3 tools/path_check.py --list   # every path checked
 """
 import re
+import signal
 import sys
 from pathlib import Path
 
@@ -23,7 +24,7 @@ ROOT = HERE.parent                                       # repository
 TICK = re.compile(r"`([^`\s]+)`")
 LINK = re.compile(r"\]\(([^)\s#]+)(?:#[^)]*)?\)")
 EXT = re.compile(r"\.(md|py|js|sh|yaml|yml|json|svg|png|pdf|html|txt|r|rc|cpp|h|jsx|csv|mp4)$", re.I)
-SKIP_PREFIX = ("http", "mailto:", "/", "~", "<", "$", "-", ".", "python3 ", "sh ", "node ")
+SKIP_PREFIX = ("http", "mailto:", "tel:", "/", "~", "<", "$", "-", "python3 ", "sh ", "node ")
 # names that look like paths but are placeholders or patterns
 IGNORE = re.compile(r"[<>*{}\[\]]|YYYY|-0N\b|-X\.|_template/\w+\.(md|yaml)$|_sample-")
 
@@ -51,10 +52,11 @@ def candidates(text):
 
 def resolves(tok, src):
     tok = tok.rstrip("/")
-    bases = [ROOT, HERE] + list(src.parents)
+    bases = [ROOT, HERE] + [p for p in src.parents if p == HERE or HERE in p.parents]
     return any((b / tok).exists() for b in bases)
 
 def main(argv):
+    signal.signal(signal.SIGPIPE, signal.SIG_DFL)  # `--list | head` ends quietly
     show = "--list" in argv
     bad, n = [], 0
     for md in sorted(HERE.rglob("*.md")):

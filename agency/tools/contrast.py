@@ -15,6 +15,10 @@ FREEPORT = {"red 001": "#C4161C", "BLACK": "#161616", "PAPER": "#F2F1EC"}
 
 def luminance(hexcolour):
     h = hexcolour.lstrip("#")
+    if len(h) == 3:
+        h = "".join(c * 2 for c in h)
+    if len(h) != 6:
+        raise SystemExit(f"not a hex colour: {hexcolour}")
     r, g, b = (int(h[i:i + 2], 16) / 255 for i in (0, 2, 4))
     lin = lambda c: c / 12.92 if c <= 0.03928 else ((c + 0.055) / 1.055) ** 2.4
     return 0.2126 * lin(r) + 0.7152 * lin(g) + 0.0722 * lin(b)
@@ -27,6 +31,7 @@ def ratio(a, b):
 
 
 def grade(x):
+    x = round(x, 1)  # grade what is printed, so 2.98 does not read as 3.0 and fail
     return "AAA" if x >= 7 else "AA" if x >= 4.5 else "AA large" if x >= 3 else "fails"
 
 

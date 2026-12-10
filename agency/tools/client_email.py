@@ -81,12 +81,27 @@ def build(facts):
 
 def main():
     argv = sys.argv[1:]
-    if "--client" not in argv:
+    if "--client" not in argv or argv.index("--client") + 1 >= len(argv):
         print(__doc__)
         return 2
     slug = argv[argv.index("--client") + 1]
     folder = os.path.join(ROOT, "clients", slug)
-    facts = yaml.safe_load(open(os.path.join(folder, "brand.yaml"), encoding="utf-8"))
+    src = os.path.join(folder, "brand.yaml")
+    if not os.path.exists(src):
+        print(f"no brand.yaml for client {slug!r} (expected {os.path.relpath(src, ROOT)})")
+        return 1
+    facts = yaml.safe_load(open(src, encoding="utf-8")) or {}
+    problems = []
+    for key in ("name", "line"):
+        if not facts.get(key):
+            problems.append(f"{key} is empty")
+    if len(facts.get("palette") or []) != 5:
+        problems.append("palette needs five rows (ink, paper, accent, muted, field)")
+    if len(facts.get("type") or []) != 3 or any(len(row) < 5 for row in facts.get("type") or []):
+        problems.append("type needs three rows of five cells (name, note, family, weight, sample line)")
+    if problems:
+        print("brand.yaml is not ready: " + "; ".join(problems))
+        return 1
     out = os.path.join(folder, "deliverables")
     os.makedirs(out, exist_ok=True)
     path = os.path.join(out, "launch-email.html")

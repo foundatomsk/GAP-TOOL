@@ -94,9 +94,9 @@ def build():
     desk = ('<h2>The Customs Desk</h2><p>One table, one stamp, forty declarations an hour. On drop day a visitor fills in '
             'the card (FP-2), has it stamped DECLARED and keeps it; the ledger keeps the port. The desk travels to stockists '
             'that want it.</p><div class="lb"><div class="main">'
-            f'{slot("FP-001-00", "desk-wide", "The desk, wide, with a visitor", "3000 px long edge")}</div><div class="side">'
-            f'{slot("FP-001-00", "desk-stamp", "The stamp coming down", "1080 x 1350")}'
-            f'{slot("FP-001-00", "desk-card", "A stamped card in a hand", "1080 x 1350")}</div></div>')
+            f'{slot("FP-001-00", "wide", "The desk, wide, with a visitor", "3000 px long edge")}</div><div class="side">'
+            f'{slot("FP-001-00", "stamp", "The stamp coming down", "1080 x 1350")}'
+            f'{slot("FP-001-00", "card", "A stamped card in a hand", "1080 x 1350")}</div></div>')
     pages.append(pk.page(desk, "7 / 8", kind="Lookbook"))
     held = [products[s] for s in ("FP-001-01", "FP-001-02")]
     facts = ('<h2>Drop 001 · Port of Entry</h2><table>'
