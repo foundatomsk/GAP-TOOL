@@ -44,14 +44,14 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Instagram queue
 
-- 26 queue files (draft 26); by account: freeport 14, studio 12. All pass `tools/queue_check.py`.
+- 27 queue files (draft 27); by account: freeport 14, studio 13. All pass `tools/queue_check.py`.
 - Nothing publishes without Leo's approval per post (`status: approved`).
 
 | Date | Account | Pillar | Status | File |
 |---|---|---|---|---|
 | 2027-01-06 11:00 | studio | teach | draft | `2027-01-06-teach-contrast.md` |
 | 2027-01-08 11:00 | studio | process | draft | `2027-01-08-process-gap-tool.md` |
-| 2027-01-11 11:00 | studio | work | draft | `2027-01-11-work-listing-before-after.md` |
+| 2027-01-11 11:00 | studio | work | draft | `2027-01-11-work-metrocard-tee.md` |
 | 2027-01-13 11:00 | freeport | declaration | draft | `2027-01-13-freeport-declaration-thank-you.md` |
 | 2027-01-13 11:00 | studio | teach | draft | `2027-01-13-teach-one-typeface.md` |
 | 2027-01-15 11:00 | freeport | declaration | draft | `2027-01-15-freeport-declaration-stud-grid.md` |
@@ -70,15 +70,16 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Latest decisions
 
+- 2026-12-10: The studio feed shows real work (from the capabilities deck, numbers as stated there) or samples labelled as samples. No invented results ("twice the clicks" is gone). Client names and photos on the feed wait for Leo's yes per post.
 - 2026-12-10: Runner-name pre-screen from search excerpts: Port of Entry is the cleanest (its only class 25 registration lapsed in 2010), Declared has close neighbours, Bonded is crowded and stays a stamp word only. Lawyer's search decides.
 - 2026-12-10: The agency runs out of this folder. Sessions are staff, Routines are the calendar, Leo approves anything outward-facing by default.
 - 2026-12-10: The studio is High Tide Studios, New York. Its first own label is Freeport (working name), per Draft 01 of the brief. The agency naming options in the ideation doc now apply only to future sub-brands.
-- 2026-12-10: Nothing that carries another company's mark or a lyric ships without Leo choosing a legal path first (house rule, from the Freeport brief, section 7).
 
 All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Gap Tool sell sheet and a studio capabilities deck in the editorial theme
 - 2026-12-10 Runner-name pre-screen, store catalog lint and the December store audit
 - 2026-12-10 Deck builder themes (studio, editorial, freeport), grid and note slides; Freeport stockist and press deck
 - 2026-12-10 Status board: STATUS.md generated from the folder by tools/status_report.py
@@ -86,4 +87,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Freeport Drop 001 campaign kit: avatar, highlight covers, holding page, OG image, launch email
 - 2026-12-10 Research: first streetwear scan and ten unvetted lead candidates
 - 2026-12-10 First weekly review (2026-W50) and quarter goal metrics updated
-- 2026-12-10 Deck builder: YAML spec to branded 16:9 HTML and PDF, with a sample proposal

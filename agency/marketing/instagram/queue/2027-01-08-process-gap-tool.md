@@ -15,4 +15,4 @@ InDesign has a gap tool. Illustrator did not.
 
 So we built one. Drag the space between two objects and the neighbours resize to keep the layout. Fifteen seconds, no script to run.
 
-Want it? It's on our site this month.
+Want it? Say so below.

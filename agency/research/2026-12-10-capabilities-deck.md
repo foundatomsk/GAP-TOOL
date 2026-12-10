@@ -40,8 +40,7 @@ concept decks (Online Ceramics, Joe Freshgoods, Only NY) and two live-activation
    marked; Leo picks. The outreach lead list (bakeries and coffee shops) was built for the small-shop packages and
    may be the wrong audience; the Freeport-adjacent labels (Public Assembly, Brigade) are closer to the deck's clients.
 2. **Instagram "Work" posts.** The two Work posts in the studio queue use a fictional candle and bakery. The deck
-   holds six real case studies with photos. Rewrite the Work posts from the case studies once Leo confirms the client
-   photos may be used on the studio's own feed (they are in his deck, which is a good sign, not a permission).
+   holds six real case studies with photos. Done 10 Dec, text only: the Work posts now carry the Metrocard Tee and the Clubhouse numbers, each with a `note:` asking Leo to confirm the client name, the numbers and whether photos may be used. The bakery wordmark post is relabelled as a process sample.
 3. **Freeport fits.** The Metrocard Tee is the clearest precedent for Freeport's method: a mundane New York object
    (a fare card) as structure, printed small. Rule 05, "mundane, pushed", has a shipped example.
 4. **Decks.** Leo already has a house deck style in Slides. `tools/deck_build.py` can take a second theme to match

@@ -2,6 +2,7 @@
 
 One line each, newest first. Why we chose what we chose, so no session re-litigates it.
 
+- 2026-12-10: The studio feed shows real work (from the capabilities deck, numbers as stated there) or samples labelled as samples. No invented results ("twice the clicks" is gone). Client names and photos on the feed wait for Leo's yes per post.
 - 2026-12-10: Runner-name pre-screen from search excerpts: Port of Entry is the cleanest (its only class 25 registration lapsed in 2010), Declared has close neighbours, Bonded is crowded and stays a stamp word only. Lawyer's search decides.
 - 2026-12-10: The agency runs out of this folder. Sessions are staff, Routines are the calendar, Leo approves anything outward-facing by default.
 - 2026-12-10: The studio is High Tide Studios, New York. Its first own label is Freeport (working name), per Draft 01 of the brief. The agency naming options in the ideation doc now apply only to future sub-brands.

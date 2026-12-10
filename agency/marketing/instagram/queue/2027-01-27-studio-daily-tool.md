@@ -14,4 +14,4 @@ The tool we use every day.
 
 Illustrator, plus the gap tool we wrote for it. Spacing is most of layout, and this turns spacing into a drag instead of arithmetic.
 
-It's for sale on our site. Link in bio.
+Ask us for it.

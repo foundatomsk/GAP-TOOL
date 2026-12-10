@@ -116,18 +116,20 @@ def posts():
         pages=[page("Process · 02", hook("InDesign has a <em>gap tool</em>.<br>Illustrator did not.") + gap +
             body("So we built one. Drag the space between objects and the neighbours resize. Fifteen seconds, no script."), reel=True)],
         alt="Five black blocks in a row with two red gaps between them, under the words InDesign has a gap tool, Illustrator did not.",
-        caption="InDesign has a gap tool. Illustrator did not.\n\nSo we built one. Drag the space between two objects and the neighbours resize to keep the layout. Fifteen seconds, no script to run.\n\nWant it? It's on our site this month."))
+        caption="InDesign has a gap tool. Illustrator did not.\n\nSo we built one. Drag the space between two objects and the neighbours resize to keep the layout. Fifteen seconds, no script to run.\n\nWant it? Say so below."))
 
-    # 3 Work: product listing before/after
-    listing = lambda ph, title, desc, price, cls="": (f'<div class="listing {cls}"><div class="ph">{ph}</div><h3>{title}</h3><div>{desc}</div><div class="price">{price}</div></div>')
-    P.append(dict(date="2027-01-11", slug="work-listing-before-after", pillar="work", fmt="carousel",
-        pages=[page("Work · 03", hook("Same candle.<br><em>Twice</em> the clicks."), "1 / 3"),
-               page("Work · 03 · before", '<div class="fig cards" style="gap:40px">' + listing("PHONE PHOTO, KITCHEN LIGHT", "candle 1", "nice smell, soy wax", "$24") + "</div>" +
-                    body("Before. A photo with the kitchen in it, a title that says nothing, a price with no story."), "2 / 3"),
-               page("Work · 03 · after", '<div class="fig cards" style="gap:40px">' + listing("ONE OBJECT, PAPER BACKGROUND", "Fig & Cedar · 8 oz soy candle", "Burns 45 hours. Poured in Queens. Fig on top, cedar underneath.", "$24", "good") + "</div>" +
-                    body("After. One object on paper, a name you can say, three facts. The price did not move."), "3 / 3")],
-        alt="Three slides: a headline, then a product listing for a candle before and after a rewrite and a cleaner photo.",
-        caption="Same candle. Twice the clicks.\n\nWe changed three things on one product page: the photo (one object on paper), the title (a name and a size), and the description (three facts, no adjectives). The price stayed.\n\nWe do this for a whole store in the Launch Kit. Link in bio."))
+    # 3 Work: Extra Butter, the Metrocard Tee (from the studio's capabilities deck; text only until Leo clears photos)
+    chest = ('<div class="fig" style="display:flex;justify-content:center"><svg width="520" height="420" viewBox="0 0 520 420">'
+             '<path d="M150 40 L210 20 Q260 70 310 20 L370 40 L440 110 L390 160 L370 140 L370 400 L150 400 L150 140 L130 160 L80 110 Z" fill="none" stroke="#141414" stroke-width="4"/>'
+             '<rect x="196" y="150" width="58" height="36" fill="#d8321f"/></svg></div>')
+    P.append(dict(date="2027-01-11", slug="work-metrocard-tee", pillar="work", fmt="carousel",
+        pages=[page("Work · 03", hook("A fare card,<br>printed <em>small</em>."), "1 / 3"),
+               page("Work · 03 · Extra Butter", chest + body("The store's name set as a transit fare card, printed small on the chest. Tee and baby tee in navy, antique white and light blue. Summer 2026."), "2 / 3"),
+               page("Work · 03 · the caption", '<p class="body" style="font-size:52px;line-height:1.2;margin-top:60px;max-width:900px">\u201cGonna tell our kids this was city currency.\u201d</p><div class="cap">Extra Butter, 17 August 2026</div>' +
+                    body("A mundane object as structure, pushed to where people want to wear it. The method we use for every graphic."), "3 / 3")],
+        alt="Three slides: the words A fare card, printed small; a line drawing of a tee with a small red rectangle at the chest; and the quote Gonna tell our kids this was city currency.",
+        caption="A fare card, printed small.\n\nFor Extra Butter, New York: the store's name set as a transit fare card on the chest of a tee and a baby tee. Navy, antique white, light blue. Summer 2026.\n\nOne mundane object, treated as structure, is most of what a good drop graphic is.",
+        note="client work on the studio feed: Leo confirms Extra Butter may be named and whether their product photo may replace the drawing\n"))
 
     # 4 Teach: one typeface
     P.append(dict(date="2027-01-13", slug="teach-one-typeface", pillar="teach", fmt="single",
@@ -172,21 +174,21 @@ def posts():
         caption="Every product page needs three photos.\n\nThe object alone on paper, straight on. The object in a hand or on a body for scale. The detail that costs the money. Under three, the buyer has a question; over three is a choice.\n\nTag a shop that nails it."))
 
     # 9 Work: wordmark in five slides
-    P.append(dict(date="2027-01-25", slug="work-wordmark-five-slides", pillar="work", fmt="carousel",
-        pages=[page("Work · 09", hook("A wordmark,<br>brief to final.<br><em>Five</em> slides."), "1 / 5"),
-               page("Work · 09 · brief", '<div class="fig"><p class="big">1979<small>The year it wants to look like</small></p></div>' + body("Brief: a bakery, two owners, open since 2019. Wants to look like it has been there since 1979."), "2 / 5"),
-               page("Work · 09 · options", '<div class="fig"><p class="wm">MARLOW</p><p class="ser" style="margin-top:30px">Marlow</p><p class="mono" style="margin-top:40px">MARLOW BAKES</p></div>' + body("Three routes: grotesque caps, a serif, a mono. One of these is obviously theirs."), "3 / 5"),
-               page("Work · 09 · final", '<div class="fig"><p class="ser" style="font-size:150px">Marlow</p><div class="cap">Est. 2019 · Greenpoint</div></div>' + body("The serif, tightened, with a line of mono underneath for the facts."), "4 / 5"),
-               page("Work · 09 · in use", '<div class="fig cards"><div class="card good" style="font-family:var(--text);font-weight:400;font-size:60px">Marlow</div><div class="card" style="background:var(--ink);color:var(--paper);font-family:var(--text);font-weight:400;font-size:60px">Marlow</div></div>' + body("On paper and in reverse. Nothing else needed."), "5 / 5")],
+    P.append(dict(date="2027-01-25", slug="process-wordmark-five-slides", pillar="process", fmt="carousel",
+        pages=[page("Process · 09", hook("A wordmark,<br>brief to final.<br><em>Five</em> slides."), "1 / 5"),
+               page("Process · 09 · brief", '<div class="fig"><p class="big">1979<small>The year it wants to look like</small></p></div>' + body("Brief: a bakery, two owners, open since 2019. Wants to look like it has been there since 1979."), "2 / 5"),
+               page("Process · 09 · options", '<div class="fig"><p class="wm">MARLOW</p><p class="ser" style="margin-top:30px">Marlow</p><p class="mono" style="margin-top:40px">MARLOW BAKES</p></div>' + body("Three routes: grotesque caps, a serif, a mono. One of these is obviously theirs."), "3 / 5"),
+               page("Process · 09 · final", '<div class="fig"><p class="ser" style="font-size:150px">Marlow</p><div class="cap">Est. 2019 · Greenpoint</div></div>' + body("The serif, tightened, with a line of mono underneath for the facts."), "4 / 5"),
+               page("Process · 09 · in use", '<div class="fig cards"><div class="card good" style="font-family:var(--text);font-weight:400;font-size:60px">Marlow</div><div class="card" style="background:var(--ink);color:var(--paper);font-family:var(--text);font-weight:400;font-size:60px">Marlow</div></div>' + body("On paper and in reverse. Nothing else needed."), "5 / 5")],
         alt="Five slides: a headline, a one-line brief for a bakery, three wordmark routes in caps, serif and mono, the chosen serif wordmark, and the wordmark on light and dark.",
-        caption="A wordmark, brief to final. Five slides.\n\nA bakery that wants to look forty years older than it is. Three routes, one obvious answer, one line of facts underneath. Shown here as an example brief; names changed.\n\nBrand Sprint does this in seven days. Link in bio."))
+        caption="A wordmark, brief to final. Five slides.\n\nA bakery that wants to look forty years older than it is. Three routes, one obvious answer, one line of facts underneath. The bakery is a sample brief we wrote to show the method, not a client.\n\nBrand Sprint does this in seven days. Link in bio."))
 
     # 10 Studio: tool we use daily
     P.append(dict(date="2027-01-27", slug="studio-daily-tool", pillar="studio", fmt="single",
         pages=[page("Studio · 10", hook("The tool we<br>use <em>every</em> day.", small=True) + gap +
             body("Illustrator, plus the gap tool we wrote for it. Spacing is most of layout; this makes spacing a drag instead of arithmetic."))],
         alt="Five black blocks with two red gaps under the words The tool we use every day.",
-        caption="The tool we use every day.\n\nIllustrator, plus the gap tool we wrote for it. Spacing is most of layout, and this turns spacing into a drag instead of arithmetic.\n\nIt's for sale on our site. Link in bio."))
+        caption="The tool we use every day.\n\nIllustrator, plus the gap tool we wrote for it. Spacing is most of layout, and this turns spacing into a drag instead of arithmetic.\n\nAsk us for it."))
 
     # 11 Teach: stop centring
     P.append(dict(date="2027-01-29", slug="teach-stop-centring", pillar="teach", fmt="single",
@@ -202,12 +204,22 @@ def posts():
             '<div class="offer"><h2>Brand Sprint</h2><div class="price">$1,800</div><ul><li>One discovery call</li><li>Wordmark, palette, type</li><li>One-page guide</li><li>Three post templates</li></ul></div>')],
         alt="An offer card for the Brand Sprint at 1,800 dollars listing a discovery call, wordmark, palette and type, a one-page guide and three post templates.",
         caption="A brand in seven days.\n\nThe Brand Sprint: one call, then a wordmark, palette, type, a one-page guide and three post templates, in a week. Fixed price.\n\nThree slots in February. Link in bio."))
+    # 13 Work: adidas x Runner's World, Clubhouse NYC (numbers from the studio's capabilities deck)
+    P.append(dict(date="2027-02-03", slug="work-clubhouse-numbers", pillar="work", fmt="single",
+        pages=[page("Work · 13", hook("Three days.<br><em>33,000</em> samples.", small=True) +
+            '<ul class="list"><li><b>450+</b>guests a day</li><li><b>174</b>videos made in the booth</li><li><b>19,448</b>estimated social impressions</li></ul>' +
+            body("adidas with Runner's World, Clubhouse NYC, 2023: talks, product trials, a locker wall and a video booth. We designed the space and everything in it."))],
+        alt="A numbers card: three days, 33,000 samples; 450 plus guests a day; 174 videos made in the booth; 19,448 estimated social impressions; for the adidas and Runner's World Clubhouse in New York, 2023.",
+        caption="Three days. 33,000 samples.\n\nadidas with Runner's World, Clubhouse NYC, 2023. Talks, product trials, a locker wall and a video booth; 450-plus guests a day, 174 videos made in the booth.\n\nA pop-up is a layout, fixtures, signage and one thing for people to do. We do the whole set.",
+        note="client work on the studio feed: Leo confirms the numbers may be posted and whether event photos may be used\n"))
     return P
 
 
 def queue_file(p, assets):
     asset = assets[0] if len(assets) == 1 else "[" + ", ".join(assets) + "]"
     note = "video: to record (15 s screen capture of the Gap Tool); this asset is the cover\n" if p.get("reel") else ""
+    if p.get("note"):
+        note += "note: " + p["note"]
     return (f"---\ndate: {p['date']}\ntime: 11:00\naccount: studio\npillar: {p['pillar']}\nformat: {p['fmt']}\nstatus: draft\n"
             f"asset: {asset}\nasset_url:\n{note}alt: {p['alt']}\nhashtags: {TAGS[p['pillar']]}\n---\n{p['caption']}\n")
 

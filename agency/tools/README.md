@@ -29,7 +29,7 @@ Freeport Drop 001 generators: print files, previews and flat mockups (`freeport_
 
 ## studio_posts.py
 
-The studio's first 12 Instagram posts (ideation section 5) as draft queue files and rendered slides in `marketing/instagram/assets/`, from the paper direction of `brand/post-template.html`. The Gap Tool reel has a cover only; the 15-second screen capture is recorded by hand.
+The studio's first 13 Instagram posts (ideation section 5) as draft queue files and rendered slides in `marketing/instagram/assets/`, from the paper direction of `brand/post-template.html`. The Gap Tool reel has a cover only; the 15-second screen capture is recorded by hand.
 
 ## render_pdf.js
 
