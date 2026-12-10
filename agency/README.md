@@ -11,7 +11,7 @@ folder's contents to the repository root and nothing else changes.
 STATUS.md                 generated one-page board: blockers, waiting on Leo, goals, queue, pipeline
 CLAUDE.md                 standing brief: who we are, voice, rules, approval boundaries
 ROUTINES.md               the scheduled jobs and the prompts they run
-goals/                    quarterly goals and weekly reviews
+goals/                    quarterly goals, weekly reviews, approval packets for Leo
 brand/                    identity: palette, type, voice, templates
 clients/                  one folder per client: brief, status, deliverables
 brands/                   the studio's own labels (Freeport): brief, codes, drops, artwork

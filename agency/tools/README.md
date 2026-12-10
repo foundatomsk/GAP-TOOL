@@ -50,3 +50,7 @@ The studio's first 13 Instagram posts (ideation section 5) as draft queue files 
 ## rename_label.py
 
 `python3 tools/rename_label.py --to "New Name"` shows what a label rename touches; `--apply` does it (every name, the `brands/freeport/` folder, queue file names, account, hashtag, catalog), `--regenerate` then rebuilds artwork, posts, campaign kit, stockist deck, queue check and the status board. History (`research/`, weekly reviews, decisions) is left as written. Tested end to end in a scratch copy on 10 Dec 2026 with "Port of Entry".
+
+## review_packet.py
+
+`python3 tools/review_packet.py` writes `goals/packets/<date>/packet.pdf`: everything waiting on Leo with a picture next to it (decisions, label pieces with yes/no boxes, every queued post's first slide with post/hold/cut, deck covers, blockers). Build it at the end of a block and in the weekly review; Leo answers by number.

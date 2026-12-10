@@ -12,3 +12,4 @@ description: Monday review: what shipped, what slipped, what waits on Leo, three
 5. Flags: anything waiting on Leo for more than a week, any lead with no touch in 14 days, any client with no status line in 7 days.
 6. Keep it under 400 words. Leo reads it on a phone.
 7. Run `python3 tools/status_report.py` so `STATUS.md` carries the new Waiting on Leo list and targets.
+8. Run `python3 tools/review_packet.py` and point Leo at `goals/packets/<date>/packet.pdf`.
