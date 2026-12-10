@@ -722,6 +722,43 @@ def specs_b():
     ]
 
 
+SECOND_COLOUR = {"001-03-front": "black", "001-03-back": "black", "001-04-front": "olive", "001-04-back": "off-white",
+                 "001-05-front": "black", "001-06-front": "sand", "001-06-back": "sand"}
+COLOURWAYS = os.path.join(ROOT, "brands", "freeport", "assets", "routes", "colourways")
+
+
+def colourways():
+    """Every piece in its second colour, both routes, and one board: the print area cropped so the ink can be judged.
+    Red on black is 3.0:1 (brand/contrast.md): a mark, not text; small type on a black shirt will not read."""
+    from PIL import Image, ImageDraw
+    os.makedirs(COLOURWAYS, exist_ok=True)
+    rows = []
+    for route, specs, prefix, first in (("A", specs_a(), "../../../print/", MOCKUPS), ("B", specs_b(), "../../../print/route-b/", ROUTE_B_ASSETS)):
+        r1, r2 = [], []
+        for name, shape, colour, prints, title in specs:
+            if name not in SECOND_COLOUR:
+                continue
+            alt = SECOND_COLOUR[name]
+            out = f"{name}-{alt}" + ("-route-b" if route == "B" else "")
+            page = mockup(out, shape, alt, prints, title + f" ({alt})", out=COLOURWAYS, prefix=prefix)
+            render(page, os.path.join(COLOURWAYS, out + ".png"), 1000, 1000)
+            r1.append((name, os.path.join(first, name + ".png")))
+            r2.append((name, os.path.join(COLOURWAYS, out + ".png")))
+        rows += [(f"{route}: first colour", r1), (f"{route}: second colour", r2)]
+    names = ["001-03-front", "001-03-back", "001-04-front", "001-04-back", "001-05-front", "001-06-front", "001-06-back"]
+    cw, ch, gap = 360, 300, 12
+    sheet = Image.new("RGB", (len(names) * (cw + gap) + gap, len(rows) * (ch + gap + 30) + gap), "#d9d6cd")
+    d = ImageDraw.Draw(sheet)
+    for ri, (lab, items) in enumerate(rows):
+        y = gap + ri * (ch + gap + 30)
+        d.text((gap, y + 4), lab, fill="#161616")
+        for n, path in items:
+            i = names.index(n)
+            im = Image.open(path).convert("RGB").crop((200, 130, 800, 630)).resize((cw, ch))
+            sheet.paste(im, (gap + i * (cw + gap), y + 24))
+    sheet.save(os.path.join(os.path.dirname(COLOURWAYS), "colourways.png"))
+
+
 def board(out_png):
     """Route A over route B, piece by piece, at the size a person reads a phone (one sheet for Leo)."""
     from PIL import Image, ImageDraw
@@ -818,6 +855,8 @@ def main():
         print("route B mockup", name)
     board(os.path.join(os.path.dirname(ROUTE_B_ASSETS), "garments-a-vs-b.png"))
     print("board routes/garments-a-vs-b.png")
+    colourways()
+    print("board routes/colourways.png")
 
 
 if __name__ == "__main__":

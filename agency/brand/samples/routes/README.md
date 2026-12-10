@@ -24,3 +24,9 @@ Garments, preferred per piece (Leo's yes is per piece either way):
   (the plate alone is the better 3 in mark; the elevation under it is too fine at that size).
 - 001-05: **B**, the data plate: it carries the piece's own numbers and belongs with the sleeve manifest.
 - 001-06: **A**. The brief calls it the quiet piece; one stamp on the chest is quieter than a seal plus an 11 in back.
+
+Colourways (`brands/freeport/assets/routes/colourways.png`, both routes in both colours, print area cropped): red on a
+black shirt is 3.0:1, a mark and not text (`brand/contrast.md`). On black, route A's 001-03 back form (6 pt mono,
+hairline rules) dissolves; route B's form reads, because its type is large. The 001-05 chest hits (A stamp, B plate)
+also go on black. So: if 001-03 keeps a black colourway, it takes route B on the back; 001-05 in black wants a larger
+chest hit or heather only. Leo's call per colourway.
