@@ -21,6 +21,7 @@ Generated 2026-12-10 by `tools/status_report.py`. Do not edit; change the source
 9. Customs Desk: a format and a host (hosts and fees in `research/2026-12-10-popup-hosts.md`), by 15 January.
 10. Studio: wordmark draft 01, the about-page route, the one tee number for the site, client-name and photo permission for the feed.
 11. Freeport: the AI-content label rule per post (renders yes, typographic no), carrier and return-label cost for the policies page, Drop 002 yes to draw.
+12. Tax: apply for the Certificate of Authority (free, at least 20 days before the first sale) and name an accountant to confirm `research/2026-12-10-sales-tax.md`; packaging: kraft or white mailers, a box for the hoodie.
 
 From `goals/weekly/2026-W50.md`.
 
@@ -42,7 +43,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: Freeport folder index written (`README.md`): where everything is and which generator makes it.
+- **freeport**: 2026-12-10: Sales tax researched (`research/2026-12-10-sales-tax.md`, excerpts only): under-$110 pieces exempt per item, hoodie taxed at the delivery rate, Squarespace automated taxes with the clothing code required, Certificate of Authority 20 days ahead, ST-120 for stockists. Folded into the store README, policies, run-of-show and stockist paperwork. The accountant confirms before the store opens.
   (`brands/freeport/status.md`)
 
 ## Instagram queue
@@ -88,11 +89,11 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Tools: clear pyflakes nits; stockist deck terms note lives in the generator
+- 2026-12-10 Freeport folder index; routine reminds of hand-posted stories
 - 2026-12-10 Wholesale terms brief folded into the stockist pack and the review
 - 2026-12-10 Stories schedule, listed by today.py
 - 2026-12-10 Wholesale order form: one page beside the line sheet
 - 2026-12-10 Quarter goals: lead measures name what is now ready
 - 2026-12-10 Weekly review W50 rewritten for both blocks; packet regenerated
 - 2026-12-10 Status board shows the newest decisions, not the oldest
-- 2026-12-10 new_client.py; post skill and designer agent name the previews and stories
-- 2026-12-10 Pop-up hosts brief folded into the Customs Desk plan

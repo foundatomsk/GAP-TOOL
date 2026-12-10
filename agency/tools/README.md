@@ -79,6 +79,10 @@ The studio's first 13 Instagram posts (ideation section 5) as draft queue files 
 
 `python3 tools/deck_build.py decks/<folder>/deck.yaml --pdf`: a YAML spec (cover, statement, bullets, three, table, price, next, image) to a 16:9 HTML deck and PDF. `theme:` picks `studio` (paper and ink, default), `editorial` (Inter and Newsreader on warm grey, the look of the studio's own capabilities deck) or `freeport` (house codes: paper, one red, Archivo caps, Plex Mono ledger). Also `grid` (2 to 6 images) and `note` (a hold stamp) slides; an `image` slide with a `body` splits image left, text right. Warns when a body passes 40 words.
 
+## freeport_packaging.py
+
+`python3 tools/freeport_packaging.py --render`: the packaging kit for Drop 001 (swing tag per piece, packing declaration card, seal sticker, size stickers) in `brands/freeport/print/packaging/`, drawn with `freeport_artwork.py`'s helpers; spec and quantities in `brands/freeport/spec/packaging.md`.
+
 ## freeport_popup.py
 
 `python3 tools/freeport_popup.py --render`: the Customs Desk kit for the Drop 001 pop-up (visitor declaration card, ledger page, desk sign, stamp die, wall-print note) in `brands/freeport/print/popup/`, drawn with `freeport_artwork.py`'s helpers so a rename covers it.

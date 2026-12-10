@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2in" height="3.5in" viewBox="0 0 600 1050.0">
+<style><![CDATA[@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap');]]></style>
+
+<circle cx="300.0" cy="90.0" r="27.0" fill="none" stroke="#C4161C" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="300.0" y="204.00000000000003" font-family="Archivo, Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="72" font-weight="900" fill="#C4161C" text-anchor="middle" letter-spacing="-2" >FREEPORT</text>
+<text x="300.0" y="234.00000000000003" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="17" font-weight="500" fill="#C4161C" text-anchor="middle" letter-spacing="2.5" >ENTRY PERMIT · FORM FP-3</text>
+<line x1="54.0" y1="330.0" x2="546.0" y2="330.0" stroke="#C4161C" stroke-width="5"/>
+<rect x="54.0" y="360.0" width="492.0" height="74" rx="0" ry="0" fill="none" stroke="#C4161C" stroke-width="3"/>
+<line x1="240.0" y1="360.0" x2="240.0" y2="434.0" stroke="#C4161C" stroke-width="3"/>
+<text x="70.0" y="405.88" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14.399999999999999" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="1.6" >PIECE</text>
+<text x="256.0" y="407.36" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="20" font-weight="400" fill="#C4161C" text-anchor="start" letter-spacing="0" >001-06 Bonded hoodie</text>
+<rect x="54.0" y="434.0" width="492.0" height="74" rx="0" ry="0" fill="none" stroke="#C4161C" stroke-width="3"/>
+<line x1="240.0" y1="434.0" x2="240.0" y2="508.0" stroke="#C4161C" stroke-width="3"/>
+<text x="70.0" y="479.88" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14.399999999999999" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="1.6" >STYLE</text>
+<text x="256.0" y="481.36" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="20" font-weight="400" fill="#C4161C" text-anchor="start" letter-spacing="0" >FP-001-06</text>
+<rect x="54.0" y="508.0" width="492.0" height="74" rx="0" ry="0" fill="none" stroke="#C4161C" stroke-width="3"/>
+<line x1="240.0" y1="508.0" x2="240.0" y2="582.0" stroke="#C4161C" stroke-width="3"/>
+<text x="70.0" y="553.88" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14.399999999999999" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="1.6" >PORT</text>
+<text x="256.0" y="555.36" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="20" font-weight="400" fill="#C4161C" text-anchor="start" letter-spacing="0" >New York, NY</text>
+<rect x="54.0" y="582.0" width="492.0" height="74" rx="0" ry="0" fill="none" stroke="#C4161C" stroke-width="3"/>
+<line x1="240.0" y1="582.0" x2="240.0" y2="656.0" stroke="#C4161C" stroke-width="3"/>
+<text x="70.0" y="627.88" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14.399999999999999" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="1.6" >COORD.</text>
+<text x="256.0" y="629.36" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="20" font-weight="400" fill="#C4161C" text-anchor="start" letter-spacing="0" >40.7N 74.0W</text>
+<rect x="54.0" y="656.0" width="492.0" height="74" rx="0" ry="0" fill="none" stroke="#C4161C" stroke-width="3"/>
+<line x1="240.0" y1="656.0" x2="240.0" y2="730.0" stroke="#C4161C" stroke-width="3"/>
+<text x="70.0" y="701.88" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14.399999999999999" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="1.6" >DATE</text>
+<text x="256.0" y="703.36" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="20" font-weight="400" fill="#C4161C" text-anchor="start" letter-spacing="0" >11 FEB 2027</text>
+<text x="300.0" y="782.0" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="18" font-weight="500" fill="#C4161C" text-anchor="middle" letter-spacing="0.5" >Goods from everywhere,</text>
+<text x="300.0" y="808.0" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="18" font-weight="500" fill="#C4161C" text-anchor="middle" letter-spacing="0.5" >declared in New York.</text>
+<text x="300.0" y="834.0" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="18" font-weight="500" fill="#C4161C" text-anchor="middle" letter-spacing="0.5" >Every reference is on</text>
+<text x="300.0" y="860.0" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="18" font-weight="500" fill="#C4161C" text-anchor="middle" letter-spacing="0.5" >the label at the hem.</text>
+<text x="300.0" y="990.0" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#C4161C" text-anchor="middle" letter-spacing="1.2" >DESIGNED BY A MODEL · CLEARED BY A PERSON</text>
+</svg>

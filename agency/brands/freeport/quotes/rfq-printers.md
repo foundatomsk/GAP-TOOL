@@ -61,3 +61,7 @@ We are aiming for a run that starts the first week of February. Happy to come by
 
 Fill `comparison.md`; the recommendation goes to Leo with the cheapest, the best fit, and the one we would choose,
 in three lines. Leo picks and pays (`CLAUDE.md`: never agree terms or pay anyone).
+
+## Second lot: packaging
+
+If the printer also runs paper, quote the swing tags, packing cards, seal stickers and size stickers from `../spec/packaging.md` (sizes, stocks, quantities and the drilled hole are there; files in `../print/packaging/`). Otherwise a label and sticker house quotes it; `comparison.md` takes either.

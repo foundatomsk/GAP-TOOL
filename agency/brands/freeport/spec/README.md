@@ -5,7 +5,7 @@ the colourways, every print or embroidery with its file, size, placement and met
 label, and what we need back before sign-off. Blanks are stated as targets (weight, cut);
 the exact style number is chosen with the supplier and written back here.
 
-Shared across the drop:
+Shared across the drop (packaging, tags and the parcel are in `packaging.md`; the size grade in `size-grade.md`):
 
 - **Ink:** stamp red, Pantone 186 C as the nearest spot (hex #C4161C on screen). Plastisol
   for the stamps and forms; water-based discharge is acceptable on black only if the red

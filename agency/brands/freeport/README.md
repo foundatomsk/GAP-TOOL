@@ -8,7 +8,7 @@ The label's memory. Start with `status.md` (one line per session, newest at the 
 | `brief.md`, `house-codes.md` | the brief (summary of Draft 01) and the six house codes every piece obeys |
 | `drop-001.md`, `drop-002.md` | the drops: pieces, references, prices, open questions |
 | `spec/` | a tech-pack-lite sheet per piece, the shared print block, the proposed size grade |
-| `print/` | print-ready SVGs per placement, woven labels, the pop-up kit (`popup/`), Drop 002 stripe orders |
+| `print/` | print-ready SVGs per placement, woven labels, the pop-up kit (`popup/`), the packaging kit (`packaging/`), Drop 002 stripe orders |
 | `assets/` | renders: previews, mockups, store images, posts, reels, stories, pop-up previews |
 | `copy/` | boilerplate, product pages, drop notes |
 | `decks/` | the production line sheet (7 pages), the wholesale line sheet and order form, the stockist deck, the Customs Desk pop-up deck and run of show |

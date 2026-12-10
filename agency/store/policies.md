@@ -17,6 +17,9 @@ piece, not the shipping. Write to [email] with the order number; we send a label
 and refund within five working days of receiving the piece. Runs are printed once, so an exchange is only possible
 while the size is in stock.
 
+Prices are before sales tax. Tax is added at checkout where it applies to the delivery address; in New York, clothing
+under $110 per item carries no state tax.
+
 ## Sizing
 
 Boxy. If you are between sizes, take the smaller one. Measurements per piece are on each product page and in the

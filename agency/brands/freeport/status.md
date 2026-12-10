@@ -47,3 +47,6 @@
 - 2026-12-10: Stories schedule written (`marketing/instagram/stories.md`, twelve rows); today.py lists the frames due with their sticker.
 - 2026-12-10: Wholesale norms researched (`research/2026-12-10-wholesale-terms.md`, excerpts only): keystone, about $500 or six units a style for a trial, first orders prepaid, ST-120 on file; the four numbers stay Leo's.
 - 2026-12-10: Freeport folder index written (`README.md`): where everything is and which generator makes it.
+- 2026-12-10: Packaging kit drawn (`print/packaging/`: swing tag per piece FP-3, packing declaration FP-4, seal sticker, size stickers) via `tools/freeport_packaging.py`; spec, quantities and printer notes in `spec/packaging.md`; on the printer RFQ as a second lot. Waiting on Leo: kraft or white mailers, a box for the hoodie; name clearance before printing.
+
+- 2026-12-10: Sales tax researched (`research/2026-12-10-sales-tax.md`, excerpts only): under-$110 pieces exempt per item, hoodie taxed at the delivery rate, Squarespace automated taxes with the clothing code required, Certificate of Authority 20 days ahead, ST-120 for stockists. Folded into the store README, policies, run-of-show and stockist paperwork. The accountant confirms before the store opens.

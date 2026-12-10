@@ -51,7 +51,7 @@ the AI part said first).
 | Manifest sheet (what is left), hand-drawn on a ledger page | 1 | | written on the day |
 | Wall form, 1.67 x 2 m, one colour on uncoated paper | 1 | `print/popup/wall-form.md` | spec written, waits for the name |
 | Phone stand, charger, battery | 1 | | |
-| Float and card reader | | Leo | |
+| Float and card reader, set to add 8.875% on the hoodie only (pieces under $110 are exempt in NYC); Certificate of Authority displayed at the desk | | Leo | `research/2026-12-10-sales-tax.md` |
 | Spare cards for the stamp test, a cloth for ink | | | |
 
 ## People
