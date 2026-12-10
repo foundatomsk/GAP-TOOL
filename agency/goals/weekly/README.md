@@ -1,4 +1,4 @@
-Weekly reviews, one file per ISO week: `2027-W03.md`. Written by `/weekly-review`.
+Weekly reviews, one file per ISO week: `2027-W03.md`. Scaffolded by `python3 tools/weekly_scaffold.py --write`, written by `/weekly-review`.
 
 ```
 # Week 2027-W03
