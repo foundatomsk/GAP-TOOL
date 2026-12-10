@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap"><style>
+:root{--ink:#161616;--paper:#F2F1EC;--mute:#5E5E58;--field:#E7E6DF;--red:#C4161C;
+--display:Archivo,Inter,'Helvetica Neue',Arial,sans-serif;--mono:'IBM Plex Mono',Menlo,Consolas,monospace}
+html,body{margin:0;width:1080px;height:1920px;background:var(--paper);color:var(--ink);overflow:hidden}
+.post{position:relative;width:1080px;height:1920px;padding:110px 90px;box-sizing:border-box}
+.eyebrow{font:500 24px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);display:flex;justify-content:space-between}
+.h{margin-top:70px;font:900 118px/.92 var(--display);letter-spacing:-.04em;text-transform:uppercase}
+.h span{color:var(--red)}
+.ledger{margin-top:70px;border:3px solid var(--ink);font:400 30px/1.2 var(--mono)}
+.r{display:grid;grid-template-columns:90px 1fr 280px 300px;border-bottom:3px solid var(--ink);animation:row 6s both}
+.r:last-child{border-bottom:0}
+.r div{padding:26px 22px;border-right:3px solid var(--ink)}
+.r div:last-child{border-right:0;color:var(--red)}
+.r div:first-child{color:var(--mute);background:var(--field)}
+.line{position:absolute;left:90px;right:90px;top:1500px;font:700 56px/1.1 var(--display);animation:late 6s both}
+.line span{display:block;font:500 26px/1.3 var(--mono);color:var(--mute);margin-top:18px;text-transform:uppercase;letter-spacing:.12em}
+.foot{position:absolute;left:90px;right:90px;bottom:90px;display:flex;justify-content:space-between;font:500 20px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+@keyframes row{0%{opacity:0;transform:translateY(10px)}6%{opacity:1;transform:none}100%{opacity:1;transform:none}}
+@keyframes late{0%,72%{opacity:0}80%,100%{opacity:1}}
+</style></head><body><div class="post">
+<div class="eyebrow"><span>Freeport · Declaration · Drop 001</span><span>Ledger</span></div>
+<div class="h">Goods to <span>declare.</span></div>
+<div class="ledger"><div class="r" style="animation-delay:0.40s"><div>01</div><div>Stud grid</div><div>Billund</div><div>55.7N 9.1E</div></div><div class="r" style="animation-delay:0.95s"><div>02</div><div>Thank-you bag</div><div>Bronx</div><div>40.8N 73.9W</div></div><div class="r" style="animation-delay:1.50s"><div>03</div><div>Wrapper fold</div><div>Shinjuku</div><div>35.7N 139.7E</div></div><div class="r" style="animation-delay:2.05s"><div>04</div><div>Danfo stripe</div><div>Lagos</div><div>6.5N 3.4E</div></div><div class="r" style="animation-delay:2.60s"><div>05</div><div>Cargo manifest</div><div>Rotterdam</div><div>51.9N 4.5E</div></div><div class="r" style="animation-delay:3.15s"><div>06</div><div>Customs stamp</div><div>New York</div><div>40.7N 74.0W</div></div></div>
+<div class="line">Goods from everywhere, declared in New York.<span>Every reference on the label, with where it came from</span></div>
+<div class="foot"><span>Freeport · New York</span><span>Designed by a model · cleared by a person</span></div>
+</div></body></html>

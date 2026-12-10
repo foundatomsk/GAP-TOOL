@@ -39,12 +39,12 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: first reels: "The stamp lands" (Freeport, 6 s, queued 6 Feb) and "Drag the space" (studio Gap Tool, queued 5 Feb), CSS animations rendered to MP4 by `tools/render_reel.js`; silent, drafts. Queue 32 files, 0 errors.
+- **freeport**: 2026-12-10: two more reels ("The ledger" Freeport 30 Jan, "One edge" studio 8 Feb). Queue 34 files, 0 errors; two reels per account in the run-up.
   (`brands/freeport/status.md`)
 
 ## Instagram queue
 
-- 32 queue files (draft 32); by account: freeport 18, studio 14. All pass `tools/queue_check.py`.
+- 34 queue files (draft 34); by account: freeport 19, studio 15. All pass `tools/queue_check.py`.
 - Nothing publishes without Leo's approval per post (`status: approved`).
 
 | Date | Account | Pillar | Status | File |
@@ -80,6 +80,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 AI disclosure brief and case-studies page copy
 - 2026-12-10 Reels: a deterministic CSS-animation renderer and the first two clips
 - 2026-12-10 tee_data.py: the Tee Design Breakdown numbers recomputed from the CSV
 - 2026-12-10 Outreach skill gains a vet mode; client template gains intake and handoff
@@ -87,4 +88,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Freeport wholesale line sheet, one page, rows from the store catalog
 - 2026-12-10 Freeport: clearance brief and draft email for the trademark lawyer
 - 2026-12-10 Grid preview: each account's Instagram queue laid out as its profile grid
-- 2026-12-10 Brand-side leads vetted from press: four parked, six with a specific gap

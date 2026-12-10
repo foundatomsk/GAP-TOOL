@@ -4,12 +4,14 @@
     python3 tools/reels.py            # write the HTML sources
     python3 tools/reels.py --render   # also render MP4 + 1080 x 1920 cover and write queue files
 
-Two reels today, six seconds each, 1080 x 1920, silent (Leo adds sound in the
+Four reels today, six seconds each, 1080 x 1920, silent (Leo adds sound in the
 app if he wants it; the API publishes the file as is):
 
   freeport  "The stamp lands"   the declaration form fills in, the stamp drops,
                                 the date appears                              brands/freeport/assets/reels/
   studio    "Drag the space"    two boxes, the Gap Tool moves the gap, then widens it   marketing/instagram/assets/
+  freeport  "The ledger"        six declared objects fill a ledger with their coordinates
+  studio    "One edge"          centred lines snap to a left edge against a red rule
 
 Every animation is plain CSS with `both` fill, so the renderer can seek it
 frame by frame. Queue files are drafts; nothing is published.
@@ -113,6 +115,71 @@ html,body{{margin:0;width:{W}px;height:{H}px;background:var(--paper);color:var(-
 </div></body></html>"""
 
 
+def freeport_coordinates():
+    lines = [("Stud grid", "Billund", "55.7N 9.1E"), ("Thank-you bag", "Bronx", "40.8N 73.9W"),
+             ("Wrapper fold", "Shinjuku", "35.7N 139.7E"), ("Danfo stripe", "Lagos", "6.5N 3.4E"),
+             ("Cargo manifest", "Rotterdam", "51.9N 4.5E"), ("Customs stamp", "New York", "40.7N 74.0W")]
+    rows = "".join(f'<div class="r" style="animation-delay:{0.4 + i * 0.55:.2f}s"><div>{i + 1:02d}</div><div>{a}</div><div>{b}</div><div>{c}</div></div>'
+                   for i, (a, b, c) in enumerate(lines))
+    return f"""<!doctype html><html><head><meta charset="utf-8">{FP_FONTS}<style>
+:root{{--ink:#161616;--paper:#F2F1EC;--mute:#5E5E58;--field:#E7E6DF;--red:#C4161C;
+--display:Archivo,Inter,'Helvetica Neue',Arial,sans-serif;--mono:'IBM Plex Mono',Menlo,Consolas,monospace}}
+html,body{{margin:0;width:{W}px;height:{H}px;background:var(--paper);color:var(--ink);overflow:hidden}}
+.post{{position:relative;width:{W}px;height:{H}px;padding:110px 90px;box-sizing:border-box}}
+.eyebrow{{font:500 24px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);display:flex;justify-content:space-between}}
+.h{{margin-top:70px;font:900 118px/.92 var(--display);letter-spacing:-.04em;text-transform:uppercase}}
+.h span{{color:var(--red)}}
+.ledger{{margin-top:70px;border:3px solid var(--ink);font:400 30px/1.2 var(--mono)}}
+.r{{display:grid;grid-template-columns:90px 1fr 280px 300px;border-bottom:3px solid var(--ink);animation:row 6s both}}
+.r:last-child{{border-bottom:0}}
+.r div{{padding:26px 22px;border-right:3px solid var(--ink)}}
+.r div:last-child{{border-right:0;color:var(--red)}}
+.r div:first-child{{color:var(--mute);background:var(--field)}}
+.line{{position:absolute;left:90px;right:90px;top:1500px;font:700 56px/1.1 var(--display);animation:late 6s both}}
+.line span{{display:block;font:500 26px/1.3 var(--mono);color:var(--mute);margin-top:18px;text-transform:uppercase;letter-spacing:.12em}}
+.foot{{position:absolute;left:90px;right:90px;bottom:90px;display:flex;justify-content:space-between;font:500 20px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}}
+@keyframes row{{0%{{opacity:0;transform:translateY(10px)}}6%{{opacity:1;transform:none}}100%{{opacity:1;transform:none}}}}
+@keyframes late{{0%,72%{{opacity:0}}80%,100%{{opacity:1}}}}
+</style></head><body><div class="post">
+<div class="eyebrow"><span>Freeport · Declaration · Drop 001</span><span>Ledger</span></div>
+<div class="h">Goods to <span>declare.</span></div>
+<div class="ledger">{rows}</div>
+<div class="line">Goods from everywhere, declared in New York.<span>Every reference on the label, with where it came from</span></div>
+<div class="foot"><span>Freeport · New York</span><span>Designed by a model · cleared by a person</span></div>
+</div></body></html>"""
+
+
+def studio_one_edge():
+    # four centred lines drift, then snap to one left edge as a red rule appears
+    items = ["Open daily", "8 to 6", "Est. 2019", "Coffee, bread, the paper"]
+    lines = "".join(f'<div class="t" style="animation-delay:{i * 0.08:.2f}s">{t}</div>' for i, t in enumerate(items))
+    return f"""<!doctype html><html><head><meta charset="utf-8"><style>
+:root{{--ink:#141414;--paper:#f4efe6;--accent:#d8321f;--mute:#7a756d;--field:#e4ddd0;
+--display:'Helvetica Neue',Helvetica,Arial,sans-serif;--mono:'SF Mono',Menlo,Consolas,monospace}}
+html,body{{margin:0;width:{W}px;height:{H}px;background:var(--paper);color:var(--ink);overflow:hidden}}
+.post{{position:relative;width:{W}px;height:{H}px;padding:110px 90px;box-sizing:border-box}}
+.label{{font:500 24px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}}
+.hook{{margin-top:50px;font:700 104px/.98 var(--display);letter-spacing:-.03em}}
+.hook em{{font-style:normal;color:var(--accent)}}
+.card{{position:absolute;left:90px;top:600px;width:900px;height:620px;background:#fff;border:2px solid var(--field);padding:70px 80px;box-sizing:border-box}}
+.rule{{position:absolute;left:80px;top:60px;width:4px;height:500px;background:var(--accent);animation:rule 6s both;transform-origin:top}}
+.t{{font:400 52px/1.5 Georgia,'Times New Roman',serif;width:100%;animation:snap 6s both}}
+.cap{{position:absolute;left:90px;right:90px;top:1290px;font:400 44px/1.35 Georgia,'Times New Roman',serif;animation:cap 6s both}}
+.cap b{{display:block;font:500 24px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-top:30px}}
+.foot{{position:absolute;left:90px;right:90px;bottom:90px;display:flex;justify-content:space-between;font:500 20px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}}
+.foot b{{color:var(--ink)}}
+@keyframes snap{{0%,40%{{text-align:center;color:var(--mute);padding-left:0}}52%,100%{{text-align:left;color:var(--ink);padding-left:30px}}}}
+@keyframes rule{{0%,46%{{transform:scaleY(0)}}58%,100%{{transform:scaleY(1)}}}}
+@keyframes cap{{0%,62%{{opacity:0}}70%,100%{{opacity:1}}}}
+</style></head><body><div class="post">
+<div class="label">Teach · 06</div>
+<div class="hook">Give the eye <em>one edge.</em></div>
+<div class="card"><div class="rule"></div>{lines}</div>
+<div class="cap">Centred text has nowhere to return to. Set it left, line it up with one other thing, and it reads as designed.<b>One rule a week · for small shops</b></div>
+<div class="foot"><span><b>High Tide Studios</b></span><span>New York</span></div>
+</div></body></html>"""
+
+
 REELS = [
     dict(account="freeport", slug="2027-02-06-freeport-bonded-the-stamp-lands", pillar="bonded",
          out_dir=os.path.join(ROOT, "brands", "freeport", "assets", "reels"), name="the-stamp-lands", html=freeport_stamp_lands,
@@ -126,6 +193,18 @@ REELS = [
          hashtags="#illustrator #adobeillustrator #indesign #designtools #layout",
          caption="Drag the space, not the boxes.\n\nInDesign has a gap tool. Illustrator did not. Ours moves the gap and resizes the neighbours, or widens it, in one drag.\n\nFree when it ships. Ask in the comments.",
          note="Studio reel 01; the demo is a drawing of the tool, not a screen recording. Replace with a real capture once the plug-in is built."),
+    dict(account="freeport", slug="2027-01-30-freeport-declaration-the-ledger", pillar="declaration",
+         out_dir=os.path.join(ROOT, "brands", "freeport", "assets", "reels"), name="the-ledger", html=freeport_coordinates,
+         alt="A ledger on paper fills in six lines, each naming an object, a city and its coordinates in red: Billund, the Bronx, Shinjuku, Lagos, Rotterdam, New York.",
+         hashtags="#freeport #declaration #coordinates #oneink #newyork",
+         caption="Six lines, six ports.\n\nEvery reference on Drop 001, with where it came from and its coordinates. The label at the hem says the same.\n\nThe list is in the bio.",
+         note="Silent. Not posted until the name clears."),
+    dict(account="studio", slug="2027-02-08-teach-one-edge", pillar="teach",
+         out_dir=os.path.join(ROOT, "marketing", "instagram", "assets"), name="2027-02-08-teach-one-edge", html=studio_one_edge,
+         alt="Four lines of grey centred text on a white card drift, then snap to the left against a red vertical rule and turn black.",
+         hashtags="#smallbusinessdesign #typography #designtips #shoplocal #layout",
+         caption="Give the eye one edge.\n\nCentred text has nowhere to return to. Set it left, line it up with one other thing on the page, and it reads as designed.\n\nOne rule a week. Save this one.",
+         note="Studio reel 02, the motion version of the 29 Jan teach post."),
 ]
 
 
