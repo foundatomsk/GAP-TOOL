@@ -119,6 +119,10 @@ The studio's first 13 Instagram posts (ideation section 5) as draft queue files 
 
 `python3 tools/freeport_drop002.py --render`: the Drop 002 stripe orders as one spec page (six sequences as bars, millimetre widths, objects and ports) in `brands/freeport/print/drop-002/`. No garments.
 
+## freeport_campaign.py
+
+`python3 tools/freeport_campaign.py`: the Drop 001 campaign kit in `marketing/campaigns/2027-02-drop-001/assets/` (avatar, four highlight covers, holding page, OG image, email header, launch email), drawn with `freeport_artwork.py`'s helpers so a rename covers it.
+
 ## freeport_deck.py
 
 `python3 tools/freeport_deck.py --pdf`: the Freeport Drop 001 stockist and press deck in `brands/freeport/decks/drop-001-stockist/`, written as a `deck_build.py` spec so the label name stays one string (`freeport_artwork.NAME`).
