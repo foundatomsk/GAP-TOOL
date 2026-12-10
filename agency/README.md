@@ -18,7 +18,7 @@ brand/                    identity: palette, type, voice, templates, the one-pag
 clients/                  one folder per client: intake, brief, status, emails, handoff; a filled sample
 brands/                   the studio's own labels (Freeport): brief, codes, drops, spec, print, artwork,
                           stories, press kit, legal pack, quote pack, production plan
-pipeline/                 leads, first-touch prep per lead, outreach templates, follow-up cadence
+pipeline/                 leads, first-touch prep per lead, sample frames (mocks/), outreach templates, cadence
 marketing/instagram/      content pillars, post queue, published log, grid and calendar previews, stories
 marketing/campaigns/      promotions and launches
 marketing/site/           copy for the site pages, pasted into Squarespace after approval
