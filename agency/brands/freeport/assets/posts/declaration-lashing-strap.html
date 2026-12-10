@@ -38,6 +38,23 @@ html,body { margin:0; width:1080px; height:1350px; background:var(--paper); colo
 .full .cap { position:absolute; left:90px; right:90px; top:1110px; font:900 64px/.95 var(--display); letter-spacing:-.03em; text-transform:uppercase; }
 .full .cap small { display:block; font:500 24px/1.3 var(--mono); color:var(--mute); letter-spacing:.1em; margin-top:16px; }
 .count { font:500 22px/1 var(--mono); color:var(--mute); letter-spacing:.14em; }
+/* Design pass, 10 Dec 2026: the content fills the frame down to the stamp, and the stamp lands on the paper it clears. */
+.post { padding-bottom:196px; }
+.stamp { font-size:28px; padding:16px 22px; bottom:128px; z-index:2; }
+.post > .figure:has(+ .stamp), .post > .crop:has(+ .stamp) { flex:1 1 auto; height:auto !important; min-height:240px; }
+.post > .big + .lede + .table, .post > .big + .lede + .figure { margin-top:auto; }
+.post > .big + .lede + .table ~ .ask { margin-bottom:24px; }
+.cover-art { margin-top:40px; flex:1 1 auto; min-height:300px; border:2px solid var(--ink); position:relative; overflow:hidden; background:var(--paper); }
+.cover-art img { position:absolute; }
+.cover-art .tag { position:absolute; left:20px; top:18px; font:500 20px/1 var(--mono); letter-spacing:.14em; text-transform:uppercase; color:var(--ink); background:var(--paper); padding:8px 10px; border:2px solid var(--ink); }
+.cover-grid { margin-top:auto; display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.cover-grid div { border:2px solid var(--ink); aspect-ratio:5/4; overflow:hidden; position:relative; }
+.cover-grid img { width:100%; height:100%; object-fit:cover; display:block; }
+.cover-grid span { position:absolute; left:10px; bottom:10px; font:500 18px/1 var(--mono); letter-spacing:.12em; background:var(--paper); border:2px solid var(--ink); padding:6px 8px; }
+.cover-stamp { margin-top:auto; margin-bottom:auto; }
+.cover-stamp svg { display:block; width:100%; height:auto; overflow:visible; }
+.big.huge { font-size:160px; line-height:.88; }
+.post:has(.cover-stamp) .stamp { display:none; }
 </style></head><body><div class="post"><div class="eyebrow"><span>Freeport · Declaration · Drop 002</span><span class="count"></span></div><div class="form"><div>Goods to declare</div><div>Cargo lashing strap, stitch pattern</div><div>Origin</div><div>Rotterdam, Netherlands</div><div>Coordinates</div><div>51.9N 4.5E</div><div>Entered as</div><div>Placket and collar tipping, stitched</div></div><h1 class="object small">Lashing strap<small>The stitch lines down a strap that holds a container to a deck, read as a stripe order around its wide centre. We took the stitching, not the strap.</small></h1><div class="figure" style="height:360px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 306.0" preserveAspectRatio="xMidYMid meet"><text x="96" y="36.0" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="18" font-weight="500" fill="#C4161C" text-anchor="end" letter-spacing="2" >LIGHT</text>
 <text x="804" y="36.0" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="18" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="1" >3 mm</text>
 <rect x="120" y="38" width="660" height="9.0" fill="#C4161C"/>
@@ -58,6 +75,6 @@ html,body { margin:0; width:1080px; height:1350px; background:var(--paper); colo
 <text x="96" y="234.0" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="18" font-weight="500" fill="#C4161C" text-anchor="end" letter-spacing="2" >LIGHT</text>
 <text x="804" y="234.0" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="18" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="1" >3 mm</text>
 <rect x="120" y="20" width="660" height="216.0" fill="none" stroke="#C4161C" stroke-width="5"/>
-<text x="450" y="278.0" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="19" font-weight="500" fill="#C4161C" text-anchor="middle" letter-spacing="2" >ACROSS THE WEBBING · 3 · 1.5 · 3 · 1.5 · 3 · 12 · 3 · 1.5 · 3 · 1.5 · 3 MM</text></svg></div><div class="stamp">Not yet cleared</div>
+<text x="450" y="278.0" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="19" font-weight="500" fill="#C4161C" text-anchor="middle" letter-spacing="2" >ACROSS THE WEBBING, MM · 3 1.5 3 1.5 3 12 3 1.5 3 1.5 3</text></svg></div><div class="stamp">Not yet cleared</div>
 <div class="foot"><span><b>Freeport</b> · New York</span><span>Designed by a model · Cleared by a person</span></div>
 </div></body></html>

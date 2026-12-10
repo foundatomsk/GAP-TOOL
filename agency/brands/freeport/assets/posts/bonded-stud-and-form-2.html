@@ -38,6 +38,23 @@ html,body { margin:0; width:1080px; height:1350px; background:var(--paper); colo
 .full .cap { position:absolute; left:90px; right:90px; top:1110px; font:900 64px/.95 var(--display); letter-spacing:-.03em; text-transform:uppercase; }
 .full .cap small { display:block; font:500 24px/1.3 var(--mono); color:var(--mute); letter-spacing:.1em; margin-top:16px; }
 .count { font:500 22px/1 var(--mono); color:var(--mute); letter-spacing:.14em; }
+/* Design pass, 10 Dec 2026: the content fills the frame down to the stamp, and the stamp lands on the paper it clears. */
+.post { padding-bottom:196px; }
+.stamp { font-size:28px; padding:16px 22px; bottom:128px; z-index:2; }
+.post > .figure:has(+ .stamp), .post > .crop:has(+ .stamp) { flex:1 1 auto; height:auto !important; min-height:240px; }
+.post > .big + .lede + .table, .post > .big + .lede + .figure { margin-top:auto; }
+.post > .big + .lede + .table ~ .ask { margin-bottom:24px; }
+.cover-art { margin-top:40px; flex:1 1 auto; min-height:300px; border:2px solid var(--ink); position:relative; overflow:hidden; background:var(--paper); }
+.cover-art img { position:absolute; }
+.cover-art .tag { position:absolute; left:20px; top:18px; font:500 20px/1 var(--mono); letter-spacing:.14em; text-transform:uppercase; color:var(--ink); background:var(--paper); padding:8px 10px; border:2px solid var(--ink); }
+.cover-grid { margin-top:auto; display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.cover-grid div { border:2px solid var(--ink); aspect-ratio:5/4; overflow:hidden; position:relative; }
+.cover-grid img { width:100%; height:100%; object-fit:cover; display:block; }
+.cover-grid span { position:absolute; left:10px; bottom:10px; font:500 18px/1 var(--mono); letter-spacing:.12em; background:var(--paper); border:2px solid var(--ink); padding:6px 8px; }
+.cover-stamp { margin-top:auto; margin-bottom:auto; }
+.cover-stamp svg { display:block; width:100%; height:auto; overflow:visible; }
+.big.huge { font-size:160px; line-height:.88; }
+.post:has(.cover-stamp) .stamp { display:none; }
 </style></head><body><div class="post"><div class="eyebrow"><span>Freeport · Bonded · Drop 001</span><span class="count">2 / 3</span></div><div class="crop" style="height:820px"><img src="../previews/001-04-stud-mark-chest.png" style="left:0px;top:100px;width:896px;transform:rotate(0deg);transform-origin:0 0"><div class="tag">001-04 · chest · puff ink</div></div><div class="stamp">Held until cleared</div>
 <div class="foot"><span><b>Freeport</b> · New York</span><span>Designed by a model · Cleared by a person</span></div>
 </div></body></html>

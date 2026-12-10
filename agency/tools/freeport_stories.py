@@ -49,6 +49,15 @@ CSS = fp.CSS.replace(f"width:{fp.W}px; height:{fp.H}px", f"width:{W}px; height:{
 .pieces {{ margin-top:50px; display:grid; grid-template-columns:1fr 1fr; gap:20px; width:720px; }}
 .pieces div {{ border:2px solid var(--ink); background:var(--paper); aspect-ratio:1; overflow:hidden; position:relative; }}
 .pieces img {{ position:absolute; left:-10%; top:-10%; width:120%; height:120%; }}
+/* Design pass, 10 Dec 2026: the frame is held at both ends; the stamp, the form, the pieces sit low where the thumb is. */
+.post {{ padding-bottom:{SAFE_BOTTOM + 262}px; }}
+.big {{ font-size:136px; }}
+.bigstamp {{ margin-top:auto; margin-bottom:auto; }}
+.bigstamp.small {{ margin-top:40px; margin-bottom:0; }}
+.list, .pieces, .post > .big + .form {{ margin-top:auto; }}
+.pieces {{ width:100%; }}
+.pieces div {{ aspect-ratio:5/4; }}
+.pieces img {{ left:0; top:-12%; width:100%; height:auto; }}
 .pieces span {{ position:absolute; left:14px; bottom:12px; font:500 20px/1 var(--mono); letter-spacing:.12em; text-transform:uppercase; background:var(--paper); padding:6px 8px; border:2px solid var(--ink); }}
 """
 

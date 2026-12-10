@@ -72,6 +72,23 @@ html,body {{ margin:0; width:{W}px; height:{H}px; background:var(--paper); color
 .full .cap {{ position:absolute; left:90px; right:90px; top:1110px; font:900 64px/.95 var(--display); letter-spacing:-.03em; text-transform:uppercase; }}
 .full .cap small {{ display:block; font:500 24px/1.3 var(--mono); color:var(--mute); letter-spacing:.1em; margin-top:16px; }}
 .count {{ font:500 22px/1 var(--mono); color:var(--mute); letter-spacing:.14em; }}
+/* Design pass, 10 Dec 2026: the content fills the frame down to the stamp, and the stamp lands on the paper it clears. */
+.post {{ padding-bottom:196px; }}
+.stamp {{ font-size:28px; padding:16px 22px; bottom:128px; z-index:2; }}
+.post > .figure:has(+ .stamp), .post > .crop:has(+ .stamp) {{ flex:1 1 auto; height:auto !important; min-height:240px; }}
+.post > .big + .lede + .table, .post > .big + .lede + .figure {{ margin-top:auto; }}
+.post > .big + .lede + .table ~ .ask {{ margin-bottom:24px; }}
+.cover-art {{ margin-top:40px; flex:1 1 auto; min-height:300px; border:2px solid var(--ink); position:relative; overflow:hidden; background:var(--paper); }}
+.cover-art img {{ position:absolute; }}
+.cover-art .tag {{ position:absolute; left:20px; top:18px; font:500 20px/1 var(--mono); letter-spacing:.14em; text-transform:uppercase; color:var(--ink); background:var(--paper); padding:8px 10px; border:2px solid var(--ink); }}
+.cover-grid {{ margin-top:auto; display:grid; grid-template-columns:1fr 1fr; gap:16px; }}
+.cover-grid div {{ border:2px solid var(--ink); aspect-ratio:5/4; overflow:hidden; position:relative; }}
+.cover-grid img {{ width:100%; height:100%; object-fit:cover; display:block; }}
+.cover-grid span {{ position:absolute; left:10px; bottom:10px; font:500 18px/1 var(--mono); letter-spacing:.12em; background:var(--paper); border:2px solid var(--ink); padding:6px 8px; }}
+.cover-stamp {{ margin-top:auto; margin-bottom:auto; }}
+.cover-stamp svg {{ display:block; width:100%; height:auto; overflow:visible; }}
+.big.huge {{ font-size:160px; line-height:.88; }}
+.post:has(.cover-stamp) .stamp {{ display:none; }}
 """
 
 FONT_LINK = ('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900'
@@ -104,8 +121,8 @@ def fig_thank_you():
         x = i * 128.5
         if i:
             g.append(fa.line(x, 0, x, 220, INK, 2))
-        g.append(f'<text transform="translate({x + 78} 196) rotate(-90)" font-family="{fa.DISPLAY}" font-size="34" '
-                 f'font-weight="700" fill="{RED}" letter-spacing="1">THANK YOU</text>')
+        g.append(f'<text transform="translate({x + 76} 110) rotate(-90)" font-family="{fa.DISPLAY}" font-size="30" '
+                 f'font-weight="700" fill="{RED}" letter-spacing="1" text-anchor="middle">THANK YOU</text>')
     return figure("\n".join(g), 900, 220, 220)
 
 
@@ -211,8 +228,29 @@ def crop_slide(src, left, top, width, tag, height=820, intro="", rot=0):
     return intro + f'<div class="crop" style="height:{height}px">{img}<div class="tag">{tag}</div></div>'
 
 
-def cover_slide(headline, lede):
-    return f'<h1 class="big">{headline}</h1><p class="lede mute">{lede}</p>'
+# Carousel covers, two routes (research/2026-12-10-design-critique.md). The cover is the grid tile, so it shows the goods.
+# A, the default: headline and lede, then a window onto what the carousel holds, the stamp landing on its corner.
+# B (--route b): the headline set huge and the carousel's stamp drawn large under it, no picture.
+ROUTE = sys.argv[sys.argv.index("--route") + 1] if "--route" in sys.argv else "a"
+ROUTE_OUT = os.path.join(ROOT, "brands", "freeport", "assets", "routes", "covers-b")
+
+
+def cover_slide(headline, lede, art="", word="", top=""):
+    if ROUTE == "b":
+        g = fa.stamp(450, 190, 860, 330, top or "FREEPORT · DROP 001 · NEW YORK", word or headline.rstrip(".").upper(),
+                     {"CLEARED": "40.7N 74.0W · 11 FEB 2027", "DECLARED": "EVERY REFERENCE · WITH ITS ORIGIN"}.get(word, "40.7N 74.0W · HELD UNTIL CLEARED"), RED, -4)
+        svg = f'<div class="cover-stamp"><svg viewBox="0 0 900 380" xmlns="http://www.w3.org/2000/svg">{g}</svg></div>'
+        return f'<h1 class="big huge">{headline}</h1><p class="lede mute">{lede}</p>{svg}'
+    return f'<h1 class="big">{headline}</h1><p class="lede mute">{lede}</p>{art}'
+
+
+def cover_window(src, left, top, width, tag, rot=0):
+    img = f'<img src="{src}" style="left:{left}px;top:{top}px;width:{width}px;transform:rotate({rot}deg);transform-origin:0 0">'
+    return f'<div class="cover-art">{img}<div class="tag">{tag}</div></div>'
+
+
+def cover_grid(items):
+    return '<div class="cover-grid">' + "".join(f'<div><img src="{src}"><span>{tag}</span></div>' for src, tag in items) + "</div>"
 
 
 def full_slide(src, cap, sub):
@@ -229,6 +267,7 @@ def posts():
     P = []
     mock = lambda n: rel(os.path.join(MOCKUPS, n))
     prev = lambda n: rel(os.path.join(PREVIEWS, n))
+    prod = lambda n: rel(os.path.join(ROOT, "brands", "freeport", "assets", "products", n))
 
     P.append(dict(date="2027-01-13", slug="declaration-thank-you", beat="declaration", fmt="single",
         pages=[page("Declaration: thank you", declaration(
@@ -265,7 +304,7 @@ def posts():
         caption="Goods to declare: a stripe order.\n\nYellow, black, yellow, black, yellow. The Lagos minibus wears it; we entered the ratios, not the colour. 6.5N 3.4E. One ink.\n\nDrop 001 clears in February. The list is in the bio."))
 
     P.append(dict(date="2027-01-25", slug="bonded-ink-and-label", beat="bonded", fmt="carousel",
-        pages=[page("Bonded: ink and label", cover_slide("Bonded.", "Goods held in the warehouse until duty is paid. Three things from the drop, not yet cleared."), "Held until cleared", "Freeport · Bonded · Drop 001", "1 / 3"),
+        pages=[page("Bonded: ink and label", cover_slide("Bonded.", "Goods held in the warehouse until duty is paid. Three things from the drop, not yet cleared.", cover_window(prev("001-06-bonded-chest.png"), 40, 120, 980, "001-06 · chest · stamp red"), "BONDED"), "Held until cleared", "Freeport · Bonded · Drop 001", "1 / 3"),
                page("Bonded: the ink", crop_slide(prev("001-06-bonded-chest.png"), 90, 190, 740, "Ink · stamp red · 186 C"), "Held until cleared", "Freeport · Bonded · Drop 001", "2 / 3"),
                page("Bonded: the label", crop_slide(prev("label-declaration-001-03.png"), 150, 20, 600, "Label · woven · left hem"), "Held until cleared", "Freeport · Bonded · Drop 001", "3 / 3")],
         alt="Three slides on paper: the word Bonded, a crop of a red customs stamp reading Bonded, and a crop of a woven declaration label listing references with coordinates.",
@@ -279,7 +318,7 @@ def posts():
         caption="Goods to declare: a stamp from downstairs.\n\nDouble rule, small line, big word, small line. Tilted four degrees because a person hit it. New York, 40.7N 74.0W.\n\nDrop 001 clears in February. The list is in the bio."))
 
     P.append(dict(date="2027-01-29", slug="bonded-stud-and-form", beat="bonded", fmt="carousel",
-        pages=[page("Bonded: two crops", cover_slide("Still bonded.", "Two pieces waiting to clear. Crops only; the full garments on drop day."), "Held until cleared", "Freeport · Bonded · Drop 001", "1 / 3"),
+        pages=[page("Bonded: two crops", cover_slide("Still bonded.", "Two pieces waiting to clear. Crops only; the full garments on drop day.", cover_window(prev("001-04-stud-mark-chest.png"), -40, 40, 1100, "001-04 · chest · puff ink"), "BONDED"), "Held until cleared", "Freeport · Bonded · Drop 001", "1 / 3"),
                page("Bonded: stud", crop_slide(prev("001-04-stud-mark-chest.png"), 0, 100, 896, "001-04 · chest · puff ink"), "Held until cleared", "Freeport · Bonded · Drop 001", "2 / 3"),
                page("Bonded: form", crop_slide(prev("001-03-back-declaration.png"), -60, -90, 1020, "001-03 · back · form FP-1"), "Held until cleared", "Freeport · Bonded · Drop 001", "3 / 3")],
         alt="Three slides on paper: the words Still bonded, a close crop of a red stud grid print, and a close crop of a red customs declaration form.",
@@ -299,7 +338,7 @@ def posts():
         caption="Clears in eight days.\n\nThursday 11 February, 11:00 New York. Runs of 100 to 150 a piece, printed once, no restock.\n\nThe list gets the link an hour early. Link in bio."))
 
     P.append(dict(date="2027-02-05", slug="bonded-sleeve-and-hood", beat="bonded", fmt="carousel",
-        pages=[page("Bonded: last two", cover_slide("Last two bonded.", "The long sleeve and the hoodie. Crops; the full pieces clear on the eleventh."), "Held until cleared", "Freeport · Bonded · Drop 001", "1 / 3"),
+        pages=[page("Bonded: last two", cover_slide("Last two bonded.", "The long sleeve and the hoodie. Crops; the full pieces clear on the eleventh.", cover_window(prod("001-06-front.png"), -120, -300, 1140, "001-06 · chest · bonded"), "BONDED"), "Held until cleared", "Freeport · Bonded · Drop 001", "1 / 3"),
                page("Bonded: sleeve", crop_slide(prev("001-05-sleeve-manifest.png"), 693, -150, 2600, "001-05 · left sleeve · manifest", rot=90), "Held until cleared", "Freeport · Bonded · Drop 001", "2 / 3"),
                page("Bonded: hood", crop_slide(mock("001-06-front.png"), -160, -200, 1220, "001-06 · chest · bonded"), "Held until cleared", "Freeport · Bonded · Drop 001", "3 / 3")],
         alt="Three slides on paper: the words Last two bonded, a crop of a red cargo manifest printed along a sleeve, and a crop of a black hoodie with a red Bonded stamp.",
@@ -322,7 +361,7 @@ def posts():
                ("001-04-front.png", "Stud tee", "001-04 · $64 · off-white, olive"),
                ("001-05-front.png", "Manifest long sleeve", "001-05 · $85 · heather, black"),
                ("001-06-front.png", "Bonded hoodie", "001-06 · $150 · black, sand")]
-    pages = [page("Cleared", cover_slide("Cleared.", "Drop 001, Port of Entry. Six pieces, one ink, every reference declared. Shop open."), "Cleared", "Freeport · Cleared · Drop 001", f"1 / {len(cleared) + 1}")]
+    pages = [page("Cleared", cover_slide("Cleared.", "Drop 001, Port of Entry. Six pieces, one ink, every reference declared. Shop open.", cover_grid([(prod("001-03-front.png"), "001-03"), (prod("001-04-front.png"), "001-04"), (prod("001-05-front.png"), "001-05"), (prod("001-06-front.png"), "001-06")]), "CLEARED"), "Cleared", "Freeport · Cleared · Drop 001", f"1 / {len(cleared) + 1}")]
     for i, (img, cap, sub) in enumerate(cleared):
         pages.append(page("Cleared: " + cap, full_slide(mock(img), cap, sub), "", "", ""))
     P.append(dict(date="2027-02-11", slug="cleared-drop-001", beat="cleared", fmt="carousel", time="11:00", pages=pages,
@@ -336,7 +375,7 @@ def posts():
         alt="A customs form on paper declaring seven thank-yous from the Bronx, with a row of seven THANK YOU marks in red ink and a red Declared stamp.",
         caption="Thank you.\n\nDrop 001 opened yesterday at 11:00. Runs are printed once; what is left is in the shop.\n\nLink in bio."))
     P.append(dict(date="2027-02-18", slug="bonded-the-label-read", beat="bonded", fmt="carousel", pages=[
-        page("Bonded: the label, read", cover_slide("The label, read.", "Every reference on the piece, with where it came from. Woven at the left hem."),
+        page("Bonded: the label, read", cover_slide("The label, read.", "Every reference on the piece, with where it came from. Woven at the left hem.", cover_window(prev("label-declaration-001-04.png"), 160, 20, 580, "001-04 · label · left hem"), "DECLARED"),
              "Declared", "Freeport · Bonded · Drop 001", "1 / 3"),
         page("Bonded: 001-03 label", crop_slide(prev("label-declaration-001-03.png"), 150, 20, 600, "001-03 · Declaration tee · label"), "Declared", "Freeport · Bonded · Drop 001", "2 / 3"),
         page("Bonded: 001-04 label", crop_slide(prev("label-declaration-001-04.png"), 150, 20, 600, "001-04 · Stud tee · label"), "Declared", "Freeport · Bonded · Drop 001", "3 / 3")],
@@ -374,7 +413,7 @@ def posts():
         page("Declaration: lashing strap", declaration(
             [("Goods to declare", "Cargo lashing strap, stitch pattern"), ("Origin", "Rotterdam, Netherlands"), ("Coordinates", "51.9N 4.5E"), ("Entered as", "Placket and collar tipping, stitched")],
             "Lashing strap", "The stitch lines down a strap that holds a container to a deck, read as a stripe order around its wide centre. We took the stitching, not the strap.",
-            fig_bands([(3, False), (1.5, True), (3, False), (1.5, True), (3, False), (12, True), (3, False), (1.5, True), (3, False), (1.5, True), (3, False)], "ACROSS THE WEBBING · 3 · 1.5 · 3 · 1.5 · 3 · 12 · 3 · 1.5 · 3 · 1.5 · 3 MM", scale=6), small=True), eyebrow=D2)],
+            fig_bands([(3, False), (1.5, True), (3, False), (1.5, True), (3, False), (12, True), (3, False), (1.5, True), (3, False), (1.5, True), (3, False)], "ACROSS THE WEBBING, MM · 3 1.5 3 1.5 3 12 3 1.5 3 1.5 3", scale=6), small=True), eyebrow=D2)],
         alt="A customs form on paper declaring a cargo lashing strap's stitch pattern from Rotterdam, with a drawing of eleven bands, four thin lines each side of a wide centre, widths in millimetres, in red ink.",
         caption="Goods to declare: the stitching on a strap that holds a container.\n\nFour thin lines each side of a wide centre, Rotterdam, 51.9N 4.5E. Entered as the tipping on a placket and a collar, not as a strap.\n\nDrop 002 is Bonded. The list hears first; link in bio.", note=hold2))
     P.append(dict(date="2027-03-25", slug="declaration-barrier-tape", beat="declaration", fmt="single", pages=[
@@ -402,6 +441,20 @@ def main():
     os.makedirs(QUEUE, exist_ok=True)
     os.makedirs(POSTS, exist_ok=True)
     do_render = "--render" in sys.argv
+    if ROUTE != "a":
+        # A comparison route: only the carousel covers, written beside the live ones' folder; the queue is left alone.
+        os.makedirs(ROUTE_OUT, exist_ok=True)
+        for p in posts():
+            if p["fmt"] != "carousel":
+                continue
+            html = p["pages"][0].replace('src="../', 'src="../../')
+            src = os.path.join(ROUTE_OUT, p["slug"] + "-1.html")
+            with open(src, "w", encoding="utf-8") as f:
+                f.write(html)
+            if do_render:
+                fa.render(src, src.replace(".html", ".png"), W, H)
+            print("route", ROUTE, p["slug"])
+        return
     for p in posts():
         assets = []
         for i, html in enumerate(p["pages"]):

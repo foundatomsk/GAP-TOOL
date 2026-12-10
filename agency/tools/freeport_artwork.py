@@ -482,8 +482,9 @@ def mockup(name, shape, colour, prints, title):
     return path
 
 
-def render(src, dst, w, h, scale=1):
-    subprocess.run(["node", os.path.join(HERE, "render_asset.js"), src, dst, str(w), str(h), str(scale)], check=True,
+def render(src, dst, w, h, scale=1, transparent=False):
+    subprocess.run(["node", os.path.join(HERE, "render_asset.js"), src, dst, str(w), str(h), str(scale),
+                    "1" if transparent else "0"], check=True,
                    stdout=subprocess.DEVNULL)
 
 
@@ -507,7 +508,8 @@ def main():
     os.makedirs(PREVIEWS, exist_ok=True)
     os.makedirs(MOCKUPS, exist_ok=True)
     for name, (w_in, h_in) in sizes.items():
-        render(os.path.join(OUT, name), os.path.join(PREVIEWS, name.replace(".svg", ".png")), int(w_in * 96), int(h_in * 96), PREVIEW_SCALE)
+        render(os.path.join(OUT, name), os.path.join(PREVIEWS, name.replace(".svg", ".png")), int(w_in * 96), int(h_in * 96), PREVIEW_SCALE,
+               transparent=not name.startswith("label-"))
         print("preview", name)
     # 50 px per inch; a 3 in hit = 150 px; left chest at about (300, 330); back form at centre
     specs = [
