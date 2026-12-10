@@ -39,7 +39,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: press kit built as one PDF (`press/kit/press-kit.pdf`, 6 pages, DRAFT-stamped) from the release, fact sheet and renders; rename tool regenerates it. Waiting on Leo: name clearance, then page-by-page approval before any writer sees it.
+- **freeport**: 2026-12-10: `tools/grid_preview.py` renders each account's profile grid at the 3:4 crop (`marketing/instagram/grid-*.png`). Read: the Freeport grid holds as a system (forms, stamps, one ink); the studio grid is twelve headlines in a row and needs photo tiles, which wait on client photo permission (backlog, blocked on Leo).
   (`brands/freeport/status.md`)
 
 ## Instagram queue
@@ -79,6 +79,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Brand-side leads vetted from press: four parked, six with a specific gap
 - 2026-12-10 Platform-changes brief: Graph API version pin, grid crop, Squarespace API
 - 2026-12-10 Freeport press kit as one six-page PDF, built from the press folder
 - 2026-12-10 Customs Desk kit: visitor declaration card, ledger page, desk sign and stamp die
@@ -86,4 +87,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Customs Desk: a one-table pop-up concept for Drop 001 launch day
 - 2026-12-10 Three post-drop Freeport posts; studio site copy for services and the Gap Tool page
 - 2026-12-10 Drop 002 Bonded brief, draft 01, and the second read of the tee dataset
-- 2026-12-10 Goal backlog, campaign results table, tee re-tag routine rewritten for the real data path, agent briefs point at the tools

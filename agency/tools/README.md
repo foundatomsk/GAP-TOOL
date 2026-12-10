@@ -27,6 +27,10 @@ Setup once credentials exist:
 
 Checks every file in `marketing/instagram/queue/` against the house rules (fields, asset exists and is a listed size, alt text, hashtags, hook length, no exclamation marks or hype words, schedule clashes) and prints the calendar with `--schedule`. Exit 1 on errors. Run it before approving anything and in the daily content-queue routine.
 
+## grid_preview.py
+
+`python3 tools/grid_preview.py` lays each account's queue (plus published posts) out as its profile grid, newest top-left, three columns, at the 3:4 crop Instagram applies, in `marketing/instagram/grid-<account>.png`. Run it after reordering the queue; the feed is read as a grid before any post is read alone.
+
 ## freeport_artwork.py and freeport_posts.py
 
 Freeport Drop 001 generators: print files, previews and flat mockups (`freeport_artwork.py --render`), then the Instagram run-up queue and slides (`freeport_posts.py --render`). Edit the scripts, not their outputs.
