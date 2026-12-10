@@ -8,3 +8,4 @@
 - 2026-12-10: Store product images rendered (2000 x 2000 flat mockups on paper, `assets/products/`) and linked in `store/catalog.yaml`; placeholders until photography. Ball: nothing new; waits on the name and the yes per piece.
 - 2026-12-10: Stockist and press preview deck (13 slides, 16:9, freeport theme of the deck builder) in `decks/drop-001-stockist/`, from `tools/freeport_deck.py`. Carries a working-name hold slide; wholesale and minimums still placeholders. Ball: Leo (name, terms, whether it may go out).
 - 2026-12-10: Runner names pre-screened from search excerpts (`research/2026-12-10-freeport-runner-names.md`): Port of Entry first, Declared second, Bonded dropped as a label name. Store catalog linted (`store/audit-2026-12.md`): six drafts, no problems, 001-02 has no image by design. Ball: Leo (book the lawyer's search with that order).
+- 2026-12-10: Stockist candidates listed (`stockists.md`: Extra Butter, Third of June, ESSX), none approached. Ball: Leo.

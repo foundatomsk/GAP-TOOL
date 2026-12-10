@@ -39,7 +39,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: Runner names pre-screened from search excerpts (`research/2026-12-10-freeport-runner-names.md`): Port of Entry first, Declared second, Bonded dropped as a label name. Store catalog linted (`store/audit-2026-12.md`): six drafts, no problems, 001-02 has no image by design. Ball: Leo (book the lawyer's search with that order).
+- **freeport**: 2026-12-10: Stockist candidates listed (`stockists.md`: Extra Butter, Third of June, ESSX), none approached. Ball: Leo.
   (`brands/freeport/status.md`)
 
 ## Instagram queue
@@ -58,7 +58,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Pipeline
 
-- Leads by status: new 10.
+- Leads by status: new 19.
 - Clients: none yet.
 
 ## Decks
@@ -79,6 +79,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Studio feed: Work posts from real case studies, samples labelled, Gap Tool claims softened
 - 2026-12-10 Gap Tool sell sheet and a studio capabilities deck in the editorial theme
 - 2026-12-10 Runner-name pre-screen, store catalog lint and the December store audit
 - 2026-12-10 Deck builder themes (studio, editorial, freeport), grid and note slides; Freeport stockist and press deck
@@ -86,4 +87,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Research: tee dataset worked from the dashboard rows; the studio's own capabilities deck
 - 2026-12-10 Freeport Drop 001 campaign kit: avatar, highlight covers, holding page, OG image, launch email
 - 2026-12-10 Research: first streetwear scan and ten unvetted lead candidates
-- 2026-12-10 First weekly review (2026-W50) and quarter goal metrics updated
