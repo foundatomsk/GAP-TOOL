@@ -10,7 +10,7 @@ Times are suggestions in Leo's local time; pick a timezone when creating them. E
 | Routine | When | Job | Output |
 |---|---|---|---|
 | Weekly review | Monday 08:45 | `/weekly-review`, then `python3 tools/status_report.py` and `python3 tools/review_packet.py` | `goals/weekly/YYYY-WW.md`, next week's targets, `STATUS.md`, `goals/packets/<date>/packet.pdf` |
-| Content queue (run `python3 tools/queue_check.py --schedule` first, `python3 tools/grid_preview.py` and `python3 tools/calendar_preview.py` after any reorder) | Daily 09:10 | check the Instagram queue, draft the next 3 days if thin | files in `marketing/instagram/queue/` |
+| Content queue (run `python3 tools/queue_check.py --schedule` first, `python3 tools/grid_preview.py` and `python3 tools/calendar_preview.py` after any reorder) | Daily 09:10 | check the Instagram queue, draft the next 3 days if thin; remind Leo of story frames due by hand (`marketing/instagram/stories.md`) | files in `marketing/instagram/queue/` |
 | Follow-ups | Tue & Thu 10:15 | leads whose next action is due | Gmail drafts, `pipeline/leads.md` updated |
 | Research digest | Friday 14:20 | trends, competitors, platform changes | `research/YYYY-MM-DD-digest.md` |
 | Store audit | 1st of month 09:30 | catalog vs. Squarespace, stock, stale listings | `store/audit-YYYY-MM.md`, proposed sync |

@@ -46,3 +46,4 @@
 - 2026-12-10: Wholesale order form built beside the line sheet (`decks/wholesale-order-form.pdf`: size grid per colourway, ship window, cancel date, terms blank, two signatures).
 - 2026-12-10: Stories schedule written (`marketing/instagram/stories.md`, twelve rows); today.py lists the frames due with their sticker.
 - 2026-12-10: Wholesale norms researched (`research/2026-12-10-wholesale-terms.md`, excerpts only): keystone, about $500 or six units a style for a trial, first orders prepaid, ST-120 on file; the four numbers stay Leo's.
+- 2026-12-10: Freeport folder index written (`README.md`): where everything is and which generator makes it.

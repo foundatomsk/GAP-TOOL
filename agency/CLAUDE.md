@@ -25,7 +25,7 @@ studio's memory; chat is not.
 | Brand | What | Folder | State |
 |---|---|---|---|
 | High Tide Studios | the studio itself: services, Instagram, site | this folder | live |
-| Freeport (working name) | New York streetwear sub-brand, "goods from everywhere, declared in New York" | `brands/freeport/` | proposal, Draft 01, not yet cleared |
+| Freeport (working name) | New York streetwear sub-brand, "goods from everywhere, declared in New York" | `brands/freeport/` (index in its README) | proposal, Draft 01, not yet cleared |
 
 Still open from the intake: the public name (High Tide Studios or Hitai Studio),
 whether we sell packages, scoped jobs, or both, and current clients.

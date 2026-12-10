@@ -42,7 +42,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: Wholesale norms researched (`research/2026-12-10-wholesale-terms.md`, excerpts only): keystone, about $500 or six units a style for a trial, first orders prepaid, ST-120 on file; the four numbers stay Leo's.
+- **freeport**: 2026-12-10: Freeport folder index written (`README.md`): where everything is and which generator makes it.
   (`brands/freeport/status.md`)
 
 ## Instagram queue
@@ -88,6 +88,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Wholesale terms brief folded into the stockist pack and the review
 - 2026-12-10 Stories schedule, listed by today.py
 - 2026-12-10 Wholesale order form: one page beside the line sheet
 - 2026-12-10 Quarter goals: lead measures name what is now ready
@@ -95,4 +96,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Status board shows the newest decisions, not the oldest
 - 2026-12-10 new_client.py; post skill and designer agent name the previews and stories
 - 2026-12-10 Pop-up hosts brief folded into the Customs Desk plan
-- 2026-12-10 Studio queue to 24 posts: the not-allowed list and the one-typeface reel
