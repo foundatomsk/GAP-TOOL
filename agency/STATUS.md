@@ -43,7 +43,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: Sample-day sheet written (`spec/sample-day.md`): a twelve-check review table per piece, a 26-frame shot list with the size each photo is delivered at, the kit for the day. Waiting on Leo: the yes per piece; samples themselves land 22 January.
+- **freeport**: 2026-12-10: Tools reviewed for bugs (eight fixed: production dates with a year were skipped by today.py; the sync tool would have made drafts visible; previews and the queue check crashed on a bad file or an impossible date; the rename tool missed the margin script). Nothing outward changed.
   (`brands/freeport/status.md`)
 
 ## Instagram queue
@@ -80,20 +80,20 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Latest decisions
 
+- 2026-12-10: A product is visible on the store only when the catalog says `live`; `draft` and `retired` both stay hidden on push and on diff. The first review of the sync tool found it would have flipped every draft visible.
 - 2026-12-10: Costs and rates are arguments or quotes, never defaults in a tool: the margin calculator takes every cost on the command line and the research briefs mark every figure as an excerpt with its date.
 - 2026-12-10: A check's exit code is read directly, never through a pipe: `sh check.sh agency > log; echo $?`. One broken tool was pushed because `| tail -1` hid a traceback.
 - 2026-12-10: A tool that is not run by `check.sh` rots; every read-only tool gets a smoke run there (today, calendar, rename dry run), and every renderer goes in the rename tool's regenerate list.
-- 2026-12-10: The AI part is said once, first, in the scope email to a client and in the first line of the about page, then not repeated unless asked; the garment and the caption carry it for the label.
 
 All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Packaging contact sheet: labels on two lines
+- 2026-12-10 Packaging kit contact sheet at the top of the spec
+- 2026-12-10 Quarter goals: lead measures carry today's additions
 - 2026-12-10 Tools README: the campaign kit entry
 - 2026-12-10 Site contact page copy, draft 01
 - 2026-12-10 Freeport folder index covers the new sheets; photo folders ready for sample day
 - 2026-12-10 Weekly review and packet refreshed for the block's later work
 - 2026-12-10 today.py warns when the Instagram token is about to expire; credentials page uses house brackets
-- 2026-12-10 Instagram credentials and image-hosting how-to for the first post
-- 2026-12-10 Open items and two decisions from today's work
-- 2026-12-10 Calendar preview marks hand-posted story frames

@@ -17,3 +17,4 @@ One line each, newest first. Why we chose what we chose, so no session re-litiga
 - 2026-12-10: A tool that is not run by `check.sh` rots; every read-only tool gets a smoke run there (today, calendar, rename dry run), and every renderer goes in the rename tool's regenerate list.
 - 2026-12-10: A check's exit code is read directly, never through a pipe: `sh check.sh agency > log; echo $?`. One broken tool was pushed because `| tail -1` hid a traceback.
 - 2026-12-10: Costs and rates are arguments or quotes, never defaults in a tool: the margin calculator takes every cost on the command line and the research briefs mark every figure as an excerpt with its date.
+- 2026-12-10: A product is visible on the store only when the catalog says `live`; `draft` and `retired` both stay hidden on push and on diff. The first review of the sync tool found it would have flipped every draft visible.

@@ -74,7 +74,7 @@ def numbers():
         ("Drop 001 pieces drawn / sampled / live", f"{pieces_drawn()} with print files / 0 / 0 (sampled and live: fill by hand)"),
         ("Freeport followers / drop list", "not readable (no account yet)"),
         ("Client engagements signed", f"{len(sr.clients())} folders; signed: fill by hand"),
-        ("Leads touched / total", f"{touched} / {sum(lead_rows.values())} ({lead_status})"),
+        ("Leads touched / vetted", f"{touched} / {sum(lead_rows.values())} rows ({lead_status}; vetted: see the research files)"),
         ("Posts queued (studio / Freeport)", f"{by_account.get('studio', 0)} / {by_account.get('freeport', 0)}"
                                              f" ({by_status.get('approved', 0)} approved, {by_status.get('published', 0)} published)"),
         ("Decisions logged", str(decisions)),

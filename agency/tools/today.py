@@ -53,7 +53,13 @@ def stories_due(today, days=1):
         return out
     for ln in open(path, encoding="utf-8"):
         m = re.match(r"\|\s*(\d{4}-\d{2}-\d{2})\s*\|\s*([^|]+?)\s*\|\s*([^|]+?)\s*\|\s*([^|]*?)\s*\|", ln)
-        if m and today <= date.fromisoformat(m.group(1)) <= today + timedelta(days=days):
+        if not m:
+            continue
+        try:
+            d = date.fromisoformat(m.group(1))
+        except ValueError:
+            continue
+        if today <= d <= today + timedelta(days=days):
             out.append((m.group(1), m.group(2), m.group(3), m.group(4)))
     return out
 
@@ -84,10 +90,13 @@ def leads_due(today):
         if len(cells) < 6:
             continue
         name, status, nxt = cells[0], cells[3], cells[5]
-        if status in ("won", "lost", "parked") or not re.match(r"\d{4}-\d{2}-\d{2}", nxt):
+        if status in ("won", "lost", "parked") or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", nxt):
             continue
-        if date.fromisoformat(nxt) <= today:
-            out.append((nxt, status, name))
+        try:
+            if date.fromisoformat(nxt) <= today:
+                out.append((nxt, status, name))
+        except ValueError:
+            continue
     return out
 
 
@@ -98,17 +107,17 @@ def production_due(today, label_dir):
     if not os.path.exists(path):
         return out
     for line in open(path, encoding="utf-8"):
-        m = re.match(r"\|\s*\w{3}\s+(\d{1,2})\s+(\w{3})\s*\|\s*(.+?)\s*\|", line)
+        m = re.match(r"\|\s*\w{3}\s+(\d{1,2})\s+(\w{3})(?:\s+(\d{4}))?[^|]*\|\s*(.+?)\s*\|", line)
         if not m or m.group(2) not in MONTHS:
             continue
         day, mon = int(m.group(1)), MONTHS[m.group(2)]
-        year = today.year if mon >= today.month else today.year + 1
+        year = int(m.group(3)) if m.group(3) else (today.year if mon >= today.month else today.year + 1)
         try:
             d = date(year, mon, day)
         except ValueError:
             continue
         if today - timedelta(days=1) <= d <= today + timedelta(days=7):
-            out.append((d, m.group(3)))
+            out.append((d, m.group(4)))
     return out
 
 

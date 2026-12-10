@@ -33,7 +33,7 @@ SKIP_DIRS = {"research", os.path.join("goals", "weekly"), "__pycache__", "node_m
 SKIP_FILES = {os.path.join("goals", "decisions.md"), "STATUS.md", os.path.join("tools", "rename_label.py")}
 TEXT_EXT = {".md", ".yaml", ".yml", ".py", ".html", ".css", ".js", ".txt", ".svg"}
 # code identifiers that keep the old word
-PROTECT = ["freeport_artwork", "freeport_posts", "freeport_campaign", "freeport_deck", "freeport_popup", "freeport_packaging", "freeport_presskit", "freeport_linesheet", "freeport_drop002", "freeport_stories",
+PROTECT = ["freeport_artwork", "freeport_posts", "freeport_campaign", "freeport_deck", "freeport_popup", "freeport_packaging", "freeport_margin", "freeport_presskit", "freeport_linesheet", "freeport_drop002", "freeport_stories",
            'theme: freeport', '"theme": "freeport"', '"freeport": dict', '`freeport`', 'editorial or freeport']
 
 

@@ -33,6 +33,8 @@ def posts():
     out = []
     for f in files:
         _errs, _warns, meta = queue_check.check(f)
+        if not meta:
+            continue
         assets = queue_check.assets_of(meta)
         if not assets:
             continue

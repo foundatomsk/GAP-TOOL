@@ -85,8 +85,14 @@ def check(path):
             errors.append(f"date not YYYY-MM-DD: {meta['date']}")
         elif not name.startswith(meta["date"]):
             errors.append(f"file name does not start with its date ({meta['date']})")
-        elif meta.get("status") == "approved" and date.fromisoformat(meta["date"]) < date.today():
-            errors.append("approved but dated in the past")
+        else:
+            try:
+                day = date.fromisoformat(meta["date"])
+            except ValueError:
+                day = None
+                errors.append(f"date is not a real calendar date: {meta['date']}")
+            if day and meta.get("status") == "approved" and day < date.today():
+                errors.append("approved but dated in the past")
     if "time" in meta and not re.fullmatch(r"\d{2}:\d{2}", meta["time"]):
         errors.append(f"time not HH:MM: {meta['time']}")
     if meta.get("format") not in FORMATS:

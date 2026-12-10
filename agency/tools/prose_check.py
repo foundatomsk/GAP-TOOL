@@ -76,7 +76,7 @@ def check(path, outward):
         if len(sent.split()) > 45:
             warnings.append(f"sentence of {len(sent.split())} words: \"{sent[:50]}…\"")
             break
-    if raw != raw.rstrip() + "\n" and raw.endswith(" \n"):
+    if any(ln != ln.rstrip() for ln in raw.splitlines()):
         warnings.append("trailing whitespace")
     if not outward:
         warnings, errors = warnings + errors, []

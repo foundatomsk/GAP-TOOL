@@ -58,7 +58,7 @@ def live_products():
 def by_sku(products):
     m = {}
     for p in products:
-        for v in p.get("variants", []):
+        for v in (p.get("variants") or []):
             m[v.get("sku")] = (p, v)
     return m
 
@@ -69,7 +69,7 @@ def diff():
     create, update, retire = [], [], []
     seen = set()
     for p in want:
-        for v in p.get("variants", [{"sku": p["sku"], "stock": None}]):
+        for v in (p.get("variants") or [{"sku": p["sku"], "stock": None}]):
             seen.add(v["sku"])
             if v["sku"] not in live:
                 if p.get("status") != "retired":
@@ -82,8 +82,9 @@ def diff():
             live_price = float(lv.get("pricing", {}).get("basePrice", {}).get("value", 0))
             if abs(live_price - float(p["price"])) > 0.001:
                 changes["price"] = (live_price, p["price"])
-            if (p.get("status") == "retired") != (not lp.get("isVisible", True)):
-                changes["visible"] = (lp.get("isVisible"), p.get("status") != "retired")
+            want_visible = p.get("status") == "live"
+            if bool(lp.get("isVisible", False)) != want_visible:
+                changes["visible"] = (lp.get("isVisible"), want_visible)
             if changes:
                 update.append((v["sku"], changes))
     for sku in live:
@@ -114,7 +115,7 @@ def cmd_push():
                 "variants": [{"sku": v["sku"], "pricing": {"basePrice": {"currency": "USD", "value": str(p["price"])}},
                               "stock": {"quantity": v.get("stock", 0), "unlimited": False},
                               "attributes": {v.get("option", "Default"): v.get("value", "Default")}}
-                             for v in p.get("variants", [{"sku": p["sku"], "stock": 0}])]}
+                             for v in (p.get("variants") or [{"sku": p["sku"], "stock": 0}])]}
         print("create", sku, api("POST", "products", body).get("id"))
     for sku, ch in update:
         lp, lv = live[sku]
@@ -147,7 +148,7 @@ def cmd_audit():
             flags.append("no image")
         if not (p.get("description") or "").strip():
             flags.append("no description")
-        for v in p.get("variants", []):
+        for v in (p.get("variants") or []):
             q = v.get("stock", {}).get("quantity")
             if q == 0:
                 flags.append(f"{v.get('sku')} out of stock")

@@ -51,6 +51,8 @@ def posts():
     out = []
     for f in sorted(glob.glob(os.path.join(QUEUE, "*.md")) + glob.glob(os.path.join(PUBLISHED, "*.md"))):
         _e, _w, meta = queue_check.check(f)
+        if not meta:
+            continue
         try:
             d = dt.date.fromisoformat(str(meta.get("date", "")))
         except ValueError:
