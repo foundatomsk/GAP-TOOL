@@ -1,1 +1,1 @@
-`guide.pdf` is the one-page brand guide, built from `../brand.yaml` with `python3 tools/brand_guide.py --client _sample-marlow-bakes`. The other deliverables are not generated; the proposal deck in decks/2026-12-10-sample-proposal/ stands in.
+`guide.pdf` is the one-page brand guide, built from `../brand.yaml` with `python3 tools/brand_guide.py --client _sample-marlow-bakes`. `templates/` holds the three post templates from `tools/client_templates.py`. The other deliverables are not generated; the proposal deck in decks/2026-12-10-sample-proposal/ stands in.

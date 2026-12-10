@@ -89,6 +89,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Brand guide builds per client from brand.yaml; sample client gets its guide and marks
 - 2026-12-10 Queue check warns on thin alt text; RE-ENTERED seal joins the packaging kit
 - 2026-12-10 Studio Instagram profile kit: avatar, five highlight covers, bio options
 - 2026-12-10 Drop-day online run sheet, drop-week replies, packaging rows on the quote comparison
@@ -96,4 +97,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Tools: clear pyflakes nits; stockist deck terms note lives in the generator
 - 2026-12-10 Freeport folder index; routine reminds of hand-posted stories
 - 2026-12-10 Wholesale terms brief folded into the stockist pack and the review
-- 2026-12-10 Stories schedule, listed by today.py

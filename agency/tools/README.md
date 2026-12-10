@@ -27,6 +27,10 @@ Setup once credentials exist:
 
 `python3 tools/new_client.py "Name" [--lead]` copies `clients/_template/` to `clients/<slug>/`, fills the name, writes today's first status line and the empty `assets/` and `deliverables/` folders; `--lead` adds a `new` row to `pipeline/leads.md`. Refuses to overwrite.
 
+## client_templates.py
+
+`python3 tools/client_templates.py --client <slug> --render`: the three Instagram post templates a Brand Sprint hands over (hook, photo, list) at 1080 x 1350, in the client's palette and type from `clients/<slug>/brand.yaml`, written to `clients/<slug>/deliverables/templates/`. The client edits the text in the HTML and re-renders with `render_asset.js`.
+
 ## brand_guide.py
 
 `python3 tools/brand_guide.py` writes `brand/guide.html` and `guide.pdf`: the studio's brand on one letter page (name, palette swatches, type samples, voice, layout rules, marks). `--client <slug>` builds a client's Brand Sprint guide from `clients/<slug>/brand.yaml` (template copied in by `new_client.py`) and the marks in `clients/<slug>/assets/`, into `clients/<slug>/deliverables/`; the page does not change. Sample: `--client _sample-marlow-bakes`.
