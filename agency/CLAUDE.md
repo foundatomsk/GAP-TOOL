@@ -110,6 +110,7 @@ a typo you noticed, agree terms or pay anyone, or contact someone in
 - A research finding: a dated file in `research/`.
 - A decision or lesson: `goals/decisions.md`, one line each, dated.
 - A weekly review: `goals/weekly/YYYY-WW.md`.
+- A goal idea for later: a line in `goals/backlog.md`; a session with nothing to do takes the top unblocked one.
 - Label work: `brands/<name>/`, with artwork in `assets/` and a `status.md` line after every session.
 
 ## How to work

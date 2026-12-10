@@ -79,6 +79,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Freeport production plan backwards from the drop date; open items refreshed
 - 2026-12-10 Approval packet: one PDF of everything waiting on Leo, with thumbnails
 - 2026-12-10 Label rename tool (tested end to end on a copy), Freeport press kit drafts, one post wording fix
 - 2026-12-10 Drop-list form spec for the Freeport site; brand-side first-touch template
@@ -86,4 +87,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Studio feed: Work posts from real case studies, samples labelled, Gap Tool claims softened
 - 2026-12-10 Gap Tool sell sheet and a studio capabilities deck in the editorial theme
 - 2026-12-10 Runner-name pre-screen, store catalog lint and the December store audit
-- 2026-12-10 Deck builder themes (studio, editorial, freeport), grid and note slides; Freeport stockist and press deck
