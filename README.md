@@ -48,6 +48,7 @@ plugin/
   tests/                      C++ unit tests, stub-SDK syntax check
   CMakeLists.txt
   BUILDING.md
+  FIRST-RUN.md                the checklist for the first run inside Illustrator
 script/
   GapTool.jsx                 fallback: the same four operations as a numeric dialog (no build needed)
   tests/run-tests.js
@@ -69,7 +70,7 @@ npm test        # the script's tests
 
 ## Status
 
-The geometry and drag behaviour are covered by unit tests, including a randomised property test (hundreds of row-and-column layouts, thousands of drags: gaps are clear space, objects never shrink below the minimum, gaps never go negative, untouched objects stay put). The plug-in itself was written against the Illustrator SDK's documented API and the SDK sample conventions but has not yet been compiled against a real SDK or run inside Illustrator. If your build hits a renamed SDK symbol, `plugin/BUILDING.md` lists the handful of places to look.
+The geometry and drag behaviour are covered by unit tests, including a randomised property test (hundreds of row-and-column layouts, thousands of drags: gaps are clear space, objects never shrink below the minimum, gaps never go negative, untouched objects stay put). The plug-in itself was written against the Illustrator SDK's documented API and the SDK sample conventions but has not yet been compiled against a real SDK or run inside Illustrator. If your build hits a renamed SDK symbol, `plugin/BUILDING.md` lists the handful of places to look. The first time it loads, run the 25-line checklist in `plugin/FIRST-RUN.md`.
 
 ## Fallback: the script
 
