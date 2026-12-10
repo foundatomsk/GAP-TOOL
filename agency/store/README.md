@@ -4,7 +4,7 @@
 
 The Squarespace Commerce API covers products, variants, inventory, pricing and orders. It does not cover site pages or the blog; those changes are done in the browser.
 
-Monthly audits land in `audit-YYYY-MM.md`.
+Monthly audits land in `audit-YYYY-MM.md`; every push is a row in `sync-log.md`.
 
 **Tax** (from `research/2026-12-10-sales-tax.md`, search excerpts, the accountant confirms): the store runs Squarespace
 automated taxes with New York registered and the Clothing & Footwear product tax code on every Freeport product, so

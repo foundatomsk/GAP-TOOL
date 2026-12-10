@@ -42,7 +42,7 @@ consent, not from the tool itself.
 
 1. Keep saying it first and plainly, on the garment and in the caption, before anyone has to find out. The line is
    already there; do not soften it for press.
-2. Never let a render pass as a photo. Caption renders as renders (`press/images.md` already does); replace them
+2. Never let a render pass as a photo. Caption renders as renders (`brands/freeport/press/images.md` already does); replace them
    with sample photography in January; never generate a photo of a person.
 3. The honest split is the differentiator: a model drafts paperwork, a person decides what ships and signs it. No
    brand in the table says who decided. Put that sentence in the press pitch, not just the fact sheet.

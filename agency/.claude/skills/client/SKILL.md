@@ -17,7 +17,7 @@ Input: a lead that said yes, or a client name and the package they asked about. 
 4. **Quote.** Email 1 from `emails.md` as a Gmail draft. Leo sends. Half on signing, half at handoff, as the template says.
 5. **Kickoff.** Email 2; the "what we need from you" list comes from the intake gaps.
 6. **Make.** By package:
-   - Brand Sprint: fill `brand.yaml`; wordmark into `assets/logo.svg` (and `logo-mark.svg`); then
+   - Brand Sprint: fill `brand.yaml`; wordmark into `clients/<slug>/assets/logo.svg` and `logo-mark.svg` (the sample client shows the shape); then
      `python3 tools/brand_guide.py --client <slug>` and `python3 tools/client_templates.py --client <slug> --render`.
      Two routes for the first look (email 3), one recommended and why.
    - Launch Kit: Brand Sprint plus `store-setup.md`; products as drafts through `/sync-store` on the client's

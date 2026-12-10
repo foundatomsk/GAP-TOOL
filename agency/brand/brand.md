@@ -47,4 +47,4 @@ Freeport has its own palette (`brands/freeport/house-codes.md`); the two are rel
 - `guide.pdf`: this file as one letter page, built by `python3 tools/brand_guide.py`; the template for the one-page guide a Brand Sprint hands over.
 - `logo.svg`, `logo-mark.svg`, `palette.css`.
 - `samples/`: the same post in three directions, kept for the record.
-- Deck template: `decks/template.html` (built by `/deck`).
+- Deck template: inside `tools/deck_build.py` (the `/deck` skill builds a folder in `decks/` from it).
