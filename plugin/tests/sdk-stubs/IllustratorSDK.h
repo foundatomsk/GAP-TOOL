@@ -50,7 +50,7 @@ struct SPMessageData { SPPluginRef self; void* globals; };
 struct SPInterfaceMessage { SPMessageData d; };
 struct AIEvent { ai::uint32 modifiers; };
 struct AIToolMessage { SPMessageData d; AIToolHandle tool; AIRealPoint cursor; AIReal pressure; AIEvent* event; };
-struct AIAnnotatorMessage { SPMessageData d; AIAnnotatorHandle annotator; AIAnnotatorDrawer* drawer; };
+struct AIAnnotatorMessage { SPMessageData d; AIAnnotatorHandle annotator; AIDocumentViewHandle view; AIAnnotatorDrawer* drawer; AIRect invalidationRect; };
 struct AINotifierMessage { SPMessageData d; };
 
 enum {

@@ -63,7 +63,7 @@ private:
     gaptool::Rect CurrentGapRect() const;
     void InvalidateGapArea();
     void InvalidateArtRect(const gaptool::Rect& r, int padPixels);
-    bool ArtToView(const gaptool::Rect& r, AIRect& out) const;
+    bool ArtToView(const gaptool::Rect& r, AIRect& out, AIDocumentViewHandle view = nullptr) const;
     ai::UnicodeString FormatLength(double points) const;
     void SetCursor(bool overGap);
 
@@ -77,7 +77,6 @@ private:
 
     bool fDragging;
     AIRealPoint fDownPoint;
-    double fAppliedDelta;           // delta of the last applied plan (for the label)
     bool fShift;                    // modifier state of the last applied plan
     gaptool::Mode fMode;
     gaptool::Rect fLastInval;       // last annotated area, so it can be cleared

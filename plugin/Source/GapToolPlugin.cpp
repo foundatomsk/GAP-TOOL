@@ -15,8 +15,10 @@
 #include "GapToolPlugin.h"
 #include "GapToolID.h"
 
+#include <algorithm>
 #include <cmath>
 #include <cstdio>
+#include <cstring>
 
 using gaptool::Rect;
 using gaptool::Axis;
@@ -41,7 +43,6 @@ GapToolPlugin::GapToolPlugin(SPPluginRef pluginRef)
       fAnnotatorHandle(nullptr),
       fResourceManagerHandle(nullptr),
       fDragging(false),
-      fAppliedDelta(0),
       fShift(false),
       fMode(gaptool::MoveGap),
       fHasLastInval(false)
@@ -148,7 +149,6 @@ ASErr GapToolPlugin::ToolMouseDown(AIToolMessage* message)
 
     fDragging = true;
     fDownPoint = message->cursor;
-    fAppliedDelta = 0;
     fMode = ModeForModifiers(message->event->modifiers);
     fShift = ShiftHeld(message->event->modifiers);
     for (std::size_t i = 0; i < fItems.size(); ++i) fItems[i].current = fItems[i].rect;
@@ -177,7 +177,6 @@ ASErr GapToolPlugin::ToolMouseDrag(AIToolMessage* message)
 
     InvalidateGapArea();
     ApplyTargets(plan, involved);
-    fAppliedDelta = delta * plan.scale;
     InvalidateGapArea();
     return kNoErr;
 }
@@ -191,7 +190,6 @@ ASErr GapToolPlugin::ToolMouseUp(AIToolMessage* message)
     // Re-scan so the hover highlight reflects the new geometry.
     ScanDocument();
     fGap = gaptool::findGapAt(Rects(false), message->cursor.h, message->cursor.v, fConfig);
-    fAppliedDelta = 0;
     InvalidateGapArea();
     SetCursor(fGap.valid);
     return kNoErr;
@@ -374,10 +372,10 @@ Rect GapToolPlugin::CurrentGapRect() const
     return gaptool::gapRect(g);
 }
 
-bool GapToolPlugin::ArtToView(const Rect& r, AIRect& out) const
+bool GapToolPlugin::ArtToView(const Rect& r, AIRect& out, AIDocumentViewHandle view) const
 {
-    AIDocumentViewHandle view = nullptr;
-    if (sAIDocumentView->GetNthDocumentView(0, &view) || !view) return false;
+    // View 0 is the current view; the annotator passes the view it is drawing.
+    if (!view && (sAIDocumentView->GetNthDocumentView(0, &view) || !view)) return false;
 
     AIRealPoint a, b;
     a.h = (AIReal) r.x1; a.v = (AIReal) r.y1;
@@ -441,7 +439,7 @@ ASErr GapToolPlugin::DrawAnnotator(AIAnnotatorMessage* message)
 
     Rect gr = CurrentGapRect();
     AIRect vr;
-    if (!ArtToView(gr, vr)) return kNoErr;
+    if (!ArtToView(gr, vr, message->view)) return kNoErr;
 
     // Make even a closed gap visible as a thin line.
     if (vr.right - vr.left < 2) { vr.left -= 1; vr.right += 1; }

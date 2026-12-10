@@ -70,6 +70,14 @@ The plug-in sources can be syntax-checked against stub SDK headers (catches erro
 sh plugin/tests/check-plugin-syntax.sh
 ```
 
+## Known limitations (by design, for the first build)
+
+- Objects are resized with a one-axis scale. Paths, groups and the masks of clipping groups come out exact, which is the InDesign behaviour. Point text, area text, placed images and rasters are scaled too (Illustrator has no frame-versus-content split), so a resize mode stretches them; use Alt/Opt (move) for those, or put the image in a clipping group so only the mask resizes.
+- Strokes are never scaled (`kScaleLines` is left out), so a resized object keeps its stroke weight and the geometric bounds match the target exactly.
+- Only top-level objects on visible, unlocked layers take part. Objects inside groups do not (the group is the object), and guides, hidden and locked objects are skipped.
+- The document is re-scanned on every cursor move while the tool is active. Fine for ordinary files; a document with tens of thousands of top-level objects will feel it.
+- One document view: the hover highlight is invalidated in the current view only. The annotator draws in whichever view asks.
+
 ## If the SDK build fails
 
 The SDK's API is stable but headers and constants occasionally get renamed between releases. The places most likely to need a one-line adjustment are listed here with what to look for in the SDK headers:
@@ -77,6 +85,7 @@ The SDK's API is stable but headers and constants occasionally get renamed betwe
 - `AIAddToolData` fields (`AITool.h`): `normalIconResID`, `darkIconResID`, `iconType`. Older SDKs use PNG icons (`ai::IconType::kPNG`, with 24x24 and 48x48 PNGs).
 - `kToolWantsToTrackCursorOption` (`AITool.h`).
 - `aiEventModifiers_*` names (`AIEvent.h` / `AITypes.h`).
+- A linker error about a duplicate symbol such as `sAIUser` or `sAIMdMemory` means the SDK's common framework already defines that suite pointer in your SDK version: delete that line from both `GapToolSuites.cpp` and `GapToolSuites.h` and keep the framework's.
 - `AIAnnotatorDrawerSuite` function names (`AIAnnotatorDrawer.h`): `SetColor`, `SetOpacity`, `SetLineWidth`, `SetFontSize`, `DrawRect`, `DrawText`.
 - `GetArtTransformBounds` flags (`AIArt.h`): `kNoStrokeBounds`, `kNoExtendedBounds`, `kExcludeGuideBounds`.
 - `AIUserSuite::CreateCursorResourceMgr` / `SetCursor` (`AIUser.h`).
