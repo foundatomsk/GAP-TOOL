@@ -338,9 +338,9 @@ def posts():
         caption="Clears in eight days.\n\nThursday 11 February, 11:00 New York. Runs of 100 to 150 a piece, printed once, no restock.\n\nThe list gets the link an hour early. Link in bio."))
 
     P.append(dict(date="2027-02-05", slug="bonded-sleeve-and-hood", beat="bonded", fmt="carousel",
-        pages=[page("Bonded: last two", cover_slide("Last two bonded.", "The long sleeve and the hoodie. Crops; the full pieces clear on the eleventh.", cover_window(prod("001-06-front.png"), -120, -300, 1140, "001-06 · chest · bonded"), "BONDED"), "Held until cleared", "Freeport · Bonded · Drop 001", "1 / 3"),
+        pages=[page("Bonded: last two", cover_slide("Last two bonded.", "The long sleeve and the hoodie. Crops; the full pieces clear on the eleventh.", cover_window(prod("001-06-front.png"), -1450, -1300, 3800, "001-06 · chest · bonded"), "BONDED"), "Held until cleared", "Freeport · Bonded · Drop 001", "1 / 3"),
                page("Bonded: sleeve", crop_slide(prev("001-05-sleeve-manifest.png"), 693, -150, 2600, "001-05 · left sleeve · manifest", rot=90), "Held until cleared", "Freeport · Bonded · Drop 001", "2 / 3"),
-               page("Bonded: hood", crop_slide(mock("001-06-front.png"), -160, -200, 1220, "001-06 · chest · bonded"), "Held until cleared", "Freeport · Bonded · Drop 001", "3 / 3")],
+               page("Bonded: hood", crop_slide(prod("001-06-front.png"), -1050, -860, 3000, "001-06 · chest · bonded"), "Held until cleared", "Freeport · Bonded · Drop 001", "3 / 3")],
         alt="Three slides on paper: the words Last two bonded, a crop of a red cargo manifest printed along a sleeve, and a crop of a black hoodie with a red Bonded stamp.",
         caption="Last two bonded.\n\nA manifest down the left sleeve, shoulder to cuff. A five-inch stamp on fourteen-ounce fleece. The quiet piece and the long one.\n\nThe list hears first. Link in bio."))
 

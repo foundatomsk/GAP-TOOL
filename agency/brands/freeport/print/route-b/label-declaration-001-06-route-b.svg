@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2in" height="2.75in" viewBox="0 0 600 825.0">
+<style><![CDATA[@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap');]]></style>
+<rect width="600" height="825.0" fill="#F2F1EC"/>
+<rect x="18.0" y="18.0" width="564" height="789.0" rx="0" ry="0" fill="none" stroke="#161616" stroke-width="4"/>
+<text x="36" y="72" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="22" font-weight="500" fill="#161616" text-anchor="start" letter-spacing="2" >FREEPORT · DECLARATION</text>
+<text x="564" y="72" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="22" font-weight="500" fill="#C4161C" text-anchor="end" letter-spacing="1" >No. 001-06</text>
+<line x1="36" y1="90" x2="564" y2="90" stroke="#161616" stroke-width="3"/>
+<text x="36" y="136" font-family="Archivo, Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#161616" text-anchor="start" letter-spacing="2" >GOODS TO DECLARE</text>
+<text x="36" y="172" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="21" font-weight="400" fill="#161616" text-anchor="start" letter-spacing="0" >Bonded warehouse stamp</text>
+<text x="36" y="200" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="21" font-weight="400" fill="#161616" text-anchor="start" letter-spacing="0" >New York · 40.7N 74.0W</text>
+<text x="36" y="240" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="21" font-weight="400" fill="#161616" text-anchor="start" letter-spacing="0" >Security seal, numbered</text>
+<text x="36" y="268" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="21" font-weight="400" fill="#161616" text-anchor="start" letter-spacing="0" >Newark · 40.7N 74.2W</text>
+<text x="36" y="308" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="21" font-weight="400" fill="#161616" text-anchor="start" letter-spacing="0" >Hold until cleared</text>
+<text x="36" y="336" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="21" font-weight="400" fill="#161616" text-anchor="start" letter-spacing="0" >Everywhere · —</text>
+<text x="36" y="386" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="22" font-weight="500" fill="#161616" text-anchor="start" letter-spacing="0" >Designed by a model.</text>
+<text x="36" y="416" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="22" font-weight="500" fill="#161616" text-anchor="start" letter-spacing="0" >Cleared by a person.</text>
+<text x="36" y="462" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="19" font-weight="400" fill="#161616" text-anchor="start" letter-spacing="0" >Printed in New York · 1 ink</text>
+<text x="36" y="488" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="19" font-weight="400" fill="#161616" text-anchor="start" letter-spacing="0" >7.5 oz cotton · wash cold</text>
+</svg>

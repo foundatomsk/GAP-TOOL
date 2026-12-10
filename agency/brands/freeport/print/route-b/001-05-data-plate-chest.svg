@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3in" height="2in" viewBox="0 0 900 600">
+<style><![CDATA[@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap');]]></style>
+
+<rect x="24" y="24" width="852" height="552" rx="34" ry="34" fill="none" stroke="#C4161C" stroke-width="10"/>
+<circle cx="70" cy="70" r="16" fill="none" stroke="#C4161C" stroke-width="7"/>
+<circle cx="830" cy="70" r="16" fill="none" stroke="#C4161C" stroke-width="7"/>
+<circle cx="70" cy="530" r="16" fill="none" stroke="#C4161C" stroke-width="7"/>
+<circle cx="830" cy="530" r="16" fill="none" stroke="#C4161C" stroke-width="7"/>
+<text x="450.0" y="120" font-family="Archivo, Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="62" font-weight="900" fill="#C4161C" text-anchor="middle" letter-spacing="1" >MANIFEST · 001-05</text>
+<line x1="110" y1="146" x2="790" y2="146" stroke="#C4161C" stroke-width="6"/>
+<text x="110" y="214" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="34" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="3" >MAX. GROSS</text>
+<text x="790" y="214" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="40" font-weight="500" fill="#C4161C" text-anchor="end" letter-spacing="2" >0.32 KG</text>
+<text x="110" y="282" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="34" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="3" >TARE</text>
+<text x="790" y="282" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="40" font-weight="500" fill="#C4161C" text-anchor="end" letter-spacing="2" >0.00 KG</text>
+<text x="110" y="350" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="34" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="3" >NET</text>
+<text x="790" y="350" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="40" font-weight="500" fill="#C4161C" text-anchor="end" letter-spacing="2" >0.32 KG</text>
+<text x="110" y="418" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="34" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="3" >CU. CAP.</text>
+<text x="790" y="418" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="40" font-weight="500" fill="#C4161C" text-anchor="end" letter-spacing="2" >ONE SLEEVE</text>
+<text x="110" y="486" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="34" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="3" >PORT</text>
+<text x="790" y="486" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="40" font-weight="500" fill="#C4161C" text-anchor="end" letter-spacing="2" >ROTTERDAM</text>
+</svg>

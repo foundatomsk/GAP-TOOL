@@ -459,13 +459,13 @@ def garment_layers(shape, colour, back=False):
     return "\n".join(u), "\n".join(o)
 
 
-def mockup(name, shape, colour, prints, title):
-    """prints: list of (svg filename, x, y, w) in a 1000-wide garment space where the garment is ~20 in wide => 50 px/in."""
+def mockup(name, shape, colour, prints, title, out=None, prefix="../../print/"):
+    """prints: list of (svg filename, x, y, w[, rot]) in the 1000 px garment space, at PPI pixels per inch."""
     under, over = garment_layers(shape, colour, back=name.endswith("-back"))
     # Ink on a pale shirt takes the cloth's shading (multiply); on a dyed shirt plastisol sits on top, opaque.
     blend = "multiply" if colour in ("white", "off-white") else "normal"
     imgs = "".join(
-        f'<img src="../../print/{p[0]}" style="position:absolute;left:{p[1]}px;top:{p[2]}px;width:{p[3]}px;'
+        f'<img src="{prefix}{p[0]}" style="position:absolute;left:{p[1]}px;top:{p[2]}px;width:{p[3]}px;'
         f'transform:rotate({p[4] if len(p) > 4 else 0}deg);transform-origin:0 0;mix-blend-mode:{blend};opacity:.94">' for p in prints)
     html = f"""<!doctype html><html><head><meta charset="utf-8"><style>
     body{{margin:0;background:#E9E7E1;width:1000px;height:1000px;font-family:{MONO};}}
@@ -475,11 +475,283 @@ def mockup(name, shape, colour, prints, title):
     </style></head><body><div class="stage">
     <svg class="l" width="1000" height="1000" viewBox="0 0 1000 1000">{under}</svg>{imgs}
     <svg class="l" width="1000" height="1000" viewBox="0 0 1000 1000" style="mix-blend-mode:{'multiply' if blend == 'multiply' else 'normal'}">{over}</svg>
-    <div class="cap">{title} · {colour} · flat mockup, 50 px per inch</div></div></body></html>"""
-    path = os.path.join(MOCKUPS, name + ".html")
+    <div class="cap">{title} · {colour} · flat mockup, prints at size ({PPI} px per inch)</div></div></body></html>"""
+    path = os.path.join(out or MOCKUPS, name + ".html")
     with open(path, "w", encoding="utf-8") as f:
         f.write(rename(html))
     return path
+
+
+
+# ------------------------------------------------------------------ placement at true size
+
+# The garment drawings are a 20 in body across 480 px, so 24 px per inch. Until the design pass of 10 Dec 2026 the
+# mockups said 50 px per inch and showed every print at twice its size, and put "left chest" on the viewer's left.
+# Left chest and left sleeve are the wearer's left: the viewer's right on a front view.
+PPI = 24
+HPS = {"tee": 140, "long": 140, "hood": 196}  # high point of the shoulder, y in px
+
+
+def place(svg_name, canvas_w_in, cx_in, top_in, body="tee", rot=0):
+    """A print file placed by the spec's measures: canvas centre cx_in from the centre line (+ = wearer's left),
+    canvas top top_in below the high point of the shoulder."""
+    w = canvas_w_in * PPI
+    return (svg_name, round(500 + cx_in * PPI - w / 2), round(HPS[body] + top_in * PPI), round(w), rot)
+
+
+# ------------------------------------------------------------------ route B garments (design pass, 10 Dec 2026)
+# A second drawing of each Drop 001 piece, beside the first; Leo picks per piece. Same rules: one red ink, objects
+# never emblems, every new reference declared on the route B label. Files go to print/route-b/.
+
+def piece_001_03_front_b():
+    # A claim stub, perforated: the count of goods is the graphic. 3.4 x 1.7 in on a 3.6 x 2 in canvas.
+    W, H = inch(3.6), inch(2.0)
+    ink, g = RED, []
+    x, y, w, h = 30, 30, W - 60, H - 60
+    tab = inch(0.72)
+    g.append(rrect(x, y, w, h, 26, ink, 9))
+    g.append(f'<line x1="{x + tab}" y1="{y + 16}" x2="{x + tab}" y2="{y + h - 16}" stroke="{ink}" stroke-width="6" stroke-dasharray="14 12"/>')
+    g.append(f'<circle cx="{x + tab / 2}" cy="{y + 78}" r="28" fill="none" stroke="{ink}" stroke-width="7"/>')
+    g.append(f'<g transform="rotate(-90 {x + tab / 2 + 14} {y + h / 2 + 70})">'
+             + text(x + tab / 2 + 14, y + h / 2 + 70, "No. 001-03", 42, 500, MONO, ink, "middle", 4) + "</g>")
+    rx = x + tab + 40
+    g.append(text(rx, y + 74, "FREEPORT · CUSTOMS DECLARATION", 32, 500, MONO, ink, "start", 3))
+    g.append(line(rx, y + 98, x + w - 34, y + 98, ink, 6))
+    g.append(text(rx - 8, y + h - 74, "06", 270, 900, DISPLAY, ink, "start", -12))
+    g.append(text(rx + 330, y + 214, "GOODS", 76, 900, DISPLAY, ink, "start", -1))
+    g.append(text(rx + 330, y + 286, "TO DECLARE", 50, 900, DISPLAY, ink, "start", 0))
+    g.append(text(rx + 330, y + 346, "LISTED AT THE HEM", 27, 500, MONO, ink, "start", 3))
+    g.append(line(rx, y + h - 64, x + w - 34, y + h - 64, ink, 4))
+    g.append(text(rx, y + h - 22, "NEW YORK · 40.7N 74.0W · DROP 001", 30, 500, MONO, ink, "start", 3))
+    return "001-03-front-stub.svg", svg(3.6, 2.0, "\n".join(g))
+
+
+def piece_001_03_back_b():
+    # The form, pushed: six numbered lines at ten-metre size and a 6 in CLEARED stamp across the last of them.
+    W, H = inch(11), inch(13.5)
+    m, ink, g = 70, RED, []
+    g.append(text(m, 210, "GOODS TO DECLARE", 236, 900, DISPLAY, ink, "start", -7))
+    g.append(text(m, 310, "FORM FP-1 · DROP 001 · PORT OF ENTRY · NEW YORK", 58, 500, MONO, ink, "start", 7))
+    g.append(line(m, 370, W - m, 370, ink, 18))
+    y, rh = 390, 430
+    for no, desc, origin, coords in DECLARED:
+        g.append(text(m - 6, y + 350, no, 340, 900, DISPLAY, "none", "start", -14,
+                      f'stroke="{ink}" stroke-width="12" stroke-linejoin="round"'))
+        g.append(text(m + 560, y + 200, desc.upper(), 100, 900, DISPLAY, ink, "start", -1))
+        g.append(text(m + 560, y + 310, f"{origin.upper()} · {coords}", 72, 500, MONO, ink, "start", 6))
+        y += rh
+        g.append(line(m, y, W - m, y, ink, 8))
+    y += 120
+    g.append(text(m, y, "DECLARED BY", 52, 500, MONO, ink, "start", 6))
+    g.append(text(m, y + 130, "A MODEL", 120, 900, DISPLAY, ink, "start", -2))
+    g.append(text(m, y + 300, "CLEARED BY", 52, 500, MONO, ink, "start", 6))
+    g.append(text(m, y + 430, "A PERSON", 120, 900, DISPLAY, ink, "start", -2))
+    g.append(stamp(W - m - 900, y + 130, 1720, 700, "FREEPORT · NEW YORK", "CLEARED", "001 · 11 FEB 2027", ink, -9))
+    g.append(line(m, H - 150, W - m, H - 150, ink, 18))
+    g.append(text(m, H - 70, "PRINTED IN NEW YORK · 1 INK · 7.5 OZ COTTON", 56, 500, MONO, ink, "start", 6))
+    return "001-03-back-form-large.svg", svg(11, 13.5, "\n".join(g))
+
+
+def plate_elevation(x, y_base, p, ink, sw, covered=()):
+    """A 2x4 plate seen from the side, sitting on y_base: body 0.42 p tall, four studs 0.62 p wide and 0.2 p tall.
+    Studs whose centre falls inside a covered x-range (a plate on top) are not drawn."""
+    ph, sh, sd = 0.42 * p, 0.2 * p, 0.62 * p
+    m = 0.19 * p
+    w = 4 * p + 2 * m
+    g = [f'<rect x="{x}" y="{y_base - ph}" width="{w}" height="{ph}" fill="none" stroke="{ink}" stroke-width="{sw}" stroke-linejoin="round"/>']
+    for i in range(4):
+        cx = x + m + p * (i + 0.5)
+        if any(a - 1 <= cx <= b + 1 for a, b in covered):
+            continue
+        g.append(f'<path d="M {cx - sd / 2} {y_base - ph} L {cx - sd / 2} {y_base - ph - sh} L {cx + sd / 2} {y_base - ph - sh} '
+                 f'L {cx + sd / 2} {y_base - ph}" fill="none" stroke="{ink}" stroke-width="{sw}" stroke-linejoin="round"/>')
+    return "\n".join(g), w, ph
+
+
+def dim(x1, x2, y, label, size, ink, sw, above=True):
+    """A dimension line with slash ticks, the measure written over it."""
+    t = size * 0.5
+    g = [line(x1, y, x2, y, ink, sw * 0.6),
+         line(x1, y - t, x1, y + t, ink, sw * 0.6), line(x2, y - t, x2, y + t, ink, sw * 0.6),
+         line(x1 - t * 0.5, y + t * 0.5, x1 + t * 0.5, y - t * 0.5, ink, sw),
+         line(x2 - t * 0.5, y + t * 0.5, x2 + t * 0.5, y - t * 0.5, ink, sw),
+         text((x1 + x2) / 2, y - size * 0.5 if above else y + size * 1.2, label, size, 500, MONO, ink, "middle", size * 0.08)]
+    return "\n".join(g)
+
+
+def piece_001_04_chest_b():
+    # Plan over elevation, a drawing of the object rather than a badge of it. 3.4 x 2.7 in.
+    W, H = inch(3.4), inch(2.7)
+    ink, g = RED, []
+    sm, ph = stud_mark(60, 40, 900, ink, label=False)
+    g.append(sm)
+    p = 900 / 4.38
+    el, w, _ = plate_elevation(60, 40 + ph + 170, p, ink, 0.07 * p)
+    g.append(el)
+    g.append(text(60, H - 34, "STUD GRID · 2×4 · BILLUND · 55.7N 9.1E", 31, 500, MONO, ink, "start", 2.4))
+    return "001-04-stud-drawing-chest.svg", svg(3.4, 2.7, "\n".join(g))
+
+
+def piece_001_04_back_b():
+    # The house stack (code 04) as a drawing sheet: plan, a stack of three in elevation, dimensions, a title block.
+    W, H = inch(11), inch(13.5)
+    ink, g, m = RED, [], 90
+    g.append(text(m, 120, "PLAN", 56, 500, MONO, ink, "start", 8))
+    pw = 2600
+    sm, ph = stud_mark(m, 170, pw, ink, label=False)
+    g.append(sm)
+    p = pw / 4.38
+    g.append(dim(m, m + pw, 170 + ph + 110, "4.38 · TWO ROWS OF FOUR · OWN PROPORTIONS", 54, ink, 10, above=False))
+    # elevation: a stack of three, each stepped one pitch, drawn at the plan's line weight
+    ey = 170 + ph + 330
+    g.append(text(m, ey, "ELEVATION · A STACK OF THREE", 56, 500, MONO, ink, "start", 8))
+    pe = 1900 / 4.38
+    pwid = 4 * pe + 2 * 0.19 * pe
+    phe = 0.42 * pe
+    base = ey + 120 + 3 * phe + 0.2 * pe
+    offs = [0, pe, 2 * pe]
+    sw_e = 0.07 * pe
+    for i, off in enumerate(offs):
+        x = m + off
+        covered = [(m + offs[i + 1], m + offs[i + 1] + pwid)] if i + 1 < len(offs) else []
+        el, _, _ = plate_elevation(x, base - i * phe, pe, ink, sw_e, covered)
+        g.append(el)
+    g.append(dim(m, m + pwid, base + 120, "4.38", 54, ink, 10, above=False))
+    g.append(dim(m + pwid, m + pwid + 2 * pe, base + 120, "2 × 1.00", 54, ink, 10, above=False))
+    # title block, bottom right
+    tx, tw, rh = W - m - 1500, 1500, 116
+    ty = H - m - rh * 6
+    rows = [("DRAWING", "FP-001-04 · SHEET 1/1"), ("OBJECT", "Stud grid, 2×4 module"), ("ORIGIN", "Billund · 55.7N 9.1E"),
+            ("RATIOS", "1 · 0.62 · 0.19"), ("DRAWN BY", "A model"), ("CHECKED BY", "A person")]
+    for i, (k, v) in enumerate(rows):
+        g.append(form_row(tx, ty + i * rh, tw, rh, k, v, ink, 460, 54, 8))
+    return "001-04-stud-drawing-back.svg", svg(11, 13.5, "\n".join(g))
+
+
+def piece_001_05_chest_b():
+    # A container door data plate, riveted: the piece's own numbers in the plate's order. 3 x 2 in.
+    W, H = inch(3), inch(2)
+    ink, g = RED, []
+    g.append(rrect(24, 24, W - 48, H - 48, 34, ink, 10))
+    for cx, cy in ((70, 70), (W - 70, 70), (70, H - 70), (W - 70, H - 70)):
+        g.append(f'<circle cx="{cx}" cy="{cy}" r="16" fill="none" stroke="{ink}" stroke-width="7"/>')
+    g.append(text(W / 2, 120, "MANIFEST · 001-05", 62, 900, DISPLAY, ink, "middle", 1))
+    g.append(line(110, 146, W - 110, 146, ink, 6))
+    rows = [("MAX. GROSS", "0.32 KG"), ("TARE", "0.00 KG"), ("NET", "0.32 KG"), ("CU. CAP.", "ONE SLEEVE"), ("PORT", "ROTTERDAM")]
+    for i, (k, v) in enumerate(rows):
+        yy = 214 + i * 68
+        g.append(text(110, yy, k, 34, 500, MONO, ink, "start", 3))
+        g.append(text(W - 110, yy, v, 40, 500, MONO, ink, "end", 2))
+    return "001-05-data-plate-chest.svg", svg(3, 2, "\n".join(g))
+
+
+def piece_001_06_front_b():
+    # The quiet front: a numbered pull-tight security seal, drawn, 3.4 in long on the left chest.
+    W, H = inch(3.6), inch(1.4)
+    ink, g = RED, []
+    sw = 9
+    fx, fy, fw, fh = 30, 40, 400, 300
+    g.append(rrect(fx, fy, fw, fh, 30, ink, sw))
+    g.append(f'<circle cx="{fx + 60}" cy="{fy + fh / 2}" r="22" fill="none" stroke="{ink}" stroke-width="7"/>')
+    g.append(text(fx + 230, fy + 92, "BONDED", 66, 900, DISPLAY, ink, "middle", 1))
+    g.append(line(fx + 110, fy + 118, fx + fw - 30, fy + 118, ink, 5))
+    g.append(text(fx + 230, fy + 180, "No. 001-06", 40, 500, MONO, ink, "middle", 3))
+    g.append(text(fx + 230, fy + 240, "0000150", 40, 500, MONO, ink, "middle", 6))
+    # lock body, then the strap, ribbed, tapering to a tail
+    bx = fx + fw
+    g.append(rrect(bx, fy + 90, 70, 120, 14, ink, sw))
+    sx, ex = bx + 70, W - 40
+    g.append(f'<path d="M {sx} {fy + 118} L {ex - 60} {fy + 128} L {ex} {fy + 150} L {ex - 60} {fy + 172} L {sx} {fy + 182} Z" '
+             f'fill="none" stroke="{ink}" stroke-width="{sw}" stroke-linejoin="round"/>')
+    for xx in range(int(sx + 30), int(ex - 80), 26):
+        g.append(line(xx, fy + 128, xx, fy + 172, ink, 5))
+    return "001-06-seal-chest.svg", svg(3.6, 1.4, "\n".join(g))
+
+
+def piece_001_06_back_b():
+    # The loud part moves to the back: the BONDED stamp at 11 in across the shoulders.
+    body = stamp(inch(5.75), inch(2.6), inch(11), inch(4.6), "FREEPORT · BONDED WAREHOUSE · NEW YORK", "BONDED",
+                 "NO. 001-06 · HELD UNTIL CLEARED", RED, -4)
+    return "001-06-bonded-back.svg", svg(11.5, 5.2, body)
+
+
+LABELS_B = {
+    "001-03": LABELS["001-03"] + [("Claim stub, perforated", "New York", "40.7N 74.0W")],
+    "001-04": LABELS["001-04"] + [("Drawing sheet, title block", "Geneva", "46.2N 6.1E")],
+    "001-05": LABELS["001-05"] + [("Container data plate", "Rotterdam", "51.9N 4.5E")],
+    "001-06": [("Bonded warehouse stamp", "New York", "40.7N 74.0W"), ("Security seal, numbered", "Newark", "40.7N 74.2W"),
+               ("Hold until cleared", "Everywhere", "—")],
+}
+
+ROUTE_B_PRINT = os.path.join(OUT, "route-b")
+ROUTE_B_ASSETS = os.path.join(ROOT, "brands", "freeport", "assets", "routes", "garments-b")
+
+
+def route_b_files():
+    files = [piece_001_03_front_b(), piece_001_03_back_b(), piece_001_04_chest_b(), piece_001_04_back_b(),
+             piece_001_05_chest_b(), piece_001_06_front_b(), piece_001_06_back_b()]
+    for no, goods in LABELS_B.items():
+        n, content = label(no, goods)
+        files.append((n.replace(".svg", "-route-b.svg"), content))
+    return files
+
+
+def specs_a():
+    return [
+        ("001-03-front", TEE, "white", [place("001-03-front-stamp.svg", 4, 4.2, 2.6)], "001-03 Declaration tee, front"),
+        ("001-03-back", TEE, "white", [place("001-03-back-declaration.svg", 10, 0, 3)], "001-03 Declaration tee, back"),
+        ("001-04-front", TEE, "off-white", [place("001-04-stud-mark-chest.svg", 3.2, 4.2, 3.2)], "001-04 Stud tee, front"),
+        ("001-04-back", TEE, "olive", [place("001-04-stud-mark-back.svg", 11, 0, 3)], "001-04 Stud tee, back"),
+        ("001-05-front", LONG, "heather", [place("001-05-chest-hit.svg", 2.5, 4.2, 3.4, "long"),
+                                           ("001-05-sleeve-manifest.svg", 821, 295, 16 * PPI, 82.6)], "001-05 Manifest long sleeve, front"),
+        ("001-06-front", HOOD, "black", [place("001-06-bonded-chest.svg", 5.5, 0, 8.0, "hood")], "001-06 Bonded hoodie, front"),
+        ("001-01b-front", TEE, "off-white", [place("001-01b-house-stack.svg", 3.4, 4.2, 2.6)], "001-01b Stack hit, house marks"),
+    ]
+
+
+def specs_b():
+    return [
+        ("001-03-front", TEE, "white", [place("001-03-front-stub.svg", 3.6, 4.2, 3.0)], "001-03 Declaration tee, front, route B"),
+        ("001-03-back", TEE, "white", [place("001-03-back-form-large.svg", 11, 0, 2.6)], "001-03 Declaration tee, back, route B"),
+        ("001-04-front", TEE, "off-white", [place("001-04-stud-drawing-chest.svg", 3.4, 4.2, 3.0)], "001-04 Stud tee, front, route B"),
+        ("001-04-back", TEE, "olive", [place("001-04-stud-drawing-back.svg", 11, 0, 2.6)], "001-04 Stud tee, back, route B"),
+        ("001-05-front", LONG, "heather", [place("001-05-data-plate-chest.svg", 3, 4.2, 3.2, "long"),
+                                           ("../001-05-sleeve-manifest.svg", 821, 295, 16 * PPI, 82.6)], "001-05 Manifest long sleeve, front, route B"),
+        ("001-06-front", HOOD, "black", [place("001-06-seal-chest.svg", 3.6, 5.4, 5.8, "hood")], "001-06 Bonded hoodie, front, route B"),
+        ("001-06-back", HOOD, "black", [place("001-06-bonded-back.svg", 11.5, 0, 3.0, "hood")], "001-06 Bonded hoodie, back, route B"),
+    ]
+
+
+def board(out_png):
+    """Route A over route B, piece by piece, at the size a person reads a phone (one sheet for Leo)."""
+    from PIL import Image, ImageDraw
+    cols = [("001-03-front", "001-03-front"), ("001-03-back", "001-03-back"), ("001-04-front", "001-04-front"),
+            ("001-04-back", "001-04-back"), ("001-05-front", "001-05-front"), ("001-06-front", "001-06-front"),
+            (None, "001-06-back")]
+    tw, gap = 380, 14
+    sheet = Image.new("RGB", (len(cols) * (tw + gap) + gap, 3 * (tw + gap + 34) + gap + 10), "#d9d6cd")
+    d = ImageDraw.Draw(sheet)
+    for row, (folder, label_) in enumerate(((MOCKUPS, "A: drawn 10 Dec (current)"), (ROUTE_B_ASSETS, "B: design pass"))):
+        y = gap + row * (tw + gap + 34)
+        d.text((gap, y + 4), label_, fill="#161616")
+        for i, pair in enumerate(cols):
+            name = pair[row]
+            if not name:
+                continue
+            im = Image.open(os.path.join(folder, name + ".png")).convert("RGB").resize((tw, tw))
+            sheet.paste(im, (gap + i * (tw + gap), y + 26))
+    # third row: the route B print files themselves, on paper, so the drawing can be read
+    y = gap + 2 * (tw + gap + 34)
+    d.text((gap, y + 4), "B: the print files", fill="#161616")
+    files = ["001-03-front-stub", "001-03-back-form-large", "001-04-stud-drawing-chest", "001-04-stud-drawing-back",
+             "001-05-data-plate-chest", "001-06-seal-chest", "001-06-bonded-back"]
+    for i, n in enumerate(files):
+        im = Image.open(os.path.join(ROUTE_B_ASSETS, "previews", n + ".png")).convert("RGBA")
+        im.thumbnail((tw - 20, tw - 20))
+        cell = Image.new("RGB", (tw, tw), PAPER)
+        cell.paste(im, ((tw - im.width) // 2, (tw - im.height) // 2), im)
+        sheet.paste(cell, (gap + i * (tw + gap), y + 26))
+    sheet.save(out_png)
 
 
 def render(src, dst, w, h, scale=1, transparent=False):
@@ -503,6 +775,14 @@ def main():
         sizes[name] = (w_in, h_in)
         print("wrote", name, f"{w_in} x {h_in} in")
 
+    os.makedirs(ROUTE_B_PRINT, exist_ok=True)
+    sizes_b = {}
+    for name, content in route_b_files():
+        with open(os.path.join(ROUTE_B_PRINT, name), "w", encoding="utf-8") as f:
+            f.write(content)
+        sizes_b[name] = (float(content.split('width="')[1].split('in"')[0]), float(content.split('height="')[1].split('in"')[0]))
+        print("wrote route-b/" + name)
+
     if "--render" not in sys.argv:
         return
     os.makedirs(PREVIEWS, exist_ok=True)
@@ -511,17 +791,7 @@ def main():
         render(os.path.join(OUT, name), os.path.join(PREVIEWS, name.replace(".svg", ".png")), int(w_in * 96), int(h_in * 96), PREVIEW_SCALE,
                transparent=not name.startswith("label-"))
         print("preview", name)
-    # 50 px per inch; a 3 in hit = 150 px; left chest at about (300, 330); back form at centre
-    specs = [
-        ("001-03-front", TEE, "white", [("001-03-front-stamp.svg", 255, 300, 200)], "001-03 Declaration tee, front"),
-        ("001-03-back", TEE, "white", [("001-03-back-declaration.svg", 250, 300, 500)], "001-03 Declaration tee, back"),
-        ("001-04-front", TEE, "off-white", [("001-04-stud-mark-chest.svg", 255, 310, 160)], "001-04 Stud tee, front"),
-        ("001-04-back", TEE, "olive", [("001-04-stud-mark-back.svg", 225, 320, 550)], "001-04 Stud tee, back"),
-        ("001-05-front", LONG, "heather", [("001-05-chest-hit.svg", 270, 320, 125),
-                                            ("001-05-sleeve-manifest.svg", 258, 330, 420, 100)], "001-05 Manifest long sleeve, front"),
-        ("001-06-front", HOOD, "black", [("001-06-bonded-chest.svg", 362, 440, 275)], "001-06 Bonded hoodie, front"),
-        ("001-01b-front", TEE, "off-white", [("001-01b-house-stack.svg", 250, 300, 170)], "001-01b Stack hit, house marks"),
-    ]
+    specs = specs_a()
     for name, shape, colour, prints, title in specs:
         page = mockup(name, shape, colour, prints, title)
         render(page, os.path.join(MOCKUPS, name + ".png"), 1000, 1000)
@@ -537,6 +807,17 @@ def main():
             f.write(html)
         render(ppage, os.path.join(PRODUCTS, name + ".png"), 2000, 2000)
         print("product", name)
+    # route B: previews, mockups and the A-over-B board (assets/routes/garments-b/)
+    os.makedirs(os.path.join(ROUTE_B_ASSETS, "previews"), exist_ok=True)
+    for name, (w_in, h_in) in sizes_b.items():
+        render(os.path.join(ROUTE_B_PRINT, name), os.path.join(ROUTE_B_ASSETS, "previews", name.replace(".svg", ".png")),
+               int(w_in * 96), int(h_in * 96), PREVIEW_SCALE, transparent=not name.startswith("label-"))
+    for name, shape, colour, prints, title in specs_b():
+        page = mockup(name, shape, colour, prints, title, out=ROUTE_B_ASSETS, prefix="../../../print/route-b/")
+        render(page, os.path.join(ROUTE_B_ASSETS, name + ".png"), 1000, 1000)
+        print("route B mockup", name)
+    board(os.path.join(os.path.dirname(ROUTE_B_ASSETS), "garments-a-vs-b.png"))
+    print("board routes/garments-a-vs-b.png")
 
 
 if __name__ == "__main__":

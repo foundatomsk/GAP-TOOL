@@ -104,3 +104,13 @@ it touches 44 studio slides, 39 Freeport slides and 15 stories with one change p
 7. **001-01b house stack**: re-heap so every mark reads.
 8. Smaller: hang tag overflow, TOMORROW overflow, contrast fix on the studio pillar label (ink at 22 px, the option
    in `brand/contrast.md` that needs no layout change).
+
+## Added during the pass: the garments themselves (Leo, 10 Dec: "redesign the clothing")
+
+- **The mockups were at the wrong scale and on the wrong side.** The tee body is 480 px wide and the mockups said 50 px
+  per inch, so every print showed at about twice its real size (a 3 in hit read as 6 in on the body). Left chest and
+  left sleeve were drawn on the viewer's left; they are the wearer's left, the viewer's right. Both are fixed for every
+  mockup and store image (24 px per inch, placed by inches from the centre line and the shoulder). The prints now look
+  as small as they will be, which is the honest basis for a yes per piece.
+- **Route B for each piece** is drawn beside route A (`brands/freeport/print/route-b/`, board in
+  `brands/freeport/assets/routes/garments-a-vs-b.png`); the preference per piece is in `brand/samples/routes/README.md`.
