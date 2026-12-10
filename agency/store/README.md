@@ -10,7 +10,7 @@ Monthly audits land in `audit-YYYY-MM.md`.
 automated taxes with New York registered and the Clothing & Footwear product tax code on every Freeport product, so
 the under-$110 exemption applies per item ($62, $64, $85 carry no state tax; the $150 hoodie is taxed at the delivery
 address's rate, 8.875% in NYC). Manual tax rates cannot exempt single products, so automated taxes are not optional. The API has no tax field
-(`research/2026-12-10-squarespace-api.md`), so after every push that creates a product Leo opens it in the browser and sets
+(`research/2026-12-10-squarespace-api.md`, read from third-party copies of the docs because the developer site did not resolve; confirm there before the first push), so after every push that creates a product Leo opens it in the browser and sets
 the Clothing & Footwear code, then tests one NYC and one upstate address.
 Nothing is collected for other states until a state's threshold is crossed. Prerequisite: the Certificate of
 Authority, applied for at least 20 days before the first sale; returns are annual at $3,000 of tax or less.
