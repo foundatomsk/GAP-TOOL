@@ -14,7 +14,7 @@ Secondary: press and two stockists that do not run their own label (see `researc
 ## Dates
 | When | What |
 |---|---|
-| Now to 6 Jan | name cleared or renamed; account created; holding page live with the list form |
+| Now to 6 Jan | name cleared or renamed; account created; holding page live with the list form (spec: `drop-list.md`) |
 | 13 Jan to 10 Feb | Instagram run-up, 3 posts a week, every ask points to the list (`marketing/instagram/queue/*freeport*`) |
 | 11 Feb 10:00 | launch email to the list (`assets/launch-email.html`) |
 | 11 Feb 11:00 | shop opens; Cleared carousel posts; `store/catalog.yaml` products flipped to live by `/sync-store` after Leo's yes |
