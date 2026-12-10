@@ -42,3 +42,4 @@
 - 2026-12-10: Stockist first-touch email drafted in `stockists.md` (attach the wholesale sheet; Extra Butter handled by Leo); check.sh now smoke-runs today.py, the calendar and a rename dry run.
 - 2026-12-10: Studio queue to 24 (a 24 Feb studio post on what the model is not allowed to do; the one-typeface teach reel on 26 Feb). Freeport unchanged at 20.
 - 2026-12-10: Pop-up hosts researched (`research/2026-12-10-popup-hosts.md`): Grand Bazaar Sundays at $85 a space, Artists & Fleas Williamsburg at $600 a weekend, windows from about $567 a day, Certificate of Authority 20 days ahead; folded into the run of show. All from excerpts; re-read live before any fee.
+- 2026-12-10: `tools/new_client.py` opens a client folder from the template; designer agent and post skill now name the previews and the stories.

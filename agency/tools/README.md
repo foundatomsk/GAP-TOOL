@@ -23,6 +23,10 @@ Setup once credentials exist:
 
 `python3 tools/freeport_stories.py --render` writes six 1080 x 1920 story frames to `brands/freeport/assets/stories/` (seven days, declaration, three days, tomorrow, today, declared). Stories cannot be posted by API, so they are files for Leo's phone; the top 250 px and bottom 300 px stay clear for the story UI, and a dashed box marks where the countdown or link sticker goes in the app. Reuses the post CSS and the stamp.
 
+## new_client.py
+
+`python3 tools/new_client.py "Name" [--lead]` copies `clients/_template/` to `clients/<slug>/`, fills the name, writes today's first status line and the empty `assets/` and `deliverables/` folders; `--lead` adds a `new` row to `pipeline/leads.md`. Refuses to overwrite.
+
 ## brand_guide.py
 
 `python3 tools/brand_guide.py` writes `brand/guide.html` and `guide.pdf`: the studio's brand on one letter page (name, palette swatches, type samples, voice, layout rules, marks). Copy its `FACTS` and `LOGO` for a client's Brand Sprint guide; the page does not change.

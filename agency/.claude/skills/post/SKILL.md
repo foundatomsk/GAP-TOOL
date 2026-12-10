@@ -11,7 +11,8 @@ Modes: `plan` (fill the queue), `make <queue-file>` (write caption + produce the
 1. Read `marketing/instagram/content-pillars.md` and the files in `marketing/instagram/queue/`.
 2. Find the gaps in the next 7 days against the cadence. No pillar twice in a row.
 3. For each gap write a queue file from the template in `marketing/instagram/README.md`, status `draft`, with a one-line asset spec.
-4. Report: what was added, what the week looks like.
+4. Run `python3 tools/queue_check.py --schedule`, then `python3 tools/grid_preview.py` and `python3 tools/calendar_preview.py`; look at the grid and the calendar (no gap over a week, no pillar twice running, both accounts not stacked on one day).
+5. Report: what was added, what the week looks like. Stories are not queue files: they are frames in `assets/stories/` posted by hand.
 
 ## Make
 1. Read the queue file, `brand/brand.md`, `brand/sizes.md`.

@@ -39,7 +39,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: Pop-up hosts researched (`research/2026-12-10-popup-hosts.md`): Grand Bazaar Sundays at $85 a space, Artists & Fleas Williamsburg at $600 a weekend, windows from about $567 a day, Certificate of Authority 20 days ahead; folded into the run of show. All from excerpts; re-read live before any fee.
+- **freeport**: 2026-12-10: `tools/new_client.py` opens a client folder from the template; designer agent and post skill now name the previews and the stories.
   (`brands/freeport/status.md`)
 
 ## Instagram queue
@@ -84,6 +84,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Pop-up hosts brief folded into the Customs Desk plan
 - 2026-12-10 Studio queue to 24 posts: the not-allowed list and the one-typeface reel
 - 2026-12-10 Gap Tool demo GIF for the site page; ai_generated field documented and checked
 - 2026-12-10 Stockist email draft; check.sh smoke-runs the day list, calendar and rename
@@ -91,4 +92,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Research index and the agency README map brought up to date
 - 2026-12-10 Queue check warns on a gap over a week; today.py gains --week
 - 2026-12-10 Proposed size grade for Drop 001 around the M anchors
-- 2026-12-10 Sample client folder: the template filled for a fictional bakery
