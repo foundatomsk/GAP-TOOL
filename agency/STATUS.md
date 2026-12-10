@@ -89,6 +89,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Freeport sample-day sheet; client how-to-use note in the template
 - 2026-12-10 Weekly scaffold: fix a variable clash in the leads row
 - 2026-12-10 Weekly review scaffold reads the numbers from the files and carries the open list
 - 2026-12-10 Prose check for outward copy runs in check.sh
@@ -96,4 +97,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Client skill; Studio Monthly and store set-up sheets in the client template
 - 2026-12-10 Client post templates (hook, photo, list) from brand.yaml; sample client rendered
 - 2026-12-10 Brand guide builds per client from brand.yaml; sample client gets its guide and marks
-- 2026-12-10 Queue check warns on thin alt text; RE-ENTERED seal joins the packaging kit

@@ -22,7 +22,7 @@ Times are suggestions in Leo's local time; pick a timezone when creating them. E
 
 ### Weekly review
 ```
-Run /weekly-review. Read goals/current-quarter.md, last week's review in
+Run /weekly-review. Start with python3 tools/weekly_scaffold.py --write, then read goals/current-quarter.md, last week's review in
 goals/weekly/, every clients/*/status.md and pipeline/leads.md. Write this
 week's review: what shipped, what slipped and why, what is waiting on Leo,
 three targets for the week. Flag anything blocked for more than a week.

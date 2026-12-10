@@ -27,6 +27,10 @@ Setup once credentials exist:
 
 `python3 tools/new_client.py "Name" [--lead]` copies `clients/_template/` to `clients/<slug>/`, fills the name, writes today's first status line and the empty `assets/` and `deliverables/` folders; `--lead` adds a `new` row to `pipeline/leads.md`. Refuses to overwrite.
 
+## freeport_margin.py
+
+`python3 tools/freeport_margin.py 001-03=<cost> ... [--label x --pack x --ship x --setup x --run n --wholesale 0.5]` prints landed cost, direct and wholesale margin and break-even units per piece, with retail read from `store/catalog.yaml` and every cost given on the command line from the quotes. Writes nothing; rows are copied into `brands/freeport/quotes/comparison.md` by hand.
+
 ## weekly_scaffold.py
 
 `python3 tools/weekly_scaffold.py --write` creates the coming week's review file with the sections from `goals/weekly/README.md`, the numbers that can be read from the files (pieces with print files, posts queued per account, leads by status, client folders, decisions logged), last week's column copied from the previous review, and the previous Waiting on Leo list carried over for pruning. Without `--write` it prints. `/weekly-review` starts here.

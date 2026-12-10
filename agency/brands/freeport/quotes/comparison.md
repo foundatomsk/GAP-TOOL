@@ -67,6 +67,9 @@ Glassine bags, mailers and string are supplier catalogue prices, not quotes: wri
 
 ## Cost per piece, landed (filled from the chosen quotes)
 
+Run `python3 tools/freeport_margin.py 001-03=<blank+print> ... --label <per label> --pack <per unit> --setup <total> --run <units>`
+with the chosen quote's numbers; copy its rows here. Wholesale margin at the share Leo sets (`--wholesale`).
+
 | Piece | Blank + print | Label | Neck | Sewing | Landed | Retail | Margin |
 |---|---|---|---|---|---|---|---|
 | 001-03 | | | | | | $62 | |

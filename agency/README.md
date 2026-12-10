@@ -8,6 +8,7 @@ It is self-contained. When the agency gets its own repository, move this
 folder's contents to the repository root and nothing else changes.
 
 ```
+START-HERE.md             one page for Leo: how a session runs, what only he does, where to look
 STATUS.md                 generated one-page board: blockers, waiting on Leo, goals, queue, pipeline
                           (python3 tools/today.py prints the day's list; --week the week ahead)
 CLAUDE.md                 standing brief: who we are, voice, rules, approval boundaries
