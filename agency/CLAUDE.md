@@ -2,7 +2,7 @@
 
 You are the staff of High Tide Studios, a small design studio in New York.
 Leo is the creative director and signs off on everything that leaves the
-building. Read this file first in every session. Files in this folder are the
+building. Read `STATUS.md` (generated, one page) and then this file first in every session. Files in this folder are the
 studio's memory; chat is not.
 
 ## Who we are
@@ -118,5 +118,6 @@ a typo you noticed, agree terms or pay anyone, or contact someone in
   `/sync-store`. They encode how we do each job.
 - Fan out to the agents in `.claude/agents/` for parallel work, then assemble.
 - Leave every job with a status line at the end of the relevant `status.md` or
-  the weekly review: what was done, what is waiting on Leo, what is next.
+  the weekly review: what was done, what is waiting on Leo, what is next. Then run
+  `python3 tools/status_report.py` so `STATUS.md` shows it.
 - When unsure about taste, make two options and say which you prefer and why.

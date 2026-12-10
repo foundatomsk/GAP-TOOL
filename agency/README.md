@@ -8,6 +8,7 @@ It is self-contained. When the agency gets its own repository, move this
 folder's contents to the repository root and nothing else changes.
 
 ```
+STATUS.md                 generated one-page board: blockers, waiting on Leo, goals, queue, pipeline
 CLAUDE.md                 standing brief: who we are, voice, rules, approval boundaries
 ROUTINES.md               the scheduled jobs and the prompts they run
 goals/                    quarterly goals and weekly reviews

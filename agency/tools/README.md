@@ -15,6 +15,10 @@ Setup once credentials exist:
 - Instagram: a Business or Creator account linked to a Facebook Page; a long-lived user token with `instagram_basic`, `instagram_content_publish`, `pages_read_engagement`; the IG user ID.
 - Squarespace: Commerce API key with Products, Inventory and Orders permissions (Settings > Developer Tools > API Keys).
 
+## status_report.py
+
+`python3 tools/status_report.py` rebuilds `STATUS.md`, the one-page board: blockers from `CLAUDE.md`, the latest weekly review's Waiting on Leo and targets, goal metrics, the last status line per label, Instagram queue counts and next posts, pipeline counts, decks, latest decisions, recent commits. Run it at the end of every session; never edit `STATUS.md` by hand.
+
 ## queue_check.py
 
 Checks every file in `marketing/instagram/queue/` against the house rules (fields, asset exists and is a listed size, alt text, hashtags, hook length, no exclamation marks or hype words, schedule clashes) and prints the calendar with `--schedule`. Exit 1 on errors. Run it before approving anything and in the daily content-queue routine.

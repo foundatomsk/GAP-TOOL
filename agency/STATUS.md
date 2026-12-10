@@ -1,0 +1,87 @@
+# Status board
+
+Generated 2026-12-10 by `tools/status_report.py`. Do not edit; change the source files and run the script. Read this, then `CLAUDE.md`.
+
+## Blockers
+
+- hightidestudios.com serves an expired certificate (ZeroSSL, 10 Sep to 9 Dec 2026). Confirmed still expired 10 Dec 2026. Leo renews; then read the site and fold its voice into this brief.
+- Freeport name: a search excerpt shows a live USPTO class 25 registration FREEPORT (reg. 5237222, Academy, Ltd., 2017). Lawyer to confirm in TSDR and search two runner names (see `research/2026-12-10-freeport-name-and-calendar.md`). Nothing printed or posted with the name until cleared.
+- Freeport 001-01 and 001-02 use other companies' marks and a lyric: legal path to be chosen (see `brands/freeport/open-items.md`).
+
+## Waiting on Leo
+
+1. The name. A live FREEPORT class 25 registration showed up (Academy, Ltd.). Book the lawyer's search with runners Port of Entry, Declared, Bonded. Nothing posts until this clears.
+2. Yes/no per piece for 001-03 to 001-06 (then fonts outlined, separations exported, three printer quotes).
+3. Legal path for 001-01 and 001-02 (recommendation: house-mark variant for 001 and revisit later).
+4. Wordmark draft 01 for the studio: confirm or redirect.
+5. Wholesale price and minimums for the line sheet.
+6. Certificate renewal on hightidestudios.com (still expired on 10 Dec).
+7. Credentials, when ready: Instagram (Meta token, IG user ID) and Squarespace API key, through the secure form, never chat.
+8. A first batch of leads to clear for outreach, or a yes to the agency proposing ten.
+
+From `goals/weekly/2026-W50.md`.
+
+## This week's targets
+
+1. Name decision taken and the rename, if any, run through the generators (one edit).
+2. Drop list sign-up form specified and built on the site once the certificate is renewed; the run-up posts all point to it.
+3. Ten leads researched and written to `pipeline/leads.md` for Leo to clear, with one mock post each.
+
+## Goals (current quarter)
+
+| Goal | Today |
+|---|---|
+| Ship Freeport Drop 001 "Port of Entry" in NYFW week (Feb 2027) | 6 artworks drawn (4 new as print files, 2 from the brief on legal hold), 0 sampled, name not cleared and now has a live class 25 conflict on paper |
+| Audience for the drop: _(e.g. 1,000 Instagram followers for Freeport, 500 on the drop list)_ | _(current)_ |
+| Studio revenue: _(e.g. 2 client engagements signed at Launch Kit price)_ | 0 |
+
+Full text and lead measures: `goals/current-quarter.md`.
+
+## Labels
+
+- **freeport**: 2026-12-10: Store product images rendered (2000 x 2000 flat mockups on paper, `assets/products/`) and linked in `store/catalog.yaml`; placeholders until photography. Ball: nothing new; waits on the name and the yes per piece.
+  (`brands/freeport/status.md`)
+
+## Instagram queue
+
+- 26 queue files (draft 26); by account: freeport 14, studio 12. All pass `tools/queue_check.py`.
+- Nothing publishes without Leo's approval per post (`status: approved`).
+
+| Date | Account | Pillar | Status | File |
+|---|---|---|---|---|
+| 2027-01-06 11:00 | studio | teach | draft | `2027-01-06-teach-contrast.md` |
+| 2027-01-08 11:00 | studio | process | draft | `2027-01-08-process-gap-tool.md` |
+| 2027-01-11 11:00 | studio | work | draft | `2027-01-11-work-listing-before-after.md` |
+| 2027-01-13 11:00 | freeport | declaration | draft | `2027-01-13-freeport-declaration-thank-you.md` |
+| 2027-01-13 11:00 | studio | teach | draft | `2027-01-13-teach-one-typeface.md` |
+| 2027-01-15 11:00 | freeport | declaration | draft | `2027-01-15-freeport-declaration-stud-grid.md` |
+
+## Pipeline
+
+- Leads by status: new 10.
+- Clients: none yet.
+
+## Decks
+
+- `decks/2026-12-10-sample-proposal` (PDF)
+- `brands/freeport/decks/drop-001-line-sheet.pdf` (PDF)
+
+## Latest decisions
+
+- 2026-12-10: The agency runs out of this folder. Sessions are staff, Routines are the calendar, Leo approves anything outward-facing by default.
+- 2026-12-10: The studio is High Tide Studios, New York. Its first own label is Freeport (working name), per Draft 01 of the brief. The agency naming options in the ideation doc now apply only to future sub-brands.
+- 2026-12-10: Nothing that carries another company's mark or a lyric ships without Leo choosing a legal path first (house rule, from the Freeport brief, section 7).
+- 2026-12-10: Freeport name has a live class 25 conflict on paper (Academy, Ltd.). Decision owed by Leo: book the lawyer's search with runners Port of Entry, Declared, Bonded. Artwork isolates the name to one string per piece so a rename is cheap.
+
+All of them: `goals/decisions.md`.
+
+## Recent commits (this folder)
+
+- 2026-12-10 Research: tee dataset worked from the dashboard rows; the studio's own capabilities deck
+- 2026-12-10 Freeport Drop 001 campaign kit: avatar, highlight covers, holding page, OG image, launch email
+- 2026-12-10 Research: first streetwear scan and ten unvetted lead candidates
+- 2026-12-10 First weekly review (2026-W50) and quarter goal metrics updated
+- 2026-12-10 Deck builder: YAML spec to branded 16:9 HTML and PDF, with a sample proposal
+- 2026-12-10 Studio brand draft 01 and Freeport store product images
+- 2026-12-10 Studio: first 12 Instagram posts queued with rendered slides; one-string label rename
+- 2026-12-10 Research: Freeport name conflict, NYFW 2027 dates, print costs, platform notes
