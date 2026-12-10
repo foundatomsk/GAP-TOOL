@@ -33,7 +33,7 @@ SKIP_DIRS = {"research", os.path.join("goals", "weekly"), "__pycache__", "node_m
 SKIP_FILES = {os.path.join("goals", "decisions.md"), "STATUS.md", os.path.join("tools", "rename_label.py")}
 TEXT_EXT = {".md", ".yaml", ".yml", ".py", ".html", ".css", ".js", ".txt", ".svg"}
 # code identifiers that keep the old word
-PROTECT = ["freeport_artwork", "freeport_posts", "freeport_campaign", "freeport_deck", "freeport_popup", "freeport_presskit", "freeport_linesheet", "freeport_drop002",
+PROTECT = ["freeport_artwork", "freeport_posts", "freeport_campaign", "freeport_deck", "freeport_popup", "freeport_presskit", "freeport_linesheet", "freeport_drop002", "freeport_stories",
            'theme: freeport', '"theme": "freeport"', '"freeport": dict', '`freeport`', 'editorial or freeport']
 
 
@@ -138,7 +138,7 @@ def main():
     if "--regenerate" in args:
         py = sys.executable
         for cmd in (["freeport_artwork.py", "--render"], ["freeport_popup.py", "--render"], ["freeport_posts.py", "--render"], ["freeport_campaign.py"],
-                    ["freeport_deck.py", "--pdf"], ["freeport_presskit.py"], ["freeport_linesheet.py"], ["freeport_drop002.py", "--render"], ["reels.py", "--render"], ["studio_posts.py", "--render"], ["queue_check.py"], ["grid_preview.py"], ["calendar_preview.py"], ["status_report.py"]):
+                    ["freeport_deck.py", "--pdf"], ["freeport_presskit.py"], ["freeport_linesheet.py"], ["freeport_drop002.py", "--render"], ["freeport_stories.py", "--render"], ["reels.py", "--render"], ["studio_posts.py", "--render"], ["queue_check.py"], ["grid_preview.py"], ["calendar_preview.py"], ["status_report.py"]):
             print("run", " ".join(cmd))
             subprocess.run([py, os.path.join(HERE, cmd[0])] + cmd[1:], check=True, cwd=ROOT)
 

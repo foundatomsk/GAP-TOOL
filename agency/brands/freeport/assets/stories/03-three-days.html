@@ -1,0 +1,68 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Freeport story · 03-three-days</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root { --paper:#F2F1EC; --ink:#161616; --mute:#5E5E58; --rule:#C9C8C0; --field:#E7E6DF; --stamp:#C4161C;
+  --display:"Archivo","Helvetica Neue",Helvetica,Arial,sans-serif; --mono:"IBM Plex Mono","SF Mono",Menlo,Consolas,monospace; }
+html,body { margin:0; width:1080px; height:1920px; background:var(--paper); color:var(--ink); }
+.post { position:relative; width:1080px; height:1920px; padding:90px; box-sizing:border-box; display:flex; flex-direction:column; overflow:hidden; }
+.eyebrow { font:500 22px/1 var(--mono); letter-spacing:.14em; text-transform:uppercase; color:var(--mute); display:flex; justify-content:space-between; }
+.form { margin-top:36px; border:2px solid var(--ink); display:grid; grid-template-columns:300px 1fr; font:400 26px/1.3 var(--mono); }
+.form div { padding:18px 22px; border-bottom:2px solid var(--ink); }
+.form div:nth-child(odd) { border-right:2px solid var(--ink); color:var(--mute); text-transform:uppercase; letter-spacing:.1em; font-size:20px; background:var(--field); }
+.form div:nth-last-child(-n+2) { border-bottom:0; }
+.object { margin:48px 0 0; font:900 112px/.95 var(--display); letter-spacing:-.03em; text-transform:uppercase; }
+.object.small { font-size:84px; }
+.object small { display:block; font:500 29px/1.3 var(--display); letter-spacing:0; text-transform:none; color:var(--mute); margin-top:20px; max-width:860px; }
+.figure { margin-top:40px; border:2px solid var(--ink); background:var(--paper); overflow:hidden; }
+.figure svg { display:block; width:100%; height:100%; }
+.big { margin:40px 0 0; font:900 150px/.9 var(--display); letter-spacing:-.04em; text-transform:uppercase; }
+.big.mid { font-size:118px; }
+.lede { margin-top:28px; font:500 34px/1.3 var(--display); color:var(--ink); max-width:880px; }
+.lede.mute { color:var(--mute); }
+.table { margin-top:44px; border:2px solid var(--ink); font:400 27px/1.25 var(--mono); }
+.table .r { display:grid; grid-template-columns:150px 1fr 230px; border-bottom:2px solid var(--ink); }
+.table .r:last-child { border-bottom:0; }
+.table .r div { padding:16px 20px; border-right:2px solid var(--ink); }
+.table .r div:last-child { border-right:0; text-align:right; }
+.table .h div { background:var(--ink); color:var(--paper); font-size:20px; letter-spacing:.1em; text-transform:uppercase; }
+.ask { margin-top:48px; font:700 40px/1.15 var(--display); max-width:880px; }
+.ask span { display:block; font:500 24px/1.3 var(--mono); color:var(--mute); margin-top:14px; text-transform:uppercase; letter-spacing:.1em; }
+.stamp { position:absolute; right:90px; bottom:150px; font:500 24px/1 var(--mono); letter-spacing:.16em; text-transform:uppercase; color:var(--stamp); border:3px solid var(--stamp); border-radius:8px; padding:14px 18px; transform:rotate(-4deg); background:var(--paper); }
+.foot { position:absolute; left:90px; right:90px; bottom:90px; display:flex; justify-content:space-between; font:500 19px/1 var(--mono); letter-spacing:.1em; text-transform:uppercase; color:var(--mute); white-space:nowrap; }
+.foot b { color:var(--ink); font-weight:700; }
+.crop { margin-top:40px; border:2px solid var(--ink); background:var(--paper); position:relative; overflow:hidden; }
+.crop img { position:absolute; }
+.crop .tag { position:absolute; left:20px; top:18px; font:500 20px/1 var(--mono); letter-spacing:.14em; text-transform:uppercase; color:var(--mute); background:var(--paper); padding:8px 10px; border:2px solid var(--ink); }
+.full { position:absolute; inset:0; }
+.full .im { position:absolute; left:0; top:0; width:1080px; height:1080px; overflow:hidden; }
+.full img { position:absolute; left:-50px; top:-70px; width:1180px; height:1180px; }
+.full .cap { position:absolute; left:90px; right:90px; top:1110px; font:900 64px/.95 var(--display); letter-spacing:-.03em; text-transform:uppercase; }
+.full .cap small { display:block; font:500 24px/1.3 var(--mono); color:var(--mute); letter-spacing:.1em; margin-top:16px; }
+.count { font:500 22px/1 var(--mono); color:var(--mute); letter-spacing:.14em; }
+
+.post { padding:250px 90px 300px; }
+.foot { bottom:310px; }
+.stamp { bottom:500px; }
+.sticker { position:absolute; left:90px; right:90px; height:110px; border:3px dashed var(--mute); border-radius:16px;
+  display:flex; align-items:center; justify-content:center; font:500 22px/1 var(--mono); letter-spacing:.14em;
+  text-transform:uppercase; color:var(--mute); }
+.bigstamp { margin-top:60px; }
+.bigstamp svg { display:block; width:100%; }
+.bigstamp.small { margin-top:30px; }
+.bigstamp.small svg { width:78%; margin:0 auto; }
+.list { margin-top:60px; border-top:2px solid var(--ink); font:400 30px/1.2 var(--mono); }
+.list .r { display:grid; grid-template-columns:120px 1fr 160px; padding:16px 0; border-bottom:2px solid var(--ink); }
+.list .r div:last-child { text-align:right; }
+.list .r.mute { color:var(--mute); }
+.pieces { margin-top:50px; display:grid; grid-template-columns:1fr 1fr; gap:20px; width:720px; }
+.pieces div { border:2px solid var(--ink); background:var(--paper); aspect-ratio:1; overflow:hidden; position:relative; }
+.pieces img { position:absolute; left:-10%; top:-10%; width:120%; height:120%; }
+.pieces span { position:absolute; left:14px; bottom:12px; font:500 20px/1 var(--mono); letter-spacing:.12em; text-transform:uppercase; background:var(--paper); padding:6px 8px; border:2px solid var(--ink); }
+</style></head><body><div class="post"><div class="eyebrow"><span>Freeport · Drop 001</span><span class="count"></span></div><h1 class="big">Three days</h1><p class="lede mute">Drop 001 · Port of Entry clears Thursday at 11:00. The list gets the link an hour early.</p><div class="bigstamp "><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360"><g transform="rotate(-4 450 180)">
+<rect x="40.0" y="30.0" width="820" height="300" rx="24.0" ry="24.0" fill="none" stroke="#C4161C" stroke-width="10.500000000000002"/>
+<rect x="63.10000000000001" y="53.10000000000001" width="773.8" height="253.79999999999998" rx="18.0" ry="18.0" fill="none" stroke="#C4161C" stroke-width="5.250000000000001"/>
+<text x="450" y="108.0" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="28.47782258064516" font-weight="500" fill="#C4161C" text-anchor="middle" letter-spacing="6.0" >CLEARS · THURSDAY 11 FEB · 11:00</text>
+<text x="450" y="228.0" font-family="Archivo, Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="114.0" font-weight="900" fill="#C4161C" text-anchor="middle" letter-spacing="-3.0" >3 DAYS</text>
+<text x="450" y="288.0" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="28.5" font-weight="500" fill="#C4161C" text-anchor="middle" letter-spacing="6.0" >NEW YORK · 40.7N 74.0W</text>
+</g></svg></div><div class="stamp">Not yet cleared</div>
+<div class="sticker" style="top:1460px">Countdown sticker here · 11 Feb 11:00</div><div class="foot"><span><b>Freeport</b> · New York</span><span>Designed by a model · Cleared by a person</span></div>
+</div></body></html>

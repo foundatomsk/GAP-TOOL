@@ -30,3 +30,4 @@
 - 2026-12-10: Customs Desk run of show written (`decks/drop-001-popup/run-of-show.md`: the day by the hour, the exchange at the desk, kit of 18 items, two people, four counts and what each decides) with the ledger's 74-port coordinate pages (`print/popup/ledger-ports.md`). Waits on the name, then a format and host from Leo.
 - 2026-12-10: Studio about page drafted (`marketing/site/about.md`, two routes, the AI part in the first line); the Freeport boilerplate's 'designed by a model, cleared by a person' now has a studio-side counterpart.
 - 2026-12-10: First-touch prep written for the 12 vetted leads (`pipeline/first-touch-prep.md`); Third of June's block carries the stockist note so one email covers both asks.
+- 2026-12-10: Six drop-week story frames rendered (`assets/stories/`, `tools/freeport_stories.py`), for hand posting 4 to 12 Feb; sticker areas marked. Rename tool regenerates them.

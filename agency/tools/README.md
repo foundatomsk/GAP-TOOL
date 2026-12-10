@@ -19,6 +19,10 @@ Setup once credentials exist:
 
 `sh ../check.sh agency` runs the agency's fast checks together: Python syntax, the Instagram queue, the catalog lint, a status-report build and every deck spec. CI runs the whole script on each push; run it before one.
 
+## freeport_stories.py
+
+`python3 tools/freeport_stories.py --render` writes six 1080 x 1920 story frames to `brands/freeport/assets/stories/` (seven days, declaration, three days, tomorrow, today, declared). Stories cannot be posted by API, so they are files for Leo's phone; the top 250 px and bottom 300 px stay clear for the story UI, and a dashed box marks where the countdown or link sticker goes in the app. Reuses the post CSS and the stamp.
+
 ## calendar_preview.py
 
 `python3 tools/calendar_preview.py` writes `marketing/instagram/calendar.png`: the queue as month grids, one row of months per account; outlined boxes are drafts, filled ones approved or published, a square marks a carousel and a triangle a reel. `--text` prints the same as a table. Read it for cadence (gaps over a week, the same pillar twice running, both accounts on one day); the grid preview shows how the feed looks, this shows when it moves.

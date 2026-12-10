@@ -39,7 +39,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: First-touch prep written for the 12 vetted leads (`pipeline/first-touch-prep.md`); Third of June's block carries the stockist note so one email covers both asks.
+- **freeport**: 2026-12-10: Six drop-week story frames rendered (`assets/stories/`, `tools/freeport_stories.py`), for hand posting 4 to 12 Feb; sticker areas marked. Rename tool regenerates them.
   (`brands/freeport/status.md`)
 
 ## Instagram queue
@@ -83,6 +83,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 First-touch prep: one block per vetted lead
 - 2026-12-10 Studio about page copy: the AI part first, two routes
 - 2026-12-10 Customs Desk run of show, kit list and ledger coordinate pages
 - 2026-12-10 Calendar preview: the queue as month grids per account
@@ -90,4 +91,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Two studio teach reels; rename tool covers reels and studio posts
 - 2026-12-10 Printer shortlist, Drop 002 stripe-order spec page, and the six-pieces reel
 - 2026-12-10 Wholesale line sheet renamed apart from the production sheet; backlog refreshed
-- 2026-12-10 Store policies page draft and a line for the second press pitch
