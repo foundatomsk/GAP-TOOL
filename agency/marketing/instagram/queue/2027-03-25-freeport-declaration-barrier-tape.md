@@ -7,8 +7,8 @@ format: single
 status: draft
 asset: brands/freeport/assets/posts/declaration-barrier-tape.png
 asset_url:
-note: Drop 002 reference; hold until the name clears and Leo says yes to draw Drop 002 (brands/freeport/drop-002.md). Drop 002's ink is ledger blue: switch the figure once that palette is set
-alt: A customs form on paper declaring a bonded-warehouse barrier tape from Newark, with a drawing of six equal alternating bands in red ink.
+note: Drop 002 reference (widths are the spec's in tools/freeport_drop002.py, by eye until measured); hold until the name clears and Leo says yes to draw Drop 002 (brands/freeport/drop-002.md). Drop 002's ink is ledger blue: switch the figure once that palette is set
+alt: A customs form on paper declaring a bonded-warehouse barrier tape from Newark, with a drawing of six equal alternating bands, twelve millimetres each, in red ink.
 hashtags: #freeport #newyork #streetwear #declaration #portofentry
 ---
 Goods to declare: a tape that says do not cross.
