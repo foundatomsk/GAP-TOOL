@@ -269,6 +269,63 @@ def posts():
         caption="What a drop teaches.\n\nTwo weeks after our own label's first drop: what sold, what the label did, what we would change. [Three lines with the counts, filled on 24 February.]\n\nA model counted, a person checked. The same three questions we ask after a client's launch.",
         note="counts in brackets are filled from the store on 24 Feb; uses the Freeport name only if the name has cleared\n"))
 
+    # March: eight studio posts, pillars rotated (teach, process, work, studio, teach, process, offer, work)
+    # 25 Teach: alt text is a sentence
+    P.append(dict(date="2027-03-01", slug="teach-alt-text-sentence", pillar="teach", fmt="single",
+        pages=[page("Teach · 25", hook("Alt text is a<br><em>sentence</em>.") +
+            '<div class="fig cards"><div class="card bad" style="font-size:26px;line-height:1.35;padding:30px">#tee #red #cotton #newyork #drop #streetwear #design #ootd</div><div class="card good" style="font-size:26px;line-height:1.35;padding:30px;text-align:left;align-items:flex-start;justify-content:flex-start">A red customs stamp on a white tee, chest, printed at actual size.</div></div>' +
+            body("Say what is in the picture, for someone who cannot see it. Six words or more, no hashtags, no “image of”. It is read aloud, and it is read by search."))],
+        alt="Two cards: one filled with hashtags, one with the sentence A red customs stamp on a white tee, chest, printed at actual size.",
+        caption="Alt text is a sentence.\n\nSay what is in the picture for someone who cannot see it: six words or more, no hashtags, no “image of”. Screen readers read it aloud and search reads it too.\n\nEvery post we make ships with one. Paste yours below and we will rewrite it."))
+    # 26 Process: contrast, measured
+    P.append(dict(date="2027-03-03", slug="process-contrast-measured", pillar="process", fmt="single",
+        pages=[page("Process · 26", hook("Contrast is a<br><em>number</em>.", small=True) +
+            '<ul class="list"><li><b>4.5:1</b>body text on its background</li><li><b>3:1</b>large text, rules and buttons</li><li><b>16:1</b>our ink on our paper</li><li><b>4.0:1</b>our grey on our paper: large type only</li></ul>' +
+            body("We measure every pair in a palette before it ships, and the sheet says which colour may sit on which. Our own grey failed small text, so it never sets small."))],
+        alt="The words Contrast is a number, then four ratios: 4.5 to 1 for body text, 3 to 1 for large text and rules, 16 to 1 for the studio ink on paper, 4.0 to 1 for the grey, large type only.",
+        caption="Contrast is a number.\n\n4.5:1 for body text, 3:1 for large type, rules and buttons. We measure every pair in a palette before it ships, and write down which colour may sit on which.\n\nOur own grey failed the small-text line. So it never sets small. Send two hex values and we will give you the ratio."))
+    # 27 Work: the packaging we drew (Freeport; hold until the name clears)
+    P.append(dict(date="2027-03-05", slug="work-packaging-forms", pillar="work", fmt="single",
+        pages=[page("Work · 27", hook("The box is a<br><em>form</em> too.", small=True) +
+            '<div class="fig" style="display:flex;justify-content:center;background:#F2F1EC"><img src="../../../brands/freeport/assets/packaging/contact-sheet.png" style="width:900px"></div>' +
+            body("Swing tag, packing card, seal and size sticker for our own label: every piece of paper in the parcel is numbered and declared, in the same one red ink as the garment."))],
+        alt="A contact sheet of five packaging pieces in red on paper: a swing tag, a packing card, a round seal sticker, a re-entered seal and a size sticker.",
+        caption="The box is a form too.\n\nSwing tag, packing card, seal, size sticker: every piece of paper in the parcel is numbered like the garment and printed in the same one ink. The unboxing is the last page of the declaration.\n\nPackaging is part of every drop graphic we deliver. Ask for the kit.",
+        note="uses the Freeport name and packaging: hold until the name clears; replace the renders with photos of the printed pieces\n"))
+    # 28 Studio: one number from the tee data
+    P.append(dict(date="2027-03-08", slug="studio-712-tees-one-number", pillar="studio", fmt="single",
+        pages=[page("Studio · 28", hook("712 tees.<br>One <em>number</em>.", small=True) +
+            '<ul class="list"><li><b>38%</b>print one colour</li><li><b>$65</b>the upper-quartile price</li><li><b>0</b>used a form, a stamp or a declaration as the graphic</li></ul>' +
+            body("We tagged 712 graphic tees from 247 brands in December, from their product photos. The gap we found became our own label."))],
+        alt="The words 712 tees, one number, then three lines: 38 percent print one colour, 65 dollars is the upper-quartile price, zero used a form, a stamp or a declaration as the graphic.",
+        caption="712 tees. One number.\n\n38% print one colour. The upper quartile sells at $65. None used a form, a stamp or a declaration as the graphic.\n\nWe tag the market before we draw for it; a model counts, a person reads. We will do the same read for your category."))
+    # 29 Teach: one window
+    P.append(dict(date="2027-03-10", slug="teach-one-window", pillar="teach", fmt="single",
+        pages=[page("Teach · 29", hook("Shoot everything<br>in one <em>window</em>.") +
+            '<ul class="list"><li><b>01</b>Same window, same hour, every product</li><li><b>02</b>Lamps off: mixed light turns white to orange</li><li><b>03</b>One sheet of paper under it all</li></ul>' +
+            body("Consistency reads as a brand before any logo does. Nine photos from one window look like a shop; nine from nine rooms look like a sale."))],
+        alt="The words Shoot everything in one window, then three rules: same window and hour, lamps off, one sheet of paper under everything.",
+        caption="Shoot everything in one window.\n\nSame window, same hour, lamps off, one sheet of paper under it all. Nine photos from one window look like a shop; nine from nine rooms look like a sale.\n\nThe cheapest brand rule there is."))
+    # 30 Process: files named by date
+    P.append(dict(date="2027-03-12", slug="process-named-by-date", pillar="process", fmt="single",
+        pages=[page("Process · 30", hook("Every file starts<br>with a <em>date</em>.", small=True) +
+            '<ul class="list"><li><b>01</b>2027-03-12-process-named-by-date.png</li><li><b>02</b>2027-01-22-001-03-label-macro-01.jpg</li><li><b>03</b>2026-12-10-tee-data.md</li></ul>' +
+            body("Year, month, day, then what it is. Folders sort themselves, a post finds its photo, and a year later the question “which version” has an answer."))],
+        alt="The words Every file starts with a date, then three file names beginning with dates in year-month-day order.",
+        caption="Every file starts with a date.\n\nYear, month, day, then what it is. Folders sort themselves, a post finds its photo, and a year later “which version” has an answer.\n\nWe hand every client their files named this way. Steal it."))
+    # 31 Offer: tooling
+    P.append(dict(date="2027-03-15", slug="offer-tooling", pillar="offer", fmt="single",
+        pages=[page("Offer · 31", hook("The boring part,<br><em>automated</em>.") +
+            '<div class="offer"><h2>Tooling</h2><div class="price">from $900</div><ul><li>An Illustrator tool or script</li><li>Or a store that updates itself</li><li>Built from your repeated job</li><li>Source files are yours</li></ul></div>')],
+        alt="An offer card for Tooling from 900 dollars: an Illustrator tool or script, or a store that updates itself, built from your repeated job, source files yours.",
+        caption="The boring part, automated.\n\nAn Illustrator tool or script, or a store that updates itself from one file. Built from the job you repeat every week; the source is yours. The Gap Tool is the example.\n\nFrom $900, quoted on the job. Tell us the task you hate."))
+    # 32 Work: the Gap Tool in a sentence
+    P.append(dict(date="2027-03-17", slug="work-gap-tool-one-drag", pillar="work", fmt="single",
+        pages=[page("Work · 32", hook("One drag moves<br>the <em>gap</em>.", small=True) + gap +
+            body("Our Illustrator plug-in: drag the space between objects and both sides follow, like InDesign has done for years. Free, open source, built for our own layouts first."))],
+        alt="Five black blocks in a row with two red gaps between them, under the words One drag moves the gap.",
+        caption="One drag moves the gap.\n\nOur Illustrator plug-in: drag the space between objects and both sides follow, the way InDesign has done for years. Built for our own layouts, then released.\n\nLink in bio; the source is open."))
+
     return P
 
 

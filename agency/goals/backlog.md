@@ -36,7 +36,7 @@ promoted or dropped.
 - ~~2026-12-10: **Wholesale terms brief**~~ researched 10 Dec (`research/2026-12-10-wholesale-terms.md`: keystone, trial minimums, prepaid first orders, ST-120). Number: one brief.
 - ~~2026-12-10: **Pop-up hosts brief**~~ researched 10 Dec (`research/2026-12-10-popup-hosts.md`: two February markets, window platforms, the Certificate of Authority lead time). Number: one brief.
 - ~~2026-12-10: **Drop 001 lookbook shell**~~ built 10 Dec (`tools/freeport_lookbook.py`, `brands/freeport/decks/lookbook.pdf`; slots fill from the sample-day selects). Number: one shell, eight pages.
-- 2026-12-10: **March studio posts**: February is at nine studio posts; March needs eight from the pillars, one reel cover each week. Number: eight drafts queued, `queue_check.py` clean.
+- ~~2026-12-10: **March studio posts**~~ eight queued 10 Dec (1 to 17 March; two hold on the Freeport name). Number: eight drafts, `queue_check.py` clean. Reel covers for March still to do.
 - 2026-12-10: **January tee re-tag**: re-tag the 712 rows in the dashboard in the first week of January, export to `research/data/tees-<month>.csv` (next: 2027-01), run `python3 tools/tee_data.py research/data/tees-<month>.csv --diff research/data/tees-2026-12.csv` and write the dated research file. Number: one diff table, one brief. The tool exists; the tagging is the work.
 - ~~2026-12-10: **Package hours check**~~ estimated 10 Dec (`goals/package-hours.md`; Studio Monthly at $52 an hour is under the $60 floor, decision owed). Number: one table with an hourly rate per package.
 - ~~2026-12-10: **Launch email template**~~ built 10 Dec (`tools/client_email.py`, sample in `clients/_sample-marlow-bakes/deliverables/`). Number: one template, one sample render.

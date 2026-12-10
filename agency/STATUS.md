@@ -13,7 +13,7 @@ Generated 2026-12-10 by `tools/status_report.py`. Do not edit; change the source
 1. The name: book the lawyer's search (pack in `brands/freeport/legal/`, runners Port of Entry, Declared, Bonded). Everything with the name waits.
 2. Yes / no per piece for 001-03 to 001-06; then the quote pack goes to three printers and three label makers (`brands/freeport/quotes/`).
 3. Legal path for 001-01 and 001-02 (recommendation: the house-mark variant now, the originals later or never).
-4. The public name (High Tide Studios or Hitai Studio) and whether both offer lists stand; then the site copy's headers.
+4. The public name (High Tide Studios or Hitai Studio) and whether both offer lists stand; then the site copy's headers. Studio Monthly prices at $52 an hour on the estimates in `goals/package-hours.md`: $1,500, or eight posts at $1,200 (recommended).
 5. Wholesale share, minimum, payment terms and consignment yes or no for the stockist sheet (norms in `research/2026-12-10-wholesale-terms.md`: keystone would put the four pieces at $31 to $75; trial orders about $500 or six units a style; first orders usually prepaid).
 6. Clear a first batch of leads (13 vetted; prep blocks ready) so the first-touch drafts can be written.
 7. Credentials through the secure form: Instagram token and user ID (the steps and the image host choice are in `marketing/instagram/credentials.md`), Squarespace API key. Never in chat. With the key: confirm the Products API path on the developer site from your browser (`research/2026-12-10-squarespace-api.md`).
@@ -48,7 +48,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Instagram queue
 
-- 45 queue files (draft 45); by account: freeport 20, studio 25. All pass `tools/queue_check.py`.
+- 53 queue files (draft 53); by account: freeport 20, studio 33. All pass `tools/queue_check.py`.
 - Nothing publishes without Leo's approval per post (`status: approved`).
 
 | Date | Account | Pillar | Status | File |
@@ -74,6 +74,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 - `brands/freeport/decks/drop-001-line-sheet.pdf` (PDF)
 - `brands/freeport/decks/drop-001-popup/deck.pdf` (PDF)
 - `brands/freeport/decks/drop-001-stockist/deck.pdf` (PDF)
+- `brands/freeport/decks/lookbook.pdf` (PDF)
 - `brands/freeport/decks/production-calendar.pdf` (PDF)
 - `brands/freeport/decks/wholesale-line-sheet.pdf` (PDF)
 - `brands/freeport/decks/wholesale-order-form.pdf` (PDF)
@@ -81,20 +82,20 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Latest decisions
 
+- 2026-12-10: The commit is gated on the check's exit code (`if [ $rc -eq 0 ]`), not run after it: one commit went in with a failing path check because `git add` followed the echo.
+- 2026-12-10: A package must clear $60 an hour on the estimated hours (`goals/package-hours.md`); re-time after each real job. Studio Monthly fails on the first estimate and waits on Leo.
 - 2026-12-10: Muted (#7a756d) on paper is 4.0:1, so muted is a large-text colour only (28 px and up on a post, 12 pt in print); small text is ink. Measured in `brand/contrast.md`; the 22 px pillar label on the post template is the one place that breaks it, fix owed to Leo.
 - 2026-12-10: A product is visible on the store only when the catalog says `live`; `draft` and `retired` both stay hidden on push and on diff. The first review of the sync tool found it would have flipped every draft visible.
-- 2026-12-10: Costs and rates are arguments or quotes, never defaults in a tool: the margin calculator takes every cost on the command line and the research briefs mark every figure as an excerpt with its date.
-- 2026-12-10: A check's exit code is read directly, never through a pipe: `sh check.sh agency > log; echo $?`. One broken tool was pushed because `| tail -1` hid a traceback.
 
 All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Freeport lookbook shell: eight pages from the catalog, photo slots named for the sample-day selects
+- 2026-12-10 Package hours check: estimated hours and rate per package; Studio Monthly under the floor, decision owed
+- 2026-12-10 tools README: the launch email path spelled in full so the path check passes
+- 2026-12-10 client_email.py: the Launch Kit launch email from brand.yaml, 600 px table layout, sample rendered
+- 2026-12-10 Weekly review, status board and review packet refreshed for the end of the block
 - 2026-12-10 Backlog refilled: seven unblocked goals with a number each for the next sessions
 - 2026-12-10 Contrast sheet and tool: measured ratios for both palettes, muted is large-text only, one template fix owed
 - 2026-12-10 path_check.py: every path named in the agency Markdown must exist; eight stale paths fixed, store sync log added
-- 2026-12-10 Store skill carries the browser-only tax step; parked leads get a Q1 revisit date that today.py surfaces
-- 2026-12-10 Store README: the API brief's sources are second-hand; confirm before the first push
-- 2026-12-10 Production calendar page; sync tool sends store page, tags and two-decimal prices per the Squarespace API brief
-- 2026-12-10 Brief and map point at the lead sample frames
-- 2026-12-10 Lead sample frame from the first-touch prep block; cadence points at it for day 4
