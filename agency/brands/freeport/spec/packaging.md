@@ -68,4 +68,4 @@ house; the comparison table takes either.
 
 - Kraft or white mailers (the seal reads on both; kraft is the port, white is the gallery).
 - Whether the hoodie gets a box instead of a padded mailer at its price.
-- Whether returns re-use the seal (a returned parcel arrives opened; the second seal says RE-ENTERED, not drawn yet).
+- Whether a parcel opened at the studio (a return that goes back out, a re-pack after inspection) gets the second seal, RE-ENTERED (`print/packaging/sticker-seal-reentered.svg`, drawn; 100 would last the year).

@@ -12,7 +12,7 @@ Rules (CLAUDE.md, marketing/instagram/content-pillars.md, brand/sizes.md):
   format in single | carousel | reel; status in draft | approved | published
   asset file(s) exist; a single is one file, a carousel 2 to 10
   PNG assets are 1080 x 1350 or 1080 x 1080 (reel cover 1080 x 1920)
-  alt text present, under 200 characters, no "image of"
+  alt text present, under 200 characters, six words or more, no "image of", not the hook line
   hashtags: 5 max, each starting with #
   caption: hook line 8 words or fewer, no exclamation marks, no hype words,
            under 2,200 characters, ends with an ask (a line with a verb)
@@ -120,6 +120,10 @@ def check(path):
         warnings.append(f"alt text long ({len(alt)} chars; screen readers cut around 200)")
     if re.search(r"\b(image|picture|photo) of\b", alt, re.I):
         warnings.append('alt text says "image of": describe the thing, not the file')
+    if alt and len(alt.split()) < 6:
+        warnings.append(f"alt text short ({len(alt.split())} words): say what is on the asset, not its title")
+    if alt and caption and alt.strip().rstrip(".").lower() == caption.splitlines()[0].strip().rstrip(".").lower():
+        warnings.append("alt text repeats the hook line; describe the asset instead")
 
     tags = meta.get("hashtags", "").split()
     if len(tags) > 5:

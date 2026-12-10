@@ -46,6 +46,7 @@ and printer notes are in `../spec/packaging.md`. Same ink, same forms.
 | `packaging/hangtag-001-0N.svg`, `hangtag-blank.svg` | 2 x 3.5 in | FORM FP-3 entry permit, a swing tag per piece | 300 gsm uncoated, one colour, drilled hole |
 | `packaging/card-packing.svg` | 4 x 6 in | FORM FP-4 packing declaration: order, contents, care, returns; stamped by hand | 300 gsm uncoated, one colour |
 | `packaging/sticker-seal.svg` | 4 x 3 in | seal over the mailer flap and the pop-up bag; tears when opened | matte paper sticker, one colour |
+| `packaging/sticker-seal-reentered.svg` | 4 x 3 in | the second seal for a parcel opened and sealed again, date and officer in pen | same, 100 |
 | `packaging/sticker-size-X.svg` | 1.25 x 1.25 in | S M L XL, on the tag's back (the woven label carries no size) | paper sticker, one colour |
 
 Nothing is a cost estimate. The name must clear before any of it is printed.

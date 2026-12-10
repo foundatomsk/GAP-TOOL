@@ -7,6 +7,7 @@ Draws, in the label's one ink, everything that goes in or on the parcel
   packaging/hangtag-001-0N.svg     2 x 3.5 in swing tag, FORM FP-3, one per piece (and a blank)
   packaging/card-packing.svg       4 x 6 in insert, FORM FP-4: the packing declaration, care, returns
   packaging/sticker-seal.svg       4 x 3 in seal sticker across the mailer flap (and the pop-up bag)
+  packaging/sticker-seal-reentered.svg  the second seal, for a parcel opened and sealed again
   packaging/sticker-size-X.svg     1.25 x 1.25 in size sticker, S M L XL (the woven label carries no size)
 
 Everything is written through freeport_artwork's helpers, so the working name
@@ -131,6 +132,23 @@ def seal_sticker():
     return "sticker-seal.svg", fa.svg(4, 3, "\n".join(g))
 
 
+def reentry_sticker():
+    # 4 x 3 in, the second seal for a return that goes back out or a parcel re-packed after inspection.
+    W, H = inch(4), inch(3)
+    ink = RED
+    g = [rrect(6, 6, W - 12, H - 12, 36, ink, 6)]
+    g.append(text(W / 2, inch(0.62), "FREEPORT", 150, 900, DISPLAY, ink, "middle", -5))
+    g.append(text(W / 2, inch(0.62) + 46, "GOODS FROM EVERYWHERE · DECLARED IN NEW YORK", 20, 500, MONO, ink, "middle", 2.5))
+    g.append(line(inch(0.3), inch(1.2), W - inch(0.3), inch(1.2), ink, 5))
+    g.append(line(inch(0.3), inch(1.2) + 12, W - inch(0.3), inch(1.2) + 12, ink, 2))
+    g.append(text(W / 2, inch(1.72), "RE-ENTERED AT THE PORT OF NEW YORK", 32, 700, DISPLAY, ink, "middle", 1))
+    g.append(text(W / 2, inch(2.02), "OPENED · INSPECTED · SEALED AGAIN", 20, 500, MONO, ink, "middle", 2.5))
+    g.append(text(W / 2, inch(2.42), "DATE ______________   OFFICER ______________", 17, 400, MONO, ink, "middle", 1.5))
+    g.append(f'<line x1="{inch(0.3)}" y1="{inch(2.7)}" x2="{W - inch(0.3)}" y2="{inch(2.7)}" stroke="{ink}" stroke-width="2" stroke-dasharray="10 8"/>')
+    g.append(text(W / 2, inch(2.7) + 30, "OPEN HERE · THE SEAL IS THE RECEIPT", 13, 500, MONO, ink, "middle", 1.5))
+    return "sticker-seal-reentered.svg", fa.svg(4, 3, "\n".join(g))
+
+
 def size_sticker(size):
     # 1.25 x 1.25 in, one ink, on the hangtag's back or the polybag. The woven label carries no size.
     W = inch(1.25)
@@ -144,7 +162,7 @@ def size_sticker(size):
 
 def main():
     os.makedirs(OUT, exist_ok=True)
-    files = [hangtag()] + [hangtag(no) for no in PIECES] + [packing_card(), seal_sticker()]
+    files = [hangtag()] + [hangtag(no) for no in PIECES] + [packing_card(), seal_sticker(), reentry_sticker()]
     files += [size_sticker(s) for s in SIZES]
     sizes = {}
     for name, content in files:
