@@ -1,5 +1,7 @@
 # Brand-side leads: ten New York labels and shops for the deck's three jobs
 
+*Superseded in part by `2026-12-10-brand-leads-vetted.md` (10 Dec): four of the nine were parked after vetting and several premises below were corrected there.*
+
 10 December 2026. The first lead list (`pipeline/leads.md`, 10 Dec) was built for the small-shop packages: bakeries
 and coffee shops. The studio's own capabilities deck sells to brands and shops (drop graphics, capsules, pop-ups),
 so this is a second list from the same day's search excerpts, aimed at that audience. Nothing verified: before any

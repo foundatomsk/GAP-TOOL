@@ -17,7 +17,7 @@ confirm numbers with Leo.
 
 ## 3. Studio revenue: _(e.g. 2 client engagements signed at Launch Kit price)_
 - Metric today: 0
-- Lead measures: 10 leads a week touched from `/outreach` (0 so far; 19 candidates wait for Leo to clear: 10 small shops, 9 brand-side), proposals sent (deck builder, sample proposal, capabilities deck and Gap Tool sheet ready as drafts)
+- Lead measures: 10 leads a week touched from `/outreach` (0 so far; 15 candidates wait for Leo to clear: 10 small shops unvetted, 5 brand-side vetted; 4 brand-side parked as too large or served in-house), proposals sent (deck builder, sample proposal, capabilities deck and Gap Tool sheet ready as drafts)
 - Owner: Leo closes, agency fills the pipeline and builds the decks
 
 ## Monthly checks

@@ -58,7 +58,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Pipeline
 
-- Leads by status: new 19.
+- Leads by status: new 15, parked 4.
 - Clients: none yet.
 
 ## Decks
@@ -79,6 +79,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Platform-changes brief: Graph API version pin, grid crop, Squarespace API
 - 2026-12-10 Freeport press kit as one six-page PDF, built from the press folder
 - 2026-12-10 Customs Desk kit: visitor declaration card, ledger page, desk sign and stamp die
 - 2026-12-10 check.sh and a CI workflow: every fast check in the repository in one run
@@ -86,4 +87,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Three post-drop Freeport posts; studio site copy for services and the Gap Tool page
 - 2026-12-10 Drop 002 Bonded brief, draft 01, and the second read of the tee dataset
 - 2026-12-10 Goal backlog, campaign results table, tee re-tag routine rewritten for the real data path, agent briefs point at the tools
-- 2026-12-10 Freeport production plan backwards from the drop date; open items refreshed
