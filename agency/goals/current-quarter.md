@@ -6,18 +6,18 @@ confirm numbers with Leo.
 
 ## 1. Ship Freeport Drop 001 "Port of Entry" in NYFW week (Feb 2027)
 - Metric: 6 pieces live on the store, 100 to 150 units each, by the drop date
-- Metric today: 2 artworks exist, 4 to draw, 0 sampled, name not cleared
-- Lead measures: pieces drawn (4), samples approved (stud tee, hoodie), label proofed, legal path chosen for 001-01 / 001-02
+- Metric today (10 Dec 2026): 6 artworks drawn (4 new as print files, 2 from the brief on legal hold), 0 sampled, name not cleared and now has a live class 25 conflict on paper
+- Lead measures: ~~pieces drawn (4)~~ done; name cleared or renamed; samples approved (stud tee, hoodie); label proofed; legal path chosen for 001-01 / 001-02; printer quotes in
 - Owner: agency draws, writes and schedules; Leo clears, samples, produces
 
 ## 2. Audience for the drop: _(e.g. 1,000 Instagram followers for Freeport, 500 on the drop list)_
 - Metric today: _(current)_
-- Lead measures: run-up posts on schedule (3 per week from mid-January), drop list sign-ups
+- Lead measures: run-up posts on schedule (14 queued as drafts, 13 Jan to 11 Feb), drop list sign-ups (the list form on the site does not exist yet)
 - Owner: agency
 
 ## 3. Studio revenue: _(e.g. 2 client engagements signed at Launch Kit price)_
 - Metric today: 0
-- Lead measures: 10 leads a week touched from `/outreach`, proposals sent
+- Lead measures: 10 leads a week touched from `/outreach` (0 so far; starts when Leo clears the first batch), proposals sent (deck builder and sample proposal ready)
 - Owner: Leo closes, agency fills the pipeline and builds the decks
 
 ## Monthly checks
