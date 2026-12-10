@@ -13,6 +13,7 @@ ROUTINES.md               the scheduled jobs and the prompts they run
 goals/                    quarterly goals and weekly reviews
 brand/                    identity: palette, type, voice, templates
 clients/                  one folder per client: brief, status, deliverables
+brands/                   the studio's own labels (Freeport): brief, codes, drops, artwork
 pipeline/                 leads, outreach templates, follow-up cadence
 marketing/instagram/      content pillars, post queue, published log
 marketing/campaigns/      promotions and launches

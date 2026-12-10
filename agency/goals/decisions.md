@@ -3,3 +3,5 @@
 One line each, newest first. Why we chose what we chose, so no session re-litigates it.
 
 - 2026-12-10: The agency runs out of this folder. Sessions are staff, Routines are the calendar, Leo approves anything outward-facing by default.
+- 2026-12-10: The studio is High Tide Studios, New York. Its first own label is Freeport (working name), per Draft 01 of the brief. The agency naming options in the ideation doc now apply only to future sub-brands.
+- 2026-12-10: Nothing that carries another company's mark or a lyric ships without Leo choosing a legal path first (house rule, from the Freeport brief, section 7).

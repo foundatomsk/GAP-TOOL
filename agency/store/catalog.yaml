@@ -1,19 +1,97 @@
 # Store catalog: source of truth for Squarespace.
 # tools/squarespace_sync.py pushes this to the Commerce API after Leo approves the diff.
 # Prices in USD. One entry per product; variants listed under the product.
+# status: draft | live | retired. Nothing here goes live without Leo's yes per piece.
 
 products:
-  - sku: EXAMPLE-001
-    name: Example product
-    status: draft          # draft | live | retired
-    price: 25.00
+  # ---- Freeport · Drop 001 · Port of Entry (Feb 2027, red ink) --------------
+  - sku: FP-001-01
+    name: Freeport Stack Hit Tee
+    status: draft
+    price: 58.00
+    legal_hold: "uses seven third-party trademarks; path to be chosen (brands/freeport/open-items.md)"
     description: >
-      One paragraph. What it is, who it is for, what is in the box.
-    images:
-      - store/images/example-001-1.jpg   # 2000 x 2000
-    tags: [example]
+      Seven marks heaped on the left chest, one ink, three inches. The back
+      declares all seven and where each is from. 7.5 oz cotton, boxy.
+      Designed by a model. Cleared by a person.
+    images: []
+    tags: [freeport, drop-001, tee]
     variants:
-      - sku: EXAMPLE-001-A4
-        option: Size
-        value: A4
-        stock: 10
+      - { sku: FP-001-01-OW-S, option: Colour/Size, value: Off-white / S, stock: 0 }
+      - { sku: FP-001-01-OW-M, option: Colour/Size, value: Off-white / M, stock: 0 }
+      - { sku: FP-001-01-OW-L, option: Colour/Size, value: Off-white / L, stock: 0 }
+      - { sku: FP-001-01-OW-XL, option: Colour/Size, value: Off-white / XL, stock: 0 }
+      - { sku: FP-001-01-BK-S, option: Colour/Size, value: Black / S, stock: 0 }
+      - { sku: FP-001-01-BK-M, option: Colour/Size, value: Black / M, stock: 0 }
+      - { sku: FP-001-01-BK-L, option: Colour/Size, value: Black / L, stock: 0 }
+      - { sku: FP-001-01-BK-XL, option: Colour/Size, value: Black / XL, stock: 0 }
+
+  - sku: FP-001-02
+    name: Freeport Rich in Soul Tee
+    status: draft
+    price: 68.00
+    legal_hold: "two third-party trademarks and a copyrighted lyric; path to be chosen"
+    description: >
+      Old Navy across Dior, a lyric in fine capitals underneath, white and
+      black thread on olive. The one quote tee in a market that prints six
+      percent of them.
+    images: []
+    tags: [freeport, drop-001, tee]
+    variants:
+      - { sku: FP-001-02-OL-M, option: Colour/Size, value: Olive / M, stock: 0 }
+      - { sku: FP-001-02-OL-L, option: Colour/Size, value: Olive / L, stock: 0 }
+      - { sku: FP-001-02-SD-M, option: Colour/Size, value: Sand / M, stock: 0 }
+      - { sku: FP-001-02-SD-L, option: Colour/Size, value: Sand / L, stock: 0 }
+
+  - sku: FP-001-03
+    name: Freeport Declaration Tee
+    status: draft
+    price: 62.00
+    description: >
+      A three-inch FREEPORT stamp on the chest, tilted four degrees. The full
+      customs declaration for the drop on the back, twelve inches tall, with
+      coordinates. One red ink.
+    images: []
+    tags: [freeport, drop-001, tee]
+    variants:
+      - { sku: FP-001-03-WH-M, option: Colour/Size, value: White / M, stock: 0 }
+      - { sku: FP-001-03-BK-M, option: Colour/Size, value: Black / M, stock: 0 }
+
+  - sku: FP-001-04
+    name: Freeport Stud Tee
+    status: draft
+    price: 64.00
+    description: >
+      The house mark built from a 2x4 stud grid in our own proportions,
+      puff-printed so the studs stand up. Declared: stud grid, Billund.
+    images: []
+    tags: [freeport, drop-001, tee]
+    variants:
+      - { sku: FP-001-04-OW-M, option: Colour/Size, value: Off-white / M, stock: 0 }
+      - { sku: FP-001-04-OL-M, option: Colour/Size, value: Olive / M, stock: 0 }
+
+  - sku: FP-001-05
+    name: Freeport Manifest Long Sleeve
+    status: draft
+    price: 85.00
+    description: >
+      A cargo manifest runs down the left sleeve, line by line: the drop's six
+      pieces, weights and ports. Small chest hit on the front.
+    images: []
+    tags: [freeport, drop-001, long-sleeve]
+    variants:
+      - { sku: FP-001-05-HT-M, option: Colour/Size, value: Heather / M, stock: 0 }
+      - { sku: FP-001-05-BK-M, option: Colour/Size, value: Black / M, stock: 0 }
+
+  - sku: FP-001-06
+    name: Freeport Bonded Hoodie
+    status: draft
+    price: 150.00
+    description: >
+      Heavyweight hoodie, one red BONDED stamp on the chest, the declaration
+      label at the hem. The quiet piece.
+    images: []
+    tags: [freeport, drop-001, hoodie]
+    variants:
+      - { sku: FP-001-06-BK-M, option: Colour/Size, value: Black / M, stock: 0 }
+      - { sku: FP-001-06-SD-M, option: Colour/Size, value: Sand / M, stock: 0 }

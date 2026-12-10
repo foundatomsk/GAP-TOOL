@@ -15,6 +15,8 @@ Times are suggestions in Leo's local time; pick a timezone when creating them.
 | Research digest | Friday 14:20 | trends, competitors, platform changes | `research/YYYY-MM-DD-digest.md` |
 | Store audit | 1st of month 09:30 | catalog vs. Squarespace, stock, stale listings | `store/audit-YYYY-MM.md`, proposed sync |
 | Goal check | 15th of month 09:30 | progress on the quarter's three goals | section appended to `goals/current-quarter.md` |
+| Streetwear scan | Wednesday 11:10 | Highsnobiety, Complex, brand sites: drops, collabs, anything near Freeport's lane | `research/YYYY-MM-DD-streetwear.md`, Freeport status line |
+| Tee data re-tag | 3rd of month 10:30 | re-tag the Tee Design Breakdown so the gap table stays current | updated table in `brands/freeport/brief.md` |
 
 ## Prompts
 
@@ -63,4 +65,23 @@ and any listings to retire. Do not push changes.
 Read goals/current-quarter.md. For each of the three goals, state the metric
 today versus target, what moved it, and the single most useful action in the
 next two weeks. Append it to the file under a dated heading.
+```
+
+### Streetwear scan
+```
+Run /research in brief mode on streetwear this week: Highsnobiety, Complex,
+WWD, SSENSE and the pages of the twelve brands in brands/freeport/brief.md.
+Hypebeast blocks automated readers; use search excerpts and say so. Note
+drops, collabs and anything close to Freeport's codes (declarations, stamps,
+forms, one-ink tees, found text). Write research/<date>-streetwear.md and
+append one line to brands/freeport/status.md.
+```
+
+### Tee data re-tag
+```
+Re-tag the Tee Design Breakdown dashboard with this month's product photos
+for the brands in the gap table (All, Stüssy, Online Ceramics, Denim Tears,
+Kith, Patta, Supervsn). Update the table in brands/freeport/brief.md and say
+in one paragraph whether the three findings (words are the open lane, one ink
+is normal, small front big back) still hold.
 ```

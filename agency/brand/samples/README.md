@@ -5,6 +5,6 @@ visual directions from `research/2026-12-10-ideation.md`:
 - `post-teach-contrast-tape.png`   D2 Studio tape
 - `post-teach-contrast-night.png`  D3 Night print
 
-"GAP STUDIO" / @gapstudio is the placeholder name from the ideation doc, not a decision.
+The studio name is High Tide Studios; the handle shown is a guess until Leo confirms it.
 Re-render after any template change:
 `node tools/render_asset.js brand/post-template.html out.png 1080 1350`
