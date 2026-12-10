@@ -43,7 +43,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: Shipping researched (`research/2026-12-10-shipping.md`, excerpts only, several carriers not reached): USPS Ground Advantage through a label service as the fitting default, insured and tracked; pay-on-use return labels; EU per-item duty and UK VAT lines for the policies page. Folded into the policies brackets, store README and drop-day sheet. Waiting on Leo: the carrier pick and the return-label cost; open items listed in the brief.
+- **freeport**: 2026-12-10: Sample-day sheet written (`spec/sample-day.md`): a twelve-check review table per piece, a 26-frame shot list with the size each photo is delivered at, the kit for the day. Waiting on Leo: the yes per piece; samples themselves land 22 January.
   (`brands/freeport/status.md`)
 
 ## Instagram queue
@@ -89,11 +89,11 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Weekly scaffold: fix a variable clash in the leads row
+- 2026-12-10 Weekly review scaffold reads the numbers from the files and carries the open list
+- 2026-12-10 Prose check for outward copy runs in check.sh
+- 2026-12-10 Shipping brief folded into policies, store README, drop day and the weekly review
 - 2026-12-10 Client skill; Studio Monthly and store set-up sheets in the client template
 - 2026-12-10 Client post templates (hook, photo, list) from brand.yaml; sample client rendered
 - 2026-12-10 Brand guide builds per client from brand.yaml; sample client gets its guide and marks
 - 2026-12-10 Queue check warns on thin alt text; RE-ENTERED seal joins the packaging kit
-- 2026-12-10 Studio Instagram profile kit: avatar, five highlight covers, bio options
-- 2026-12-10 Drop-day online run sheet, drop-week replies, packaging rows on the quote comparison
-- 2026-12-10 Freeport packaging kit and spec; sales-tax brief folded into store, policies, run of show
-- 2026-12-10 Tools: clear pyflakes nits; stockist deck terms note lives in the generator

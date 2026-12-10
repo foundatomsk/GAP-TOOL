@@ -8,6 +8,6 @@ Checked off before the final invoice. Everything in `deliverables/` with the sou
 - [ ] Store: products pushed as drafts, image template, the client's own login on their own account (we hold no credentials after handoff)
 - [ ] Copy: site and launch email as `.md`, final
 - [ ] Rights: fonts licensed in the client's name; photos credited; nothing using another company's mark or a lyric
-- [ ] A half-page "how to use this" note in plain words
+- [ ] A half-page "how to use this" note in plain words (`how-to-use.md`, filled for the client)
 - [ ] Case-study permission asked (name, photos, numbers): yes / no / later, recorded in `status.md`
 - [ ] Final status line and the row in `pipeline/leads.md` set to `won`

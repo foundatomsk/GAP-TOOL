@@ -11,7 +11,7 @@ quotes (step 4) replace them. Every step waits on the one before it, so the name
 | Fri 8 Jan | Three printer quotes in (spec sheets + line sheet; runs 100 to 150, one red, puff on 001-04, sleeve print on 001-05); three woven-label quotes; packaging lot (tags, cards, stickers per `spec/packaging.md`) on the same RFQ | Leo sends, agency compares | `quotes/rfq-printers.md`, `quotes/rfq-labels.md` (emails, attachments, the twelve questions), `quotes/comparison.md` (blank); shortlist in `research/2026-12-10-printers.md` |
 | Mon 11 Jan | Printer and label maker chosen; blanks ordered (7.5 oz boxy tees and long sleeve, 14 oz fleece hoodie, two colourways each); woven labels ordered (2 to 3 weeks) | Leo pays, agency briefs | quotes; blank availability confirmed, hoodie first |
 | Wed 13 Jan | Instagram run-up starts (first Declaration post) | Leo approves per post | name cleared; account live; `/list` page live |
-| Fri 22 Jan | Size-M samples of the four pieces reviewed; sample photography; fit notes back to the printer | Leo | samples |
+| Fri 22 Jan | Size-M samples of the four pieces reviewed; sample photography; fit notes back to the printer (the review table and the 26-frame shot list are in `spec/sample-day.md`) | Leo | samples |
 | Wed 27 Jan | Strike-offs on the actual blanks signed (the checks in each spec sheet: red on olive, puff height, sleeve registration) | Leo | strike-offs |
 | Mon 1 Feb | Woven labels delivered to the printer or sewer; print run starts (5 working days) | printer | labels, signed strike-offs |
 | Mon 8 Feb | Stock received and counted; product photography replaces the renders in `store/catalog.yaml`; stock numbers entered; `/sync-store` diff approved and pushed | Leo, agency | stock |
