@@ -321,29 +321,29 @@ LABELS = {
 
 
 def piece_001_01_house():
-    # Stack hit, house-mark variant (legal path 2): seven Freeport marks heaped, one black ink, 3 in hit
+    # Stack hit, house-mark variant (legal path 2): seven of the label's own marks heaped, one black ink, 3 in hit.
+    # Redrawn in the design pass: the marks overlap at their edges on purpose, like stamps in a passport, and each one
+    # still reads; the old heap ran the coordinates into the stamp and the bar through the stud plate.
     W = inch(3.4)
-    cx, cy = W / 2, W / 2
     ink = BLACK
     g = []
-    # 1 big FREEPORT word, slightly rotated
-    g.append(f'<g transform="rotate(-8 {cx} {cy})">' + text(cx, cy + 40, "FREEPORT", 190, 900, DISPLAY, ink, "middle", -8) + '</g>')
-    # 2 BONDED stamp, overlapping lower left
-    g.append(stamp(cx - 230, cy + 190, 520, 230, "NEW YORK", "BONDED", "NO. 001", ink, 9, 0.9))
-    # 3 stud mark, upper right
-    sm, _ = stud_mark(cx + 60, cy - 370, 380, ink, label=False)
-    g.append(f'<g transform="rotate(12 {cx + 250} {cy - 300})">{sm}</g>')
-    # 4 DECLARED word, upright serif-less caps, upper left
-    g.append(f'<g transform="rotate(-20 {cx - 300} {cy - 260})">' + text(cx - 300, cy - 230, "DECLARED", 96, 700, DISPLAY, ink, "middle", 4) + '</g>')
-    # 5 coordinates line, lower right
-    g.append(f'<g transform="rotate(4 {cx + 230} {cy + 300})">' + text(cx + 230, cy + 310, "40.7N 74.0W", 84, 500, MONO, ink, "middle", 2) + '</g>')
-    # 6 PORT OF ENTRY bar
-    g.append(f'<g transform="rotate(-3 {cx} {cy - 120})"><rect x="{cx - 420}" y="{cy - 160}" width="840" height="80" fill="{ink}"/>'
-             + text(cx, cy - 100, "PORT OF ENTRY", 56, 700, DISPLAY, PAPER, "middle", 8) + '</g>')
-    # 7 No. 001 small stamp, dead centre top
-    g.append(stamp(cx + 40, cy - 440 + 300, 300, 130, "DROP", "001", "CLEARED", ink, 16, 0.9))
-    body = f'<g transform="translate({cx} {cy}) scale(0.8) translate({-cx} {-cy})">' + "\n".join(g) + '</g>'
-    return "001-01b-house-stack.svg", svg(3.4, 3.4, body)
+    # 1 DECLARED, top left, a word stamped on its own
+    g.append(f'<g transform="rotate(-5 300 150)">' + text(80, 190, "DECLARED", 118, 900, DISPLAY, ink, "start", 2) + "</g>")
+    # 2 DROP 001 stamp, top right, tucked under the end of DECLARED
+    g.append(stamp(850, 168, 290, 145, "DROP", "001", "CLEARED", ink, 10, 0.95))
+    # 3 PORT OF ENTRY bar across the top third
+    g.append(f'<g transform="rotate(-2 510 300)"><rect x="70" y="262" width="880" height="86" fill="{ink}"/>'
+             + text(510, 323, "PORT OF ENTRY", 58, 700, DISPLAY, PAPER, "middle", 10) + "</g>")
+    # 4 the name, the biggest mark, sitting on the bar
+    g.append(f'<g transform="rotate(-4 510 470)">' + text(510, 515, "FREEPORT", 158, 900, DISPLAY, ink, "middle", -5) + "</g>")
+    # 5 BONDED stamp, lower left
+    g.append(stamp(300, 700, 460, 210, "NEW YORK", "BONDED", "NO. 001", ink, 7, 0.95))
+    # 6 the stud plate, lower right, its corner over the stamp's edge
+    sm, ph = stud_mark(510, 610, 400, ink, label=False)
+    g.append(f'<g transform="rotate(-9 750 680)">{sm}</g>')
+    # 7 coordinates, a ledger line along the foot
+    g.append(f'<g transform="rotate(-2 510 930)">' + text(510, 950, "40.7N 74.0W", 76, 500, MONO, ink, "middle", 8) + "</g>")
+    return "001-01b-house-stack.svg", svg(3.4, 3.4, "\n".join(g))
 
 
 # ------------------------------------------------------------------ mockups
