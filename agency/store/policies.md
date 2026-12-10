@@ -6,14 +6,14 @@ this page word for word where they overlap. Nothing here is live.*
 
 ## Shipping
 
-Orders ship from New York within three working days, tracked. [Carrier] in the US; [carrier] abroad, duties paid by
-the buyer at delivery. A Drop 001 order placed on drop day ships in order of receipt; if a size sells out before
+Orders ship from New York within three working days, tracked. [Carrier: the brief `research/2026-12-10-shipping.md` points at USPS Ground Advantage through a label service, insured to $100, two to five days; Leo picks] in the US; [carrier] abroad, duties paid by
+the buyer at delivery (EU orders carry a per-item duty plus local VAT; UK orders under £135 carry VAT only, per the brief's excerpts). A Drop 001 order placed on drop day ships in order of receipt; if a size sells out before
 your order is packed, we refund it the same day and say so by email.
 
 ## Returns
 
 Within 14 days of delivery, unworn, unwashed, with the hem label attached and the neck print unmarked. We refund the
-piece, not the shipping. Write to [email] with the order number; we send a label for US returns at [cost / no cost]
+piece, not the shipping. Write to [email] with the order number; we send a label for US returns at [cost / no cost: a USPS pay-on-use label costs nothing until it is scanned, then about the outbound rate, per the brief]
 and refund within five working days of receiving the piece. Runs are printed once, so an exchange is only possible
 while the size is in stock.
 

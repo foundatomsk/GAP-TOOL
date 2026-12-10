@@ -12,6 +12,7 @@ on the button, the agency drafts and checks.*
 |---|---|---|---|
 | Mon 8 Feb | Stock counted and entered per size; product photos replace the renders; `/sync-store` diff approved and pushed with products still hidden | Leo counts, agency syncs | `store/catalog.yaml` |
 | Tue 9 Feb | Test order placed and refunded on a hidden product: checkout, tax on the hoodie, no tax on the tee, shipping rate, the order email, the refund | Leo | the store, `store/README.md` (tax) |
+| Tue 9 Feb | Label service account open on the studio's own card (Leo), one test label bought and voided; the carrier choice from `research/2026-12-10-shipping.md` written into the policies page | Leo | `store/README.md` (shipping) |
 | Tue 9 Feb | Packing station ready: tags, cards, seals, mailers, the stamp, the pen; one parcel packed as a rehearsal and photographed for the 18 Feb post | Leo | `brands/freeport/spec/packaging.md` |
 | Wed 10 Feb | Launch email built in Email Campaigns from `assets/launch-email.html`; test send to the studio address; links checked on a phone | agency drafts, Leo approves | `drop-list.md` |
 | Wed 10 Feb | Day-of posts approved: the Cleared carousel (11 Feb) and the three stories of the day; captions read once more for typos | Leo | `marketing/instagram/queue/`, `marketing/instagram/stories.md` |

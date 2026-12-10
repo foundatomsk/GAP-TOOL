@@ -20,7 +20,7 @@ Generated 2026-12-10 by `tools/status_report.py`. Do not edit; change the source
 8. Certificate renewal on hightidestudios.com; then the drop-list page.
 9. Customs Desk: a format and a host (hosts and fees in `research/2026-12-10-popup-hosts.md`), by 15 January.
 10. Studio: wordmark draft 01, the about-page route, the one tee number for the site, client-name and photo permission for the feed, the Instagram bio (three options in `marketing/instagram/profile.md`).
-11. Freeport: the AI-content label rule per post (renders yes, typographic no), carrier and return-label cost for the policies page, Drop 002 yes to draw.
+11. Freeport: the AI-content label rule per post (renders yes, typographic no), carrier and return-label cost for the policies page (the shipping brief's default is USPS Ground Advantage through a label service, pay-on-use return labels), Drop 002 yes to draw.
 12. Tax: apply for the Certificate of Authority (free, at least 20 days before the first sale) and name an accountant to confirm `research/2026-12-10-sales-tax.md`; packaging: kraft or white mailers, a box for the hoodie.
 
 From `goals/weekly/2026-W50.md`.
@@ -43,7 +43,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: Drop-day online run sheet written (`marketing/campaigns/2027-02-drop-001/drop-day.md`: the week before, the hours, a counts table, the ifs) and drop-week replies (`copy/replies.md`: DM answers, six emails, what is not answered). Waiting on Leo: return-label cost, whether the printer may be named, the studio email address.
+- **freeport**: 2026-12-10: Shipping researched (`research/2026-12-10-shipping.md`, excerpts only, several carriers not reached): USPS Ground Advantage through a label service as the fitting default, insured and tracked; pay-on-use return labels; EU per-item duty and UK VAT lines for the policies page. Folded into the policies brackets, store README and drop-day sheet. Waiting on Leo: the carrier pick and the return-label cost; open items listed in the brief.
   (`brands/freeport/status.md`)
 
 ## Instagram queue
@@ -89,6 +89,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Client skill; Studio Monthly and store set-up sheets in the client template
 - 2026-12-10 Client post templates (hook, photo, list) from brand.yaml; sample client rendered
 - 2026-12-10 Brand guide builds per client from brand.yaml; sample client gets its guide and marks
 - 2026-12-10 Queue check warns on thin alt text; RE-ENTERED seal joins the packaging kit
@@ -96,4 +97,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Drop-day online run sheet, drop-week replies, packaging rows on the quote comparison
 - 2026-12-10 Freeport packaging kit and spec; sales-tax brief folded into store, policies, run of show
 - 2026-12-10 Tools: clear pyflakes nits; stockist deck terms note lives in the generator
-- 2026-12-10 Freeport folder index; routine reminds of hand-posted stories

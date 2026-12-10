@@ -21,6 +21,7 @@ and which goal it serves. `data/` holds the CSV exports the briefs are computed 
 | `2026-12-10-printers.md` | Eight screen printers and four label makers near New York | production step 4, the quote pack |
 | `2026-12-10-wholesale-terms.md` | What a first stockist order usually costs, needs and pays, so Leo can set four numbers | the stockist sheet, goal 1 |
 | `2026-12-10-popup-hosts.md` | Where a one-day table can go in February and what it costs | the Customs Desk pop-up |
+| `2026-12-10-shipping.md` | How a one-to-three-garment order ships from New York, US and abroad, and what a return label costs; what is still open | the policies page's brackets, the drop-day packing step |
 | `2026-12-10-sales-tax.md` | New York sales tax on $62 to $150 clothing: online, at a market table, wholesale; what the store must be set to | store set-up, the desk's card reader, the stockist paperwork |
 
 Reads that could not be done from the studio's container (sites that block automated readers, the tee dashboard's

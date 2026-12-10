@@ -13,4 +13,10 @@ address's rate, 8.875% in NYC). Manual tax rates cannot exempt single products, 
 Nothing is collected for other states until a state's threshold is crossed. Prerequisite: the Certificate of
 Authority, applied for at least 20 days before the first sale; returns are annual at $3,000 of tax or less.
 
+**Shipping** (from `research/2026-12-10-shipping.md`, excerpts; Leo picks): the brief's fitting default is USPS Ground Advantage bought
+through a label service (Pirate Ship or Shippo), which the excerpts give $100 insurance and tracking; Squarespace's own labels
+carry no insurance and no international. Returns are pay-on-use USPS labels through the same service and a manual refund in
+Squarespace. Still open before February: FedEx, DHL and UPS rates, the customs-form flow, the January 2027 USPS prices, and a
+fit test of the packing card and a folded tee in the 10 x 13 in mailer.
+
 `policies.md` is the shipping, returns, sizing and care page as draft copy with brackets for Leo; it must match the blocks in `brands/freeport/copy/boilerplate.md`.
