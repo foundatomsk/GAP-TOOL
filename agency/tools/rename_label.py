@@ -138,7 +138,7 @@ def main():
     if "--regenerate" in args:
         py = sys.executable
         for cmd in (["freeport_artwork.py", "--render"], ["freeport_popup.py", "--render"], ["freeport_posts.py", "--render"], ["freeport_campaign.py"],
-                    ["freeport_deck.py", "--pdf"], ["freeport_presskit.py"], ["freeport_linesheet.py"], ["freeport_drop002.py", "--render"], ["reels.py", "--render"], ["studio_posts.py", "--render"], ["queue_check.py"], ["status_report.py"]):
+                    ["freeport_deck.py", "--pdf"], ["freeport_presskit.py"], ["freeport_linesheet.py"], ["freeport_drop002.py", "--render"], ["reels.py", "--render"], ["studio_posts.py", "--render"], ["queue_check.py"], ["grid_preview.py"], ["calendar_preview.py"], ["status_report.py"]):
             print("run", " ".join(cmd))
             subprocess.run([py, os.path.join(HERE, cmd[0])] + cmd[1:], check=True, cwd=ROOT)
 

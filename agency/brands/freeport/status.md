@@ -26,3 +26,4 @@
 - 2026-12-10: printer and label-maker shortlist researched (`research/2026-12-10-printers.md`: 8 printers, 4 label makers, six questions to ask each); Drop 002 stripe orders drawn as a spec page (no garments); fifth reel "Six pieces" queued 13 Feb. Queue 40 files, 0 errors. Waiting on Leo: yes per piece, then the quote requests go out from Leo.
 - 2026-12-10: two studio teach reels added (contrast, three photos); seven reels in all. Rename test re-run after a fix (reel function names carried the label name; studio posts now regenerate too). Queue 42 files, 0 errors.
 - 2026-12-10: `tools/today.py` prints the day's list (routine, posts due, leads due, production steps this week, blockers); wired into CLAUDE.md and the routines.
+- 2026-12-10: `tools/calendar_preview.py` draws the queue as month grids per account (`marketing/instagram/calendar.png`); Freeport's February reads three posts a week until the drop, then two.

@@ -39,7 +39,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: `tools/today.py` prints the day's list (routine, posts due, leads due, production steps this week, blockers); wired into CLAUDE.md and the routines.
+- **freeport**: 2026-12-10: `tools/calendar_preview.py` draws the queue as month grids per account (`marketing/instagram/calendar.png`); Freeport's February reads three posts a week until the drop, then two.
   (`brands/freeport/status.md`)
 
 ## Instagram queue
@@ -83,6 +83,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 today.py: the day's list in one screen
 - 2026-12-10 Two studio teach reels; rename tool covers reels and studio posts
 - 2026-12-10 Printer shortlist, Drop 002 stripe-order spec page, and the six-pieces reel
 - 2026-12-10 Wholesale line sheet renamed apart from the production sheet; backlog refreshed
@@ -90,4 +91,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 What-we-cut post: name the held tee and the unconfirmed name accurately
 - 2026-12-10 Five February studio posts; the January Gap Tool reel gets a stand-in video
 - 2026-12-10 Two more reels: the Freeport ledger and the studio one-edge rule
-- 2026-12-10 AI disclosure brief and case-studies page copy

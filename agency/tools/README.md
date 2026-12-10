@@ -19,6 +19,10 @@ Setup once credentials exist:
 
 `sh ../check.sh agency` runs the agency's fast checks together: Python syntax, the Instagram queue, the catalog lint, a status-report build and every deck spec. CI runs the whole script on each push; run it before one.
 
+## calendar_preview.py
+
+`python3 tools/calendar_preview.py` writes `marketing/instagram/calendar.png`: the queue as month grids, one row of months per account; outlined boxes are drafts, filled ones approved or published, a square marks a carousel and a triangle a reel. `--text` prints the same as a table. Read it for cadence (gaps over a week, the same pillar twice running, both accounts on one day); the grid preview shows how the feed looks, this shows when it moves.
+
 ## today.py
 
 `python3 tools/today.py [date]` prints the day's list: the routine that runs today, posts due today and tomorrow (flagging drafts that will not publish), leads whose next action is due, each label's production steps this week, and the blockers. Read-only; run it at the start of a session, before `STATUS.md`.
@@ -85,7 +89,7 @@ The studio's first 13 Instagram posts (ideation section 5) as draft queue files 
 
 ## rename_label.py
 
-`python3 tools/rename_label.py --to "New Name"` shows what a label rename touches; `--apply` does it (every name, the `brands/freeport/` folder, queue file names, account, hashtag, catalog), `--regenerate` then rebuilds artwork, posts, campaign kit, stockist deck, queue check and the status board. History (`research/`, weekly reviews, decisions) is left as written. Tested end to end in a scratch copy on 10 Dec 2026 with "Port of Entry".
+`python3 tools/rename_label.py --to "New Name"` shows what a label rename touches; `--apply` does it (every name, the `brands/freeport/` folder, queue file names, account, hashtag, catalog), `--regenerate` then rebuilds artwork, posts, campaign kit, stockist deck, queue check and the status board. History (`research/`, weekly reviews, decisions) is left as written. Tested end to end in a scratch copy on 10 Dec 2026 with "Port of Entry" (twice; the second run covered reels and studio posts). Code identifiers stay: `tools/freeport_*.py` and the deck theme `freeport` never render on a page.
 
 ## review_packet.py
 
