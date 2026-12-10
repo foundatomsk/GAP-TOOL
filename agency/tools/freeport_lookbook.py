@@ -56,7 +56,7 @@ def slot(sku, key, label, size, fallback=None):
     if os.path.exists(path):
         return f'<img src="{os.path.relpath(path, OUT)}">'
     if fallback and os.path.exists(fallback):
-        return f'<img src="{os.path.relpath(fallback, OUT)}" style="object-fit:contain">'
+        return f'<img src="{os.path.relpath(fallback, OUT)}" style="object-fit:contain;background:{fa.PAPER}">'
     return f'<div class="slot"><b>{label}</b>{stem}-{key}-01.jpg · {size}<br>sample day, 22 Jan</div>'
 
 

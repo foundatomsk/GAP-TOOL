@@ -87,7 +87,7 @@ def main():
     print("wrote", os.path.relpath(path, fa.ROOT))
     if "--render" in sys.argv:
         dst = os.path.join(fa.PREVIEWS, "drop-002-stripe-orders.png")
-        fa.render(path, dst, int(8.5 * 96), int(11 * 96))
+        fa.render(path, dst, int(8.5 * 96), int(11 * 96), fa.PREVIEW_SCALE)
         print("preview", os.path.relpath(dst, fa.ROOT))
 
 

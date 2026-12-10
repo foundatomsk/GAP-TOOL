@@ -57,7 +57,7 @@ def hangtag(no=None):
     g.append(line(m, inch(1.1), W - m, inch(1.1), ink, 5))
     y = inch(1.2)
     rh = 74
-    rows = [("PIECE", f"{no} {PIECES[no]}" if no else ""), ("STYLE", f"FP-{no}" if no else ""),
+    rows = [("PIECE", PIECES[no] if no else ""), ("STYLE", f"FP-{no}" if no else ""),
             ("PORT", "New York, NY"), ("COORD.", "40.7N 74.0W"), ("DATE", DROP_DATE)]
     for label, value in rows:
         g.append(form_row(m, y, W - 2 * m, rh, label, value, ink, inch(0.62), 20, sw))
@@ -177,7 +177,7 @@ def main():
     os.makedirs(PREVIEWS, exist_ok=True)
     for name, (w_in, h_in) in sizes.items():
         fa.render(os.path.join(OUT, name), os.path.join(PREVIEWS, name.replace(".svg", ".png")),
-                  int(w_in * 96), int(h_in * 96))
+                  int(w_in * 96), int(h_in * 96), fa.PREVIEW_SCALE)
         print("preview", name)
 
 

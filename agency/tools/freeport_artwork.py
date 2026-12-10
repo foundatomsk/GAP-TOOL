@@ -24,6 +24,8 @@ MOCKUPS = os.path.join(ROOT, "brands", "freeport", "assets", "mockups")
 PRODUCTS = os.path.join(ROOT, "brands", "freeport", "assets", "products")
 
 DPI = 300
+# Previews render at 2 x 96 = 192 px per inch, so a 3 in chest hit previews 576 px wide and reads sharp in decks.
+PREVIEW_SCALE = 2
 # The label's working name. Every print file, post and queue file is written with
 # these two strings, so a rename after the trademark search is a change here only.
 NAME = "FREEPORT"
@@ -92,6 +94,10 @@ def stamp(cx, cy, w, h, top, big, bottom, ink=RED, angle=-4, scale_text=1.0):
     return "\n".join(g)
 
 
+def circle_d(cx, cy, r):
+    return f"M {cx - r} {cy} a {r} {r} 0 1 0 {2 * r} 0 a {r} {r} 0 1 0 {-2 * r} 0 Z"
+
+
 def stud_mark(x, y, w, ink=RED, label=True):
     """House mark: a 2x4 stud grid in Freeport's own proportions (pitch 1, stud 0.62, plate margin 0.19)."""
     pitch = w / (4 + 2 * 0.19)
@@ -103,7 +109,8 @@ def stud_mark(x, y, w, ink=RED, label=True):
         for col in range(4):
             cx = x + margin + pitch * (col + 0.5)
             cy = y + margin + pitch * (row + 0.5)
-            g.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{ink}"/>')
+            # A stud seen from above: the top, a thin unprinted ring, the lip. One ink; the ring is the shirt.
+            g.append(f'<path fill-rule="evenodd" fill="{ink}" d="{circle_d(cx, cy, r)} {circle_d(cx, cy, r * 0.8)} {circle_d(cx, cy, r * 0.66)}"/>')
     if label:
         lbl = "STUD GRID · 2×4 · BILLUND · 55.7N 9.1E"
         g.append(text(x + plate_w / 2, y + plate_h + 0.36 * pitch, lbl,
@@ -345,37 +352,138 @@ TEE = ("M 180 230 L 330 150 Q 500 110 670 150 L 820 230 L 880 400 L 760 450 L 74
        "Q 500 920 260 880 L 260 400 L 240 450 L 120 400 Z")
 LONG = ("M 180 230 L 330 150 Q 500 110 670 150 L 820 230 L 900 720 L 780 760 L 740 420 L 740 880 "
         "Q 500 920 260 880 L 260 420 L 220 760 L 100 720 Z")
-HOOD = ("M 180 260 L 330 190 Q 500 150 670 190 L 820 260 L 880 430 L 760 480 L 740 430 L 740 900 "
-        "Q 500 940 260 900 L 260 430 L 240 480 L 120 430 Z")
-HOOD_BACK = "M 340 215 Q 360 70 500 60 Q 640 70 660 215 Z"
-HOOD_OPEN = "M 390 205 Q 500 150 610 205 Q 500 240 390 205 Z"
+# The hoodie has long sleeves, a ribbed hem and cuffs; the body keeps the tee's chest so the hit sits where the spec says.
+HOOD = ("M 170 270 L 330 190 Q 500 160 670 190 L 830 270 L 905 740 L 790 770 L 745 440 L 745 860 "
+        "L 745 900 Q 500 925 255 900 L 255 860 L 255 440 L 210 770 L 95 740 Z")
+HOOD_BACK = "M 330 225 Q 330 60 500 50 Q 670 60 670 225 Q 500 260 330 225 Z"
+HOOD_OPEN = "M 385 215 Q 395 105 500 98 Q 605 105 615 215 Q 500 250 385 215 Z"
 
 SHIRT_COLOURS = {"white": "#F4F3EF", "off-white": "#ECE7DA", "black": "#1B1B1B", "olive": "#6E7452", "sand": "#D6C7A8", "heather": "#9A9A96"}
 
 
+def shade(hex_colour, f):
+    """Darken (f < 1) or lighten (f > 1) a hex colour; used for rib, seams and the inside of the neck."""
+    c = [int(hex_colour[i:i + 2], 16) for i in (1, 3, 5)]
+    c = [min(255, int(v * f)) if f <= 1 else int(v + (255 - v) * (f - 1)) for v in c]
+    return "#" + "".join(f"{v:02X}" for v in c)
+
+
+def garment_layers(shape, colour, back=False):
+    """The garment drawn in two layers around the print: under it the body, rib, seams and cloth grain; over it the
+    folds and light, so the ink sits in the cloth and bends with it. Returns (under_svg, over_svg), 1000 x 1000."""
+    base = SHIRT_COLOURS[colour]
+    dark = colour in ("black",)
+    rib, seam, inside = shade(base, 0.9), shade(base, 0.82), shade(base, 0.62 if not dark else 0.55)
+    if dark:
+        rib, seam = shade(base, 1.06), shade(base, 1.22)
+    stitch = shade(base, 0.72) if not dark else shade(base, 1.35)
+    defs = f"""<defs>
+      <clipPath id="g"><path d="{shape}"/></clipPath>
+      <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="14"/></filter>
+      <filter id="softer" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="26"/></filter>
+      <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur stdDeviation="18"/></filter>
+      <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7"/>
+        <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 {0.10 if not dark else 0.22} 0"/></filter>
+      <linearGradient id="side" x1="0" x2="1" y1="0" y2="0">
+        <stop offset="0" stop-color="#000" stop-opacity=".10"/><stop offset=".22" stop-color="#000" stop-opacity="0"/>
+        <stop offset=".78" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient>
+    </defs>"""
+    u = [defs]
+    # shadow on the ground, then the hood behind the shoulders
+    u.append(f'<path d="{shape}" fill="#000" opacity=".16" filter="url(#shadow)" transform="translate(6 14)"/>')
+    if shape == HOOD:
+        u.append(f'<path d="{HOOD_BACK}" fill="{shade(base, 0.94)}" stroke="{seam}" stroke-width="2"/>')
+        u.append(f'<path d="M 500 52 L 500 {150 if back else 96}" stroke="{seam}" stroke-width="2"/>')
+    u.append(f'<path d="{shape}" fill="{base}" stroke="{seam}" stroke-width="2"/>')
+    u.append(f'<rect width="1000" height="1000" filter="url(#grain)" clip-path="url(#g)"/>')
+    # neck: front shows the inside of the back neck and a rib band; the back shows a shallow rib
+    if shape == HOOD:
+        if not back:
+            u.append(f'<path d="{HOOD_OPEN}" fill="{inside}"/>')
+            u.append(f'<path d="M 385 215 Q 500 250 615 215" fill="none" stroke="{rib}" stroke-width="14"/>')
+    elif back:
+        u.append(f'<path d="M 402 140 Q 500 170 598 140" fill="none" stroke="{rib}" stroke-width="16" stroke-linecap="round"/>')
+        u.append(f'<path d="M 404 150 Q 500 180 596 150" fill="none" stroke="{stitch}" stroke-width="1.6" stroke-dasharray="5 4"/>')
+    else:
+        u.append(f'<path d="M 404 139 Q 500 214 596 139 Q 500 160 404 139 Z" fill="{inside}"/>')
+        u.append(f'<path d="M 398 136 Q 500 226 602 136" fill="none" stroke="{rib}" stroke-width="18" stroke-linecap="round"/>')
+        u.append(f'<path d="M 392 142 Q 500 240 608 142" fill="none" stroke="{stitch}" stroke-width="1.6" stroke-dasharray="5 4"/>')
+    # armhole seams: set-in sleeves
+    if shape == TEE:
+        arm = [("M 262 398 Q 250 300 268 196", 1), ("M 738 398 Q 750 300 732 196", 1)]
+        hems = ["M 136 388 L 248 432", "M 864 388 L 752 432"]
+    elif shape == HOOD:
+        arm = [("M 257 440 Q 244 340 262 252", 1), ("M 743 440 Q 756 340 738 252", 1)]
+        hems = ["M 116 704 L 204 727", "M 884 704 L 796 727"]
+    else:
+        arm = [("M 262 420 Q 246 310 262 206", 1), ("M 738 420 Q 754 310 738 206", 1)]
+        hems = ["M 112 700 L 228 738", "M 888 700 L 772 738"]
+    for d, _ in arm:
+        u.append(f'<path d="{d}" fill="none" stroke="{seam}" stroke-width="2.4"/>')
+    for d in hems:
+        u.append(f'<path d="{d}" fill="none" stroke="{stitch}" stroke-width="1.8" stroke-dasharray="6 5"/>')
+    if shape == HOOD:
+        # ribbed hem band and the kangaroo pocket (front only)
+        u.append(f'<path d="M 255 860 Q 500 885 745 860" fill="none" stroke="{seam}" stroke-width="2.4"/>')
+        for x in range(270, 740, 9):
+            u.append(f'<line x1="{x}" y1="{866 + 0.00009 * (x - 500) ** 2 * -1 + 12}" x2="{x}" y2="{900 + -0.00006 * (x - 500) ** 2 + 6}" stroke="{rib}" stroke-width="2"/>')
+        if not back:
+            u.append(f'<path d="M 340 845 L 365 700 Q 500 682 635 700 L 660 845" fill="none" stroke="{seam}" stroke-width="2.4"/>')
+            u.append(f'<path d="M 346 842 L 370 708 Q 500 690 630 708 L 654 842" fill="none" stroke="{stitch}" stroke-width="1.6" stroke-dasharray="5 4"/>')
+            # drawcords with aglets
+            for x0, x1 in ((455, 448), (545, 552)):
+                u.append(f'<path d="M {x0} 232 Q {x0 - 4 if x0 < 500 else x0 + 4} 300 {x1} 365" fill="none" stroke="{shade(base, 0.8 if not dark else 1.5)}" stroke-width="7" stroke-linecap="round"/>')
+                u.append(f'<line x1="{x1}" y1="360" x2="{x1}" y2="384" stroke="{shade(base, 0.55 if not dark else 1.7)}" stroke-width="8" stroke-linecap="round"/>')
+        # cuffs
+        for d in ("M 95 740 L 210 770 L 202 735 L 103 708 Z", "M 905 740 L 790 770 L 798 735 L 897 708 Z"):
+            u.append(f'<path d="{d}" fill="{rib}" stroke="{seam}" stroke-width="1.6"/>')
+    else:
+        # bottom hem stitch
+        u.append(f'<path d="M 262 858 Q 500 896 738 858" fill="none" stroke="{stitch}" stroke-width="1.8" stroke-dasharray="6 5"/>')
+        if shape == LONG:
+            for d in ("M 100 720 L 220 760 L 226 728 L 108 690 Z", "M 900 720 L 780 760 L 774 728 L 892 690 Z"):
+                u.append(f'<path d="{d}" fill="{rib}" stroke="{seam}" stroke-width="1.6"/>')
+    # over the print: folds and light, clipped to the garment
+    o = [defs.replace('id="', 'id="o')
+         .replace("url(#", "url(#o")]
+    o.append('<g clip-path="url(#og)">')
+    o.append('<rect width="1000" height="1000" fill="url(#oside)"/>')
+    folds = [("M 300 430 Q 360 600 330 860", 34, .10), ("M 690 440 Q 640 620 680 860", 30, .09),
+             ("M 470 560 Q 500 700 455 880", 26, .06), ("M 270 250 Q 330 300 360 400", 22, .07)]
+    lights = [("M 395 300 Q 430 520 400 820", 46, .30), ("M 610 330 Q 590 560 625 820", 40, .22)]
+    for d, w, a in folds:
+        o.append(f'<path d="{d}" fill="none" stroke="#000" stroke-width="{w}" opacity="{a * (0.6 if dark else 0.8)}" filter="url(#osoft)"/>')
+    for d, w, a in lights:
+        o.append(f'<path d="{d}" fill="none" stroke="#fff" stroke-width="{w}" opacity="{a * (0.2 if dark else 0.45)}" filter="url(#osofter)"/>')
+    o.append("</g>")
+    return "\n".join(u), "\n".join(o)
+
+
 def mockup(name, shape, colour, prints, title):
     """prints: list of (svg filename, x, y, w) in a 1000-wide garment space where the garment is ~20 in wide => 50 px/in."""
-    hood = f'<path d="{HOOD_BACK}" fill="{SHIRT_COLOURS[colour]}" stroke="#00000022" stroke-width="2"/>' if shape == HOOD else ""
-    hood_open = f'<path d="{HOOD_OPEN}" fill="#00000033"/>' if shape == HOOD else ""
+    under, over = garment_layers(shape, colour, back=name.endswith("-back"))
+    # Ink on a pale shirt takes the cloth's shading (multiply); on a dyed shirt plastisol sits on top, opaque.
+    blend = "multiply" if colour in ("white", "off-white") else "normal"
     imgs = "".join(
         f'<img src="../../print/{p[0]}" style="position:absolute;left:{p[1]}px;top:{p[2]}px;width:{p[3]}px;'
-        f'transform:rotate({p[4] if len(p) > 4 else 0}deg);transform-origin:0 0">' for p in prints)
+        f'transform:rotate({p[4] if len(p) > 4 else 0}deg);transform-origin:0 0;mix-blend-mode:{blend};opacity:.94">' for p in prints)
     html = f"""<!doctype html><html><head><meta charset="utf-8"><style>
     body{{margin:0;background:#E9E7E1;width:1000px;height:1000px;font-family:{MONO};}}
-    .stage{{position:relative;width:1000px;height:1000px}}
+    .stage{{position:relative;width:1000px;height:1000px;isolation:isolate}}
     .cap{{position:absolute;left:24px;top:20px;font-size:18px;color:#5E5E58;letter-spacing:.1em;text-transform:uppercase}}
+    svg.l{{position:absolute;left:0;top:0}}
     </style></head><body><div class="stage">
-    <svg width="1000" height="1000" viewBox="0 0 1000 1000" style="position:absolute;left:0;top:0">
-      {hood}<path d="{shape}" fill="{SHIRT_COLOURS[colour]}" stroke="#00000022" stroke-width="2"/>{hood_open}
-    </svg>{imgs}<div class="cap">{title} · {colour} · flat mockup, 50 px per inch</div></div></body></html>"""
+    <svg class="l" width="1000" height="1000" viewBox="0 0 1000 1000">{under}</svg>{imgs}
+    <svg class="l" width="1000" height="1000" viewBox="0 0 1000 1000" style="mix-blend-mode:{'multiply' if blend == 'multiply' else 'normal'}">{over}</svg>
+    <div class="cap">{title} · {colour} · flat mockup, 50 px per inch</div></div></body></html>"""
     path = os.path.join(MOCKUPS, name + ".html")
     with open(path, "w", encoding="utf-8") as f:
         f.write(rename(html))
     return path
 
 
-def render(src, dst, w, h):
-    subprocess.run(["node", os.path.join(HERE, "render_asset.js"), src, dst, str(w), str(h)], check=True,
+def render(src, dst, w, h, scale=1):
+    subprocess.run(["node", os.path.join(HERE, "render_asset.js"), src, dst, str(w), str(h), str(scale)], check=True,
                    stdout=subprocess.DEVNULL)
 
 
@@ -399,7 +507,7 @@ def main():
     os.makedirs(PREVIEWS, exist_ok=True)
     os.makedirs(MOCKUPS, exist_ok=True)
     for name, (w_in, h_in) in sizes.items():
-        render(os.path.join(OUT, name), os.path.join(PREVIEWS, name.replace(".svg", ".png")), int(w_in * 96), int(h_in * 96))
+        render(os.path.join(OUT, name), os.path.join(PREVIEWS, name.replace(".svg", ".png")), int(w_in * 96), int(h_in * 96), PREVIEW_SCALE)
         print("preview", name)
     # 50 px per inch; a 3 in hit = 150 px; left chest at about (300, 330); back form at centre
     specs = [

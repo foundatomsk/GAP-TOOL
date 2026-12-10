@@ -8,7 +8,7 @@
 <rect x="54.0" y="360.0" width="492.0" height="74" rx="0" ry="0" fill="none" stroke="#C4161C" stroke-width="3"/>
 <line x1="240.0" y1="360.0" x2="240.0" y2="434.0" stroke="#C4161C" stroke-width="3"/>
 <text x="70.0" y="405.88" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14.399999999999999" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="1.6" >PIECE</text>
-<text x="256.0" y="407.36" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="20" font-weight="400" fill="#C4161C" text-anchor="start" letter-spacing="0" >001-04 Stud tee</text>
+<text x="256.0" y="407.36" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="20" font-weight="400" fill="#C4161C" text-anchor="start" letter-spacing="0" >Stud tee</text>
 <rect x="54.0" y="434.0" width="492.0" height="74" rx="0" ry="0" fill="none" stroke="#C4161C" stroke-width="3"/>
 <line x1="240.0" y1="434.0" x2="240.0" y2="508.0" stroke="#C4161C" stroke-width="3"/>
 <text x="70.0" y="479.88" font-family="'IBM Plex Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14.399999999999999" font-weight="500" fill="#C4161C" text-anchor="start" letter-spacing="1.6" >STYLE</text>
