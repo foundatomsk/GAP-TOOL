@@ -36,6 +36,7 @@ Full table and sources: `../../../research/2026-12-10-freeport-runner-names.md`.
 3. Should we file intent-to-use now on the chosen name, before the February drop, or file on use after?
 4. Class 35 now or later?
 5. Any issue with the words CUSTOMS DECLARATION, PORT OF ENTRY, CLEARED, BONDED, MANIFEST used descriptively on garments as part of the design (a customs-form motif), separate from the label name?
+6. (Optional, separate matter.) The garments carry "designed by a model, cleared by a person" inside the neck, and our product images are drawings captioned as renders. Does New York's AI advertising disclosure law (effective June 2026) ask anything more of us? See `../../../research/2026-12-10-ai-disclosure.md`.
 
 ## 4. The two held pieces (separate question)
 

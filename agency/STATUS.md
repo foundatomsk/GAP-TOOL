@@ -80,6 +80,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Reels: a deterministic CSS-animation renderer and the first two clips
 - 2026-12-10 tee_data.py: the Tee Design Breakdown numbers recomputed from the CSV
 - 2026-12-10 Outreach skill gains a vet mode; client template gains intake and handoff
 - 2026-12-10 Small-shop leads vetted from press: two parked, eight with a specific gap
@@ -87,4 +88,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Freeport: clearance brief and draft email for the trademark lawyer
 - 2026-12-10 Grid preview: each account's Instagram queue laid out as its profile grid
 - 2026-12-10 Brand-side leads vetted from press: four parked, six with a specific gap
-- 2026-12-10 Platform-changes brief: Graph API version pin, grid crop, Squarespace API
