@@ -31,5 +31,7 @@ concept (`../decks/drop-001-popup/`) promises, same ink, same forms.
 | `popup/desk-sign.svg` | 12 x 4 in | DECLARATIONS, for a brass rail holder | card, one colour |
 | `popup/stamp-declared.svg` | 2.5 x 1.5 in | rubber-stamp die artwork, DECLARED with the date | self-inking stamp, red; die cut from the SVG |
 | `popup/wall-form.md` | 1.67 x 2 m | how the 001-03 back form is printed for the wall | large-format, one colour |
+| `popup/ledger-ports.md` | letter, 6 pages | the ledger's coordinate pages, 74 ports A to Z | text; set in Plex Mono when the name clears |
+| `../decks/drop-001-popup/run-of-show.md` | | the day plan, kit list, people and counts for the desk | internal |
 
 Nothing is a cost estimate. The name must clear before any of it is printed.
