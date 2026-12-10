@@ -13,6 +13,8 @@
 | Shipping: the carrier and the return-label cost for the policies page (`research/2026-12-10-shipping.md` points at USPS Ground Advantage through a label service) | Leo | open, before 9 Feb |
 | Tax: Certificate of Authority applied for (20 days before the first sale); an accountant to confirm `research/2026-12-10-sales-tax.md` | Leo | open, before 11 Jan |
 | Whether the printer may be named in replies (`copy/replies.md`) | Leo + printer | open, after the quote |
+| Drop 002: yes to draw; the stripe widths in `drop-002.md` and the four March declaration posts are by eye until the awning, sock, strap and tape are measured | Leo, then agency | open |
+| Drop 002 ink is ledger blue; the four March posts draw the orders in Drop 001 red until that palette is set | agency, after the yes | open |
 
 ## Legal paths for the two logo pieces
 1. **One-of-one, not for sale.** Gifts, editorial, shoot samples. The idea is the marketing; the stud tee and declaration tee carry the sales.
