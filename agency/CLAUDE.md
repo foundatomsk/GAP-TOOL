@@ -105,7 +105,7 @@ a typo you noticed, agree terms or pay anyone, or contact someone in
 ## Where things go
 
 - A new lead: a row in `pipeline/leads.md`.
-- A new client: `python3 tools/new_client.py "Name"` (copies `clients/_template/`: intake questions, brief, status, the five client emails, handoff checklist, `brand.yaml` for the one-page guide via `tools/brand_guide.py --client` and the three post templates via `tools/client_templates.py --client`).
+- A new client: `python3 tools/new_client.py "Name"` (copies `clients/_template/`: intake questions, brief, status, the five client emails, handoff checklist, the Studio Monthly and store set-up sheets, `brand.yaml` for the one-page guide via `tools/brand_guide.py --client` and the three post templates via `tools/client_templates.py --client`).
 - A post idea: a file in `marketing/instagram/queue/` using the template.
 - A research finding: a dated file in `research/`.
 - A decision or lesson: `goals/decisions.md`, one line each, dated.
@@ -115,7 +115,7 @@ a typo you noticed, agree terms or pay anyone, or contact someone in
 
 ## How to work
 
-- Use the skills: `/post`, `/outreach`, `/deck`, `/research`, `/weekly-review`,
+- Use the skills: `/client`, `/post`, `/outreach`, `/deck`, `/research`, `/weekly-review`,
   `/sync-store`. They encode how we do each job.
 - Fan out to the agents in `.claude/agents/` for parallel work, then assemble.
 - Leave every job with a status line at the end of the relevant `status.md` or

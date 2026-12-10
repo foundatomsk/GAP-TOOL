@@ -36,7 +36,7 @@ def main():
         src = os.path.join(TEMPLATE, f)
         if not os.path.isfile(src):
             continue
-        text = open(src, encoding="utf-8").read().replace("_(client)_", name).replace("_(name)_", name).replace("_(date)_", date.today().strftime("%-d %B %Y"))
+        text = open(src, encoding="utf-8").read().replace("_(client)_", name).replace("_(name)_", name).replace("_(date)_", date.today().strftime("%-d %B %Y")).replace("_(month)_", date.today().strftime("%B %Y"))
         if f == "status.md":
             text = re.sub(r"- YYYY-MM-DD: .*", f"- {date.today().isoformat()}: Folder opened. Next: intake call, then brief.md and the quote. Ball: agency.", text)
         with open(os.path.join(dest, f), "w", encoding="utf-8") as fh:
