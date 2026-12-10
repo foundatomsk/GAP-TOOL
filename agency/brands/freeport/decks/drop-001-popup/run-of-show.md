@@ -74,6 +74,13 @@ Results go in `marketing/campaigns/2027-02-drop-001/results.md` with the launch 
 
 - Format: market table, borrowed window, or inside a stockist (deck, slide 8). The stockist route puts sales on their
   till; Third of June (801 Greenwich St) is the one stockist candidate close enough to carry the kit by hand.
+- Hosts, from `research/2026-12-10-popup-hosts.md` (excerpts, re-read live before any fee): Grand Bazaar NYC runs every
+  Sunday, indoor 6 ft space $85 plus a $50 registration, Certificate of Authority on file; Artists & Fleas Williamsburg
+  runs every February weekend at $600 a weekend on membership terms with a four-week deposit; a rented window starts
+  around $567 to $650 a day downtown with three- to seven-day minimums. A restaurant or stockist room costs nothing
+  and is the format Who Decides War used in July 2026.
+- Paperwork with a lead time: the New York State Certificate of Authority (free, apply at least 20 days before the
+  first sale, must be displayed on the table) and a short-term liability certificate naming the host.
 - Host and date: approach only after the name clears and the print run date is firm (`production.md`, 1 February).
 - Permits, fire, insurance: the host's; ask once, in writing.
 - Photography of visitors: none without asking, and the reel shows hands and cards, not faces.

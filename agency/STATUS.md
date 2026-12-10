@@ -39,7 +39,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: Studio queue to 24 (a 24 Feb studio post on what the model is not allowed to do; the one-typeface teach reel on 26 Feb). Freeport unchanged at 20.
+- **freeport**: 2026-12-10: Pop-up hosts researched (`research/2026-12-10-popup-hosts.md`): Grand Bazaar Sundays at $85 a space, Artists & Fleas Williamsburg at $600 a weekend, windows from about $567 a day, Certificate of Authority 20 days ahead; folded into the run of show. All from excerpts; re-read live before any fee.
   (`brands/freeport/status.md`)
 
 ## Instagram queue
@@ -84,6 +84,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Studio queue to 24 posts: the not-allowed list and the one-typeface reel
 - 2026-12-10 Gap Tool demo GIF for the site page; ai_generated field documented and checked
 - 2026-12-10 Stockist email draft; check.sh smoke-runs the day list, calendar and rename
 - 2026-12-10 Press outlet list by angle with evidence and a proposed order
@@ -91,4 +92,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Queue check warns on a gap over a week; today.py gains --week
 - 2026-12-10 Proposed size grade for Drop 001 around the M anchors
 - 2026-12-10 Sample client folder: the template filled for a fictional bakery
-- 2026-12-10 One-page brand guide: brand/guide.pdf from the brand facts

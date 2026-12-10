@@ -33,6 +33,7 @@ promoted or dropped.
 - ~~2026-12-10: **Studio teach reels**~~ three rendered 10 Dec (contrast 16 Jan, three photos 20 Feb, one typeface 26 Feb after a 24 Feb studio post). Number: three of three.
 - ~~2026-12-10: **Drop 002 stripe-order diagrams**~~ drawn 10 Dec (`brands/freeport/print/drop-002/stripe-orders.svg`). Number: one page.
 - ~~2026-12-10: **First-touch prep per vetted lead**~~ written 10 Dec (`pipeline/first-touch-prep.md`, 12 blocks, Monshe held at verify). Number: one block per lead.
+- ~~2026-12-10: **Pop-up hosts brief**~~ researched 10 Dec (`research/2026-12-10-popup-hosts.md`: two February markets, window platforms, the Certificate of Authority lead time). Number: one brief.
 - 2026-12-10: **A mock post per cleared lead**, once Leo clears a batch (W50 target 3): one image each in the lead's own words, labelled as a sample. Number: one per cleared lead.
 
 ## Blocked on Leo
@@ -41,6 +42,7 @@ promoted or dropped.
 - 2026-12-10: Store sync (needs the Squarespace key and the name): six products pushed as drafts.
 - 2026-12-10: Printer quotes (needs the yes per piece; shortlist of 8 printers and 4 label makers in `research/2026-12-10-printers.md`): three quotes by 8 January.
 - 2026-12-10: Studio feed photos from the case studies (needs client photo permission).
+- 2026-12-10: Customs Desk booking (needs the name, then a format and host from Leo; hosts and fees in `research/2026-12-10-popup-hosts.md`, the day in `brands/freeport/decks/drop-001-popup/run-of-show.md`): one host approached, by 15 January.
 
 ## Dropped
 - (none yet)
