@@ -32,7 +32,7 @@ FP_FONTS = ('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?fami
             '&family=IBM+Plex+Mono:wght@400;500&display=swap">')
 
 
-def freeport_stamp_lands():
+def label_stamp_lands():
     rows = [("Port", "New York, NY"), ("Carrier", "Freeport · High Tide Studios"), ("Declarant", "A model"),
             ("Cleared by", "A person"), ("Date", "11 Feb 2027")]
     row_html = "".join(
@@ -115,7 +115,7 @@ html,body{{margin:0;width:{W}px;height:{H}px;background:var(--paper);color:var(-
 </div></body></html>"""
 
 
-def freeport_coordinates():
+def label_coordinates():
     lines = [("Stud grid", "Billund", "55.7N 9.1E"), ("Thank-you bag", "Bronx", "40.8N 73.9W"),
              ("Wrapper fold", "Shinjuku", "35.7N 139.7E"), ("Danfo stripe", "Lagos", "6.5N 3.4E"),
              ("Cargo manifest", "Rotterdam", "51.9N 4.5E"), ("Customs stamp", "New York", "40.7N 74.0W")]
@@ -180,7 +180,7 @@ html,body{{margin:0;width:{W}px;height:{H}px;background:var(--paper);color:var(-
 </div></body></html>"""
 
 
-def freeport_six_pieces():
+def label_six_pieces():
     pieces = [("001-03", "Declaration tee", "001-03-front.png"), ("001-03", "Declaration tee, back", "001-03-back.png"),
               ("001-04", "Stud tee", "001-04-front.png"), ("001-05", "Manifest long sleeve", "001-05-front.png"),
               ("001-06", "Bonded hoodie", "001-06-front.png"), ("001", "Cleared", None)]
@@ -215,9 +215,70 @@ html,body{{margin:0;width:{W}px;height:{H}px;background:var(--paper);color:var(-
 </div></body></html>"""
 
 
+STUDIO_CSS = """:root{{--ink:#141414;--paper:#f4efe6;--accent:#d8321f;--mute:#7a756d;--field:#e4ddd0;
+--display:'Helvetica Neue',Helvetica,Arial,sans-serif;--mono:'SF Mono',Menlo,Consolas,monospace}}
+html,body{{margin:0;width:{W}px;height:{H}px;background:var(--paper);color:var(--ink);overflow:hidden}}
+.post{{position:relative;width:{W}px;height:{H}px;padding:110px 90px;box-sizing:border-box}}
+.label{{font:500 24px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}}
+.hook{{margin-top:50px;font:700 104px/.98 var(--display);letter-spacing:-.03em}}
+.hook em{{font-style:normal;color:var(--accent)}}
+.cap{{position:absolute;left:90px;right:90px;top:1290px;font:400 44px/1.35 Georgia,'Times New Roman',serif;animation:cap 6s both}}
+.cap b{{display:block;font:500 24px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-top:30px}}
+.foot{{position:absolute;left:90px;right:90px;bottom:90px;display:flex;justify-content:space-between;font:500 20px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}}
+.foot b{{color:var(--ink)}}
+@keyframes cap{{0%,70%{{opacity:0}}78%,100%{{opacity:1}}}}"""
+
+
+def studio_contrast():
+    # a shop sign in grey on light grey; the ink darkens and the ground warms, and the sign reads
+    return f"""<!doctype html><html><head><meta charset="utf-8"><style>{STUDIO_CSS.format(W=W, H=H)}
+.sign{{position:absolute;left:90px;top:600px;width:900px;height:600px;display:flex;align-items:center;justify-content:center;text-align:center;
+font:700 120px/1 var(--display);letter-spacing:-.02em;animation:ground 6s both}}
+.sign span{{animation:ink 6s both;border:14px solid;padding:40px 60px;animation-name:ink}}
+.meter{{position:absolute;left:90px;top:1230px;font:500 24px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}}
+.meter i{{font-style:normal;color:var(--accent);animation:ratio 6s step-end both}}
+@keyframes ground{{0%,30%{{background:#d9d6cf}}70%,100%{{background:#f4efe6}}}}
+@keyframes ink{{0%,30%{{color:#a6a39c;border-color:#a6a39c}}70%,100%{{color:#141414;border-color:#141414}}}}
+@keyframes ratio{{0%{{opacity:1}}100%{{opacity:1}}}}
+</style></head><body><div class="post">
+<div class="label">Teach · 01</div>
+<div class="hook">Your sign is fine.<br>The <em>contrast</em> is not.</div>
+<div class="sign"><span>OPEN<br>DAILY</span></div>
+<div class="meter">Grey on grey reads on a screen. Dark ink on warm paper reads on the street.</div>
+<div class="cap">Dark ink on a warm paper tone fixes most signs without touching the logo.<b>One rule a week · for small shops</b></div>
+<div class="foot"><span><b>High Tide Studios</b></span><span>New York</span></div>
+</div></body></html>"""
+
+
+def studio_three_photos():
+    # three frames arrive one by one: the object alone, the object for scale, the detail
+    return f"""<!doctype html><html><head><meta charset="utf-8"><style>{STUDIO_CSS.format(W=W, H=H)}
+.row{{position:absolute;left:90px;top:620px;width:900px;display:flex;gap:24px}}
+.ph{{flex:1;aspect-ratio:3/4;background:#fff;border:2px solid var(--field);position:relative;animation:in 6s both;overflow:hidden}}
+.ph .n{{position:absolute;left:16px;top:14px;font:500 22px/1 var(--mono);color:var(--accent)}}
+.ph .t{{position:absolute;left:16px;right:16px;bottom:16px;font:500 20px/1.25 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}}
+.cup{{position:absolute;left:50%;top:46%;width:120px;height:140px;margin:-70px 0 0 -60px;background:var(--ink);border-radius:8px 8px 40px 40px}}
+.hand{{position:absolute;left:30%;top:60%;width:170px;height:200px;background:var(--field);border-radius:60px 60px 20px 20px;transform:rotate(-20deg)}}
+.hand .cup{{left:60%;top:30%;width:90px;height:105px;margin:-52px 0 0 -45px}}
+.detail{{position:absolute;left:-40%;top:-30%;width:180%;height:180%;background:var(--ink);border-radius:5% 5% 20% 20%}}
+.detail i{{position:absolute;left:52%;top:62%;width:80px;height:6px;background:var(--accent)}}
+@keyframes in{{0%{{opacity:0;transform:translateY(20px)}}8%{{opacity:1;transform:none}}100%{{opacity:1;transform:none}}}}
+</style></head><body><div class="post">
+<div class="label">Teach · 08</div>
+<div class="hook">Every product page<br>needs <em>three</em> photos.</div>
+<div class="row">
+<div class="ph" style="animation-delay:.4s"><div class="n">01</div><div class="cup"></div><div class="t">Alone, on paper, straight on</div></div>
+<div class="ph" style="animation-delay:1.8s"><div class="n">02</div><div class="hand"><div class="cup"></div></div><div class="t">In a hand, for scale</div></div>
+<div class="ph" style="animation-delay:3.2s"><div class="n">03</div><div class="detail"><i></i></div><div class="t">The detail that costs the money</div></div>
+</div>
+<div class="cap">Under three, the buyer has a question. Over three is a choice.<b>One rule a week · for small shops</b></div>
+<div class="foot"><span><b>High Tide Studios</b></span><span>New York</span></div>
+</div></body></html>"""
+
+
 REELS = [
     dict(account="freeport", slug="2027-02-06-freeport-bonded-the-stamp-lands", pillar="bonded",
-         out_dir=os.path.join(ROOT, "brands", "freeport", "assets", "reels"), name="the-stamp-lands", html=freeport_stamp_lands,
+         out_dir=os.path.join(ROOT, "brands", "freeport", "assets", "reels"), name="the-stamp-lands", html=label_stamp_lands,
          alt="A customs form fills in line by line on paper, a red CLEARED stamp lands at a tilt, then the drop date appears.",
          hashtags="#freeport #drop001 #customsdeclaration #oneink #newyork",
          caption="Paperwork, then the stamp.\n\nThe form fills in. The stamp lands. Thursday 11 February, 11:00 New York.\n\nThe list gets the link an hour early; link in bio.",
@@ -229,7 +290,7 @@ REELS = [
          caption="Drag the space, not the boxes.\n\nInDesign has a gap tool. Illustrator did not. Ours moves the gap and resizes the neighbours, or widens it, in one drag.\n\nFree when it ships. Ask in the comments.",
          note="Studio reel 01; the demo is a drawing of the tool, not a screen recording. Replace with a real capture once the plug-in is built."),
     dict(account="freeport", slug="2027-01-30-freeport-declaration-the-ledger", pillar="declaration",
-         out_dir=os.path.join(ROOT, "brands", "freeport", "assets", "reels"), name="the-ledger", html=freeport_coordinates,
+         out_dir=os.path.join(ROOT, "brands", "freeport", "assets", "reels"), name="the-ledger", html=label_coordinates,
          alt="A ledger on paper fills in six lines, each naming an object, a city and its coordinates in red: Billund, the Bronx, Shinjuku, Lagos, Rotterdam, New York.",
          hashtags="#freeport #declaration #coordinates #oneink #newyork",
          caption="Six lines, six ports.\n\nEvery reference on Drop 001, with where it came from and its coordinates. The label at the hem says the same.\n\nThe list is in the bio.",
@@ -241,11 +302,23 @@ REELS = [
          caption="Give the eye one edge.\n\nCentred text has nowhere to return to. Set it left, line it up with one other thing on the page, and it reads as designed.\n\nOne rule a week. Save this one.",
          note="Studio reel 02, the motion version of the 29 Jan teach post."),
     dict(account="freeport", slug="2027-02-13-freeport-cleared-six-pieces", pillar="cleared",
-         out_dir=os.path.join(ROOT, "brands", "freeport", "assets", "reels"), name="six-pieces", html=freeport_six_pieces,
+         out_dir=os.path.join(ROOT, "brands", "freeport", "assets", "reels"), name="six-pieces", html=label_six_pieces,
          alt="Five product renders of Drop 001, one per second: the Declaration tee front and back, the Stud tee, the Manifest long sleeve, the Bonded hoodie, then a red CLEARED stamp.",
          hashtags="#freeport #drop001 #cleared #oneink #newyork",
          caption="Six seconds, the whole drop.\n\nDrop 001 is out. One red ink, printed in New York, every reference declared at the hem. What is left is in the bio.",
          note="Renders stand in until sample photography; silent. Not posted until the name clears."),
+    dict(account="studio", slug="2027-01-16-teach-contrast-reel", pillar="teach",
+         out_dir=os.path.join(ROOT, "marketing", "instagram", "assets"), name="2027-01-16-teach-contrast-reel", html=studio_contrast,
+         alt="A shop sign reading Open Daily in grey on light grey slowly turns to dark ink on warm paper and becomes readable.",
+         hashtags="#smallbusinessdesign #signage #designtips #shoplocal #contrast",
+         caption="Your sign is fine. The contrast is not.\n\nGrey on light grey reads on your screen and vanishes on the street. Dark ink on a warm paper tone fixes most signs without touching the logo.\n\nSend a photo of yours; one line back.",
+         note="Studio reel 03, the motion version of the 6 Jan teach post."),
+    dict(account="studio", slug="2027-02-20-teach-three-photos-reel", pillar="teach",
+         out_dir=os.path.join(ROOT, "marketing", "instagram", "assets"), name="2027-02-20-teach-three-photos-reel", html=studio_three_photos,
+         alt="Three photo frames appear one after another: a cup alone on paper, the cup in a hand for scale, and a close crop of its detail with a red mark.",
+         hashtags="#smallbusinessdesign #productphotography #ecommerce #designtips #shoplocal",
+         caption="Every product page needs three photos.\n\nThe object alone on paper, straight on. The object in a hand for scale. The detail that costs the money. Under three, the buyer has a question; over three is a choice.\n\nTag a shop that nails it.",
+         note="Studio reel 04, the motion version of the 22 Jan teach post; drawn placeholders, not photos."),
 ]
 
 

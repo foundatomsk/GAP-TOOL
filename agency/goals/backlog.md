@@ -30,7 +30,7 @@ promoted or dropped.
 - ~~2026-12-10: **February studio posts**~~ five added 10 Dec. Number: studio February at nine.
 - ~~2026-12-10: **Platform and AI-disclosure briefs**~~ written 10 Dec (`research/`). Number: two briefs, one tool fix (Graph API pin).
 - ~~2026-12-10: **A third Freeport reel for drop week**~~ rendered 10 Dec (six pieces, queued 13 Feb). Number: one reel.
-- 2026-12-10: **Studio teach reels** for the January teach posts (contrast, one typeface, three photos) as motion versions. Number: three reels.
+- ~~2026-12-10: **Studio teach reels**~~ two rendered 10 Dec (contrast 16 Jan, three photos 20 Feb); the one-typeface reel waits for a slot that does not put teach twice in a row. Number: two of three.
 - ~~2026-12-10: **Drop 002 stripe-order diagrams**~~ drawn 10 Dec (`brands/freeport/print/drop-002/stripe-orders.svg`). Number: one page.
 - 2026-12-10: **A mock post per cleared lead**, once Leo clears a batch (W50 target 3): one image each in the lead's own words, labelled as a sample. Number: one per cleared lead.
 
