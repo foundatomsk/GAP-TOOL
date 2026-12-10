@@ -39,7 +39,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: Quote pack written (`quotes/`: printer RFQ with the twelve questions and the attachment list, label RFQ, blank comparison with a landed-cost table). Leo sends three of each after the name clears; nothing sent.
+- **freeport**: 2026-12-10: Client email templates added to the template folder (`clients/_template/emails.md`: scope and quote, kickoff, first look, handoff, a month on); the AI part is said in the first one.
   (`brands/freeport/status.md`)
 
 ## Instagram queue
@@ -83,6 +83,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Drop 001 quote pack: printer and label RFQs, blank comparison
 - 2026-12-10 Freeport drop-week stories: six 1080 x 1920 frames for hand posting
 - 2026-12-10 First-touch prep: one block per vetted lead
 - 2026-12-10 Studio about page copy: the AI part first, two routes
@@ -90,4 +91,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Calendar preview: the queue as month grids per account
 - 2026-12-10 today.py: the day's list in one screen
 - 2026-12-10 Two studio teach reels; rename tool covers reels and studio posts
-- 2026-12-10 Printer shortlist, Drop 002 stripe-order spec page, and the six-pieces reel
