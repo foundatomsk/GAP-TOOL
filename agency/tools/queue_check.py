@@ -17,7 +17,8 @@ Rules (CLAUDE.md, marketing/instagram/content-pillars.md, brand/sizes.md):
   caption: hook line 8 words or fewer, no exclamation marks, no hype words,
            under 2,200 characters, ends with an ask (a line with a verb)
   schedule: no pillar twice in a row on the same account, one post per
-            account per day, nothing dated in the past once approved
+            account per day, no gap over 7 days on an account, nothing dated
+            in the past once approved
 """
 import glob
 import os
@@ -37,6 +38,7 @@ STATUSES = {"draft", "approved", "published"}
 HYPE = ["elevate", "unleash", "seamless", "game-changing", "game changing", "next level", "unlock",
         "revolutionary", "disrupt", "synergy", "empower", "effortless"]
 SIZES = {(1080, 1350), (1080, 1080), (1080, 1920)}
+MAX_GAP_DAYS = 7   # schedule warning: longer than this between two posts on one account
 
 
 def png_size(path):
@@ -161,6 +163,13 @@ def schedule_checks(items):
                 out.append((path, f"two {account} posts on {d}"))
             if pillar == last_pillar and account == "studio":
                 out.append((path, f"pillar '{pillar}' twice in a row on {account}"))
+            if last_date:
+                try:
+                    gap = (date.fromisoformat(str(d)) - date.fromisoformat(str(last_date))).days
+                except ValueError:
+                    gap = 0
+                if gap > MAX_GAP_DAYS:
+                    out.append((path, f"{gap} days since the previous {account} post ({last_date}); the feed goes quiet past {MAX_GAP_DAYS}"))
             last_pillar, last_date = pillar, d
     return out
 

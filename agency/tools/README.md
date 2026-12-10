@@ -37,7 +37,7 @@ Setup once credentials exist:
 
 ## today.py
 
-`python3 tools/today.py [date]` prints the day's list: the routine that runs today, posts due today and tomorrow (flagging drafts that will not publish), leads whose next action is due, each label's production steps this week, and the blockers. Read-only; run it at the start of a session, before `STATUS.md`.
+`python3 tools/today.py [date]` prints the day's list: the routine that runs today, posts due today and tomorrow (flagging drafts that will not publish), leads whose next action is due, each label's production steps this week, and the blockers. Read-only; run it at the start of a session, before `STATUS.md`. `--week` prints the next seven days of posts, production steps and leads instead.
 
 ## status_report.py
 

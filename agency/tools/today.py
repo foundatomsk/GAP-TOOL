@@ -3,6 +3,7 @@
 
     python3 tools/today.py              # today
     python3 tools/today.py 2027-01-06   # any date
+    python3 tools/today.py --week       # the next seven days of posts and production steps
 
 Reads the Instagram queue (posts due today and tomorrow, and their status),
 pipeline/leads.md (rows whose Next is today or earlier, by status),
@@ -28,7 +29,7 @@ MONTHDAY_ROUTINES = {1: "Store audit 09:30", 3: "Tee data re-tag 10:30", 15: "Go
 MONTHS = {m: i for i, m in enumerate(["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], 1)}
 
 
-def queue_due(today):
+def queue_due(today, days=1):
     out = []
     for f in sorted(glob.glob(os.path.join(queue_check.QUEUE, "*.md"))):
         _e, _w, meta = queue_check.check(f)
@@ -38,7 +39,7 @@ def queue_due(today):
             d = date.fromisoformat(meta["date"])
         except ValueError:
             continue
-        if today <= d <= today + timedelta(days=1):
+        if today <= d <= today + timedelta(days=days):
             out.append((d, meta.get("time", ""), meta.get("account", ""), meta.get("status", ""), os.path.basename(f)))
     return out
 
@@ -83,8 +84,29 @@ def production_due(today, label_dir):
     return out
 
 
+def week(today):
+    end = today + timedelta(days=7)
+    print(f"# Week ahead · {today.isoformat()} to {end.isoformat()}\n")
+    print("## Posts")
+    q = queue_due(today, 7)
+    print("\n".join(f"- {d} {t} @{acct} [{status}] {name}" for d, t, acct, status, name in q) if q else "- none")
+    print()
+    labels = [os.path.basename(p) for p in sorted(glob.glob(os.path.join(ROOT, "brands", "*"))) if os.path.isdir(p)]
+    for lab in labels:
+        P = production_due(today, lab)
+        if P:
+            print(f"## {lab}: production steps")
+            print("\n".join(f"- {d}: {step}" for d, step in sorted(P)) + "\n")
+    L = leads_due(end)
+    print("## Leads due by the end of the week")
+    print("\n".join(f"- {n} ({s}, next {d})" for d, s, n in L) if L else "- none")
+
+
 def main():
-    today = date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 and not sys.argv[1].startswith("-") else date.today()
+    args = [a for a in sys.argv[1:] if not a.startswith("-")]
+    today = date.fromisoformat(args[0]) if args else date.today()
+    if "--week" in sys.argv:
+        return week(today)
     print(f"# Today · {today.isoformat()} ({today.strftime('%A')})\n")
     routines = WEEKDAY_ROUTINES.get(today.weekday(), []) + ([MONTHDAY_ROUTINES[today.day]] if today.day in MONTHDAY_ROUTINES else [])
     print("## Routines today\n" + ("\n".join(f"- {r}" for r in routines) if routines else "- none") + "\n")
