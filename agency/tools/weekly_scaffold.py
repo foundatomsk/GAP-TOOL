@@ -68,13 +68,13 @@ def numbers():
     total, _errors, by_status, by_account, _up = sr.queue()
     lead_rows, _due = sr.leads()
     touched = sum(n for st, n in lead_rows.items() if st in ("contacted", "replied", "call", "proposal", "won", "lost"))
-    by_status = ", ".join(f"{st} {n}" for st, n in sorted(lead_rows.items()))
+    lead_status = ", ".join(f"{st} {n}" for st, n in sorted(lead_rows.items()))
     decisions = len([ln for ln in sr.read("goals/decisions.md").splitlines() if ln.startswith("- ")])
     return [
         ("Drop 001 pieces drawn / sampled / live", f"{pieces_drawn()} with print files / 0 / 0 (sampled and live: fill by hand)"),
         ("Freeport followers / drop list", "not readable (no account yet)"),
         ("Client engagements signed", f"{len(sr.clients())} folders; signed: fill by hand"),
-        ("Leads touched / total", f"{touched} / {sum(lead_rows.values())} ({by_status})"),
+        ("Leads touched / total", f"{touched} / {sum(lead_rows.values())} ({lead_status})"),
         ("Posts queued (studio / Freeport)", f"{by_account.get('studio', 0)} / {by_account.get('freeport', 0)}"
                                              f" ({by_status.get('approved', 0)} approved, {by_status.get('published', 0)} published)"),
         ("Decisions logged", str(decisions)),
