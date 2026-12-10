@@ -114,7 +114,7 @@ def goals():
 
 def decisions(n=4):
     items = bullets(read("goals/decisions.md").splitlines())
-    return items[:n]
+    return items[-n:][::-1]   # newest first; the file is appended in date order
 
 
 def brand_status():

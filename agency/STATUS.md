@@ -75,15 +75,16 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Latest decisions
 
-- 2026-12-10: The studio feed shows real work (from the capabilities deck, numbers as stated there) or samples labelled as samples. No invented results ("twice the clicks" is gone). Client names and photos on the feed wait for Leo's yes per post.
-- 2026-12-10: Runner-name pre-screen from search excerpts: Port of Entry is the cleanest (its only class 25 registration lapsed in 2010), Declared has close neighbours, Bonded is crowded and stays a stamp word only. Lawyer's search decides.
-- 2026-12-10: The agency runs out of this folder. Sessions are staff, Routines are the calendar, Leo approves anything outward-facing by default.
-- 2026-12-10: The studio is High Tide Studios, New York. Its first own label is Freeport (working name), per Draft 01 of the brief. The agency naming options in the ideation doc now apply only to future sub-brands.
+- 2026-12-10: A tool that is not run by `check.sh` rots; every read-only tool gets a smoke run there (today, calendar, rename dry run), and every renderer goes in the rename tool's regenerate list.
+- 2026-12-10: The AI part is said once, first, in the scope email to a client and in the first line of the about page, then not repeated unless asked; the garment and the caption carry it for the label.
+- 2026-12-10: Stories are files for Leo's phone, never API posts: every story frame keeps the top 250 px and bottom 300 px clear and marks where the sticker goes, so the app adds the countdown or link and nothing is redrawn.
+- 2026-12-10: Say the AI part first, on the garment and in the caption; never let a render pass as a photo; never generate a photo of a person. The 2024 to 2026 backlashes (Selkie, Baggu, Gucci) came from AI found out or standing in for a real thing, not from AI said plainly (`research/2026-12-10-ai-disclosure.md`).
 
 All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 new_client.py; post skill and designer agent name the previews and stories
 - 2026-12-10 Pop-up hosts brief folded into the Customs Desk plan
 - 2026-12-10 Studio queue to 24 posts: the not-allowed list and the one-typeface reel
 - 2026-12-10 Gap Tool demo GIF for the site page; ai_generated field documented and checked
@@ -91,4 +92,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Press outlet list by angle with evidence and a proposed order
 - 2026-12-10 Research index and the agency README map brought up to date
 - 2026-12-10 Queue check warns on a gap over a week; today.py gains --week
-- 2026-12-10 Proposed size grade for Drop 001 around the M anchors

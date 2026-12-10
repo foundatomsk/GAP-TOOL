@@ -10,6 +10,7 @@
 | Press: pieces placed, from which pitch angle | | | `brands/freeport/press/pitches.md` |
 | Instagram: followers on 13 Jan / 11 Feb / 25 Feb | | | |
 | Best post by saves, by link taps | | | |
+| Customs Desk: cards written / pieces sold at the desk / buyers ÷ cards | | | the ledger (`brands/freeport/decks/drop-001-popup/run-of-show.md`) |
 
 ## What we learned
 _(three lines, written by the agency, confirmed by Leo; the lessons go to `goals/decisions.md` one line each)_
