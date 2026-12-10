@@ -19,7 +19,7 @@ Draft 01: Leo confirms or changes the wordmark before it goes on the site or the
 | Muted | #7a756d | captions, labels, rules |
 | Field | #e4ddd0 | image wells and placeholders |
 
-Freeport has its own palette (`brands/freeport/house-codes.md`); the two are related by the red and the paper, on purpose, but never mixed on one layout.
+Freeport has its own palette (`brands/freeport/house-codes.md`); the two are related by the red and the paper, on purpose, but never mixed on one layout. Which colour may sit on which, with the measured ratios: `contrast.md`. Muted is a large-text colour only.
 
 ## Type
 - Display: Helvetica Neue 700 (Helvetica, Arial fallback). Tight: letter-spacing −0.02em. Headlines sentence case.

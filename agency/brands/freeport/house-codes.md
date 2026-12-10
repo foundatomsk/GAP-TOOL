@@ -12,7 +12,7 @@ Six rules every piece follows.
 | 06 | **Forms, not fonts.** Helvetica-style caps for anything official, a monospaced ledger for numbers, handwriting only for lyrics. | The type is the customs office. It never has to be designed again. |
 
 ## Palette and type (from the brief's own page)
-- Paper #F2F1EC, ink #161616, mute #5E5E58, rule #C9C8C0, field #E7E6DF
+- Paper #F2F1EC, ink #161616, mute #5E5E58, rule #C9C8C0, field #E7E6DF. Red type on PAPER passes for body text (5.3:1); on BLACK the red is a mark only and words go in PAPER (`brand/contrast.md`).
 - Stamp red #C4161C, ledger blue #1F3A93
 - Display: Archivo (400/500/700/900). Ledger: IBM Plex Mono (400/500).
 

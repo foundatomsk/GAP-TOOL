@@ -43,6 +43,10 @@ Setup once credentials exist:
 
 `python3 tools/prose_check.py` reads the outward Markdown (site copy, Freeport copy and press, the stockist letter, the policies page, client emails, the drop-list spec) and fails on a hype word, an exclamation mark, a doubled word, a scaffold placeholder or a TODO; warns on double spaces and sentences over 45 words. `--all` reads every agency Markdown as warnings. Runs in `check.sh`.
 
+## contrast.py
+
+`python3 tools/contrast.py '#7a756d' '#f4efe6'` prints the WCAG 2 contrast ratio and grade for two hex colours; `--table` prints both palettes. The measured tables and the rules drawn from them are in `brand/contrast.md`.
+
 ## path_check.py
 
 `python3 tools/path_check.py` finds every backticked path and local link in the agency Markdown (448 at last count) and fails if one does not exist, trying the repository root, the agency folder and each folder above the file. Bare names such as `status.md`, folder names such as `assets/` and placeholders in angle brackets are skipped. `--list` prints every path checked. Runs in `check.sh`; it caught eight stale paths the day it was written.
