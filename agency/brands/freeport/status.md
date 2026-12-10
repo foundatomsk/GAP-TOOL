@@ -31,3 +31,4 @@
 - 2026-12-10: Studio about page drafted (`marketing/site/about.md`, two routes, the AI part in the first line); the Freeport boilerplate's 'designed by a model, cleared by a person' now has a studio-side counterpart.
 - 2026-12-10: First-touch prep written for the 12 vetted leads (`pipeline/first-touch-prep.md`); Third of June's block carries the stockist note so one email covers both asks.
 - 2026-12-10: Six drop-week story frames rendered (`assets/stories/`, `tools/freeport_stories.py`), for hand posting 4 to 12 Feb; sticker areas marked. Rename tool regenerates them.
+- 2026-12-10: Quote pack written (`quotes/`: printer RFQ with the twelve questions and the attachment list, label RFQ, blank comparison with a landed-cost table). Leo sends three of each after the name clears; nothing sent.
