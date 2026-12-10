@@ -18,7 +18,7 @@ Secondary: press and two stockists that do not run their own label (see `researc
 | 13 Jan to 10 Feb | Instagram run-up, 3 posts a week, every ask points to the list (`marketing/instagram/queue/*freeport*`) |
 | 11 Feb 10:00 | launch email to the list (`assets/launch-email.html`) |
 | 11 Feb 11:00 | shop opens; Cleared carousel posts; `store/catalog.yaml` products flipped to live by `/sync-store` after Leo's yes |
-| 12 to 25 Feb | sell-through posts (to plan), press lines sent by Leo |
+| 12 to 25 Feb | sell-through posts (three queued: 12, 18, 25 Feb; the last takes stock counts from the store on 24 Feb), release and pitches from `brands/freeport/press/` sent by Leo |
 
 ## Offer
 No discount. The list gets the link an hour early. Runs printed once.

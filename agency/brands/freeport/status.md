@@ -12,3 +12,4 @@
 - 2026-12-10: Press kit drafted (`press/`: release, fact sheet, image list, three pitch notes). Holds until the name clears; Leo picks outlets. Ball: Leo.
 - 2026-12-10: Production plan written backwards from 11 Feb (`production.md`): name by 19 Dec, quotes by 8 Jan, samples 22 Jan, strike-offs 27 Jan, run 1 Feb, stock 8 Feb. Open items table refreshed. Ball: Leo (lawyer booking is the critical path).
 - 2026-12-10: Drop 002 "Bonded" brief, draft 01 (`drop-002.md`): six pieces with declared stripe orders, ledger blue, calendar backwards from 13 May; second tee-data read shows rib knit and stripes are both empty cells. Ball: Leo (read, cut, yes to draw).
+- 2026-12-10: Three sell-through posts queued for 12, 18 and 25 Feb (thank-you, the label read, what is left with blank counts). Ball: Leo (approve with the rest of the run-up).

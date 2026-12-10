@@ -310,6 +310,31 @@ def posts():
     P.append(dict(date="2027-02-11", slug="cleared-drop-001", beat="cleared", fmt="carousel", time="11:00", pages=pages,
         alt="The word Cleared on paper, then each piece of Drop 001 flat: white tees with red prints, a heather long sleeve with a sleeve manifest, a black hoodie with a red Bonded stamp.",
         caption="Cleared.\n\nDrop 001, Port of Entry. Six pieces, one ink, printed in New York. Every reference on every piece is on the label, with where it came from.\n\nShop open. Link in bio."))
+
+    # ---- after the drop: three sell-through posts (stock numbers are placeholders for Leo to fill)
+    P.append(dict(date="2027-02-12", slug="declaration-thank-you-declared", beat="declaration", fmt="single", pages=[
+        page("Declaration: thank you", declaration([("Item", "Thank you, seven times"), ("Origin", "Bronx, New York"), ("Coordinates", "40.8N 73.9W"), ("Status", "Declared")],
+             "Thank you.", "Drop 001 opened yesterday at 11:00.", fig_thank_you()), stamp_text="Declared")],
+        alt="A customs form on paper declaring seven thank-yous from the Bronx, with a row of seven THANK YOU marks in red ink and a red Declared stamp.",
+        caption="Thank you.\n\nDrop 001 opened yesterday at 11:00. Runs are printed once; what is left is in the shop.\n\nLink in bio."))
+    P.append(dict(date="2027-02-18", slug="bonded-the-label-read", beat="bonded", fmt="carousel", pages=[
+        page("Bonded: the label, read", cover_slide("The label, read.", "Every reference on the piece, with where it came from. Woven at the left hem."),
+             "Declared", "Freeport · Bonded · Drop 001", "1 / 3"),
+        page("Bonded: 001-03 label", crop_slide(prev("label-declaration-001-03.png"), 150, 20, 600, "001-03 · Declaration tee · label"), "Declared", "Freeport · Bonded · Drop 001", "2 / 3"),
+        page("Bonded: 001-04 label", crop_slide(prev("label-declaration-001-04.png"), 150, 20, 600, "001-04 · Stud tee · label"), "Declared", "Freeport · Bonded · Drop 001", "3 / 3")],
+        alt="Three slides: the words The label, read; then two woven declaration labels listing each piece's references with origins and coordinates.",
+        caption="The label, read.\n\nEvery reference on the piece is listed at the hem with its origin and coordinates. Nothing borrowed goes undeclared.\n\nPhotos of the woven label replace these renders once stock is in."))
+    P.append(dict(date="2027-02-25", slug="manifest-what-is-left", beat="manifest", fmt="single", pages=[
+        page("Manifest: what is left", manifest_page("Printed once.", "Two weeks in. What is left of Drop 001, by piece.",
+             "Runs are not reprinted.", "Manifest · Drop 001 · 25 Feb 2027", table=False,
+             extra='<div class="table"><div class="r h"><div>No.</div><div>Piece</div><div>Left / run</div></div>' +
+                   "".join(f'<div class="r"><div>{no}</div><div>{name}</div><div>__ / {run}</div></div>' for no, name, run in [
+                       ("001-03", "Declaration tee", "100"), ("001-04", "Stud tee", "100"),
+                       ("001-05", "Manifest long sleeve", "100"), ("001-06", "Bonded hoodie", "150")]) + "</div>"),
+             stamp_text="Declared", eyebrow="Freeport · Manifest · Drop 001")],
+        alt="A manifest on paper listing the four pieces of Drop 001 with blank left-of-run counts, headed Printed once.",
+        caption="Printed once.\n\nTwo weeks in. The counts above are what is left of Drop 001, by piece; nothing is reprinted.\n\nLink in bio.",
+        note="fill the Left / run counts from the store on 24 Feb before approval; regenerate with the numbers"))
     return P
 
 
@@ -318,7 +343,9 @@ def posts():
 def queue_file(p, assets):
     asset = assets[0] if len(assets) == 1 else "[" + ", ".join(assets) + "]"
     body = (f"---\ndate: {p['date']}\ntime: {p.get('time', '11:00')}\naccount: freeport\npillar: {p['beat']}\n"
-            f"format: {p['fmt']}\nstatus: draft\nasset: {asset}\nasset_url:\nalt: {p['alt']}\nhashtags: {HASHTAGS}\n---\n{p['caption']}\n")
+            f"format: {p['fmt']}\nstatus: draft\nasset: {asset}\nasset_url:\n"
+            + (f"note: {p['note']}\n" if p.get("note") else "")
+            + f"alt: {p['alt']}\nhashtags: {HASHTAGS}\n---\n{p['caption']}\n")
     return body.replace("Freeport", fa.Name).replace("#freeport", "#" + fa.Name.lower().replace(" ", ""))
 
 
