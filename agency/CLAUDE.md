@@ -37,7 +37,8 @@ The capabilities deck sells three scoped jobs with no list price: **a drop graph
 (one to three print-ready graphics with placement and colour specs), **a capsule**
 (a set that holds together plus launch graphics), **a pop-up** (layout, fixtures,
 signage, one thing to do). Quote per job. The packages below are a draft for
-smaller clients; Leo decides whether both lists stand.
+smaller clients; Leo decides whether both lists stand. Estimated hours and the rate
+per package: `goals/package-hours.md` (Studio Monthly is under the $60 floor).
 
 
 | Package | What's included | Price | Turnaround |
