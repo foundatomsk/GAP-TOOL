@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Capabilities</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap"><style>
+:root { --ink:#1D1C1A; --paper:#E3E0DA; --accent:#1D1C1A; --muted:#55534E; --field:#D6D2CA; --rule:rgba(29,28,26,.38); --display:"Newsreader",Georgia,serif; --text:"Inter",Helvetica,Arial,sans-serif; --label:"Inter",Helvetica,Arial,sans-serif; }
+@page { size: 1920px 1080px; margin: 0; }
+html, body { margin:0; background:var(--paper); color:var(--ink); }
+.slide { width:1920px; height:1079px; margin:0; box-sizing:border-box; padding:120px 140px; position:relative; page-break-after:always; overflow:hidden; display:flex; flex-direction:column; }
+.slide:last-child { page-break-after:auto; }
+.label { font:500 22px/1 var(--label); letter-spacing:.08em; text-transform:uppercase; color:var(--muted); display:flex; justify-content:space-between; }
+h1 { margin:48px 0 0; font:700 112px/1 var(--display); letter-spacing:-.03em; max-width:1500px; }
+h1 em, h2 em { font-style:normal; color:var(--accent); }
+h2 { margin:40px 0 0; font:700 76px/1.02 var(--display); letter-spacing:-.025em; max-width:1560px; }
+.sub { margin-top:36px; font:400 40px/1.3 var(--text); color:var(--muted); max-width:1300px; }
+.body { margin-top:44px; font:400 38px/1.35 var(--text); max-width:1400px; }
+.body.mt { margin-top:auto; padding-bottom:40px; }
+ul.items { margin:48px 0 0; padding:0; list-style:none; font:400 40px/1.3 var(--text); max-width:1500px; }
+ul.items li { display:grid; grid-template-columns:110px 1fr; gap:20px; padding:24px 0; border-top:2px solid var(--ink); }
+ul.items li:last-child { border-bottom:2px solid var(--ink); }
+ul.items b { font:700 30px/1.5 var(--display); color:var(--accent); }
+.three { display:grid; grid-template-columns:repeat(3,1fr); gap:48px; margin-top:64px; }
+.three div { border-top:3px solid var(--ink); padding-top:28px; }
+.three .l { font:500 22px/1 var(--label); letter-spacing:.08em; text-transform:uppercase; color:var(--accent); }
+.three p { margin:20px 0 0; font:400 32px/1.35 var(--text); }
+table { width:100%; border-collapse:collapse; margin-top:56px; font:400 32px/1.3 var(--text); }
+th, td { text-align:left; padding:20px 24px; border-bottom:2px solid var(--ink); vertical-align:top; }
+th { font:500 22px/1 var(--label); letter-spacing:.08em; text-transform:uppercase; color:var(--muted); border-bottom:3px solid var(--ink); }
+.price { display:grid; grid-template-columns:1fr 1fr; gap:80px; margin-top:56px; }
+.price .big { font:700 150px/1 var(--display); letter-spacing:-.04em; color:var(--accent); }
+.price h3 { margin:0 0 16px; font:500 22px/1 var(--label); letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+.price ul { margin:0 0 40px; padding:0; list-style:none; font:400 32px/1.45 var(--text); }
+.price li:before { content:"— "; color:var(--accent); }
+.next { margin-top:auto; border:3px solid var(--ink); padding:56px 64px; display:flex; justify-content:space-between; align-items:center; }
+.next .a { font:700 56px/1.1 var(--display); letter-spacing:-.02em; max-width:1100px; }
+.next .d { font:500 28px/1 var(--label); letter-spacing:.08em; text-transform:uppercase; color:var(--accent); white-space:nowrap; }
+.img { margin-top:48px; flex:1; border:3px solid var(--ink); background:var(--field); overflow:hidden; display:flex; align-items:center; justify-content:center; }
+.img img { max-width:100%; max-height:100%; display:block; }
+.cap { margin-top:20px; font:500 22px/1.4 var(--label); letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+.rule { position:absolute; left:140px; right:140px; bottom:116px; height:3px; background:var(--rule); }
+.foot { position:absolute; left:140px; right:140px; bottom:60px; display:flex; justify-content:space-between; align-items:flex-end; }
+.foot .brand { font:700 26px/1 var(--display); letter-spacing:-.01em; }
+.foot .mark { display:inline-block; width:40px; height:34px; margin-right:14px; vertical-align:-6px; }
+.k-cover h1 { margin-top:auto; font-size:150px; }
+.grid { display:grid; grid-template-columns:repeat(3,1fr); grid-auto-rows:1fr; gap:32px 40px; margin-top:44px; flex:1; min-height:0; }
+.grid.n2 { grid-template-columns:repeat(2,1fr); }
+.grid.n4 { grid-template-columns:repeat(4,1fr); }
+.grid div { background:var(--field); position:relative; overflow:hidden; min-height:0; }
+.grid img { width:100%; height:100%; object-fit:cover; display:block; }
+.grid.contain div { background:var(--paper); }
+.grid.contain img { object-fit:contain; }
+.grid span { position:absolute; left:16px; bottom:12px; font:500 20px/1 var(--label); letter-spacing:.08em; text-transform:uppercase; background:var(--paper); padding:8px 12px; }
+.split { display:flex; gap:72px; margin-top:48px; flex:1; min-height:0; }
+.split .img { margin:0; flex:0 0 auto; height:100%; aspect-ratio:1; }
+.split .img.contain { border:0; background:var(--paper); }
+.split .img img { width:100%; height:100%; object-fit:contain; }
+.split .side { display:flex; flex-direction:column; justify-content:flex-end; padding-bottom:12px; }
+.split .side .body { margin-top:0; }
+.split .side .cap { margin-top:28px; }
+table.dense { font-size:27px; margin-top:40px; }
+table.dense th, table.dense td { padding:13px 18px; }
+td:first-child { white-space:nowrap; }
+.note { margin-top:auto; margin-bottom:80px; align-self:flex-start; max-width:1300px; border:6px solid var(--accent); color:var(--accent); padding:36px 44px; transform:rotate(-2deg); }
+.note .t { font:900 48px/1 var(--display); letter-spacing:.04em; text-transform:uppercase; }
+.note p { margin:20px 0 0; font:400 30px/1.35 var(--text); color:var(--ink); }
+.rule{height:1px} h1,h2{font-weight:400;letter-spacing:-.02em} .k-cover h1{font-size:140px} .label,.three .l,th,.price h3,.next .d,.cap{font-weight:500;letter-spacing:.09em;font-size:20px} ul.items b{font-weight:500;color:var(--muted)} .price .big{font-weight:400}</style></head><body><section class="slide k-cover"><div class="label"><span>Capabilities · December 2026</span><span>1 / 11</span></div><h1>Experiential design and clothing graphics.</h1><p class="sub">For independent brands · Capabilities · December 2026</p><div class="rule"></div><div class="foot"><div class="brand">HIGH TIDE STUDIOS</div><div class="label">New York</div></div></section><section class="slide k-note"><div class="label"><span>Capabilities · December 2026</span><span>2 / 11</span></div><h2>Internal draft</h2><div class="note"><div class="t">Name open</div><p>Leo&#x27;s own deck says &quot;Hitai Studio&quot;; this folder says High Tide Studios. One search-and-replace once he decides. Nothing in this rebuild goes out before that.</p></div><div class="rule"></div><div class="foot"><div class="brand">HIGH TIDE STUDIOS</div><div class="label">New York</div></div></section><section class="slide k-statement"><div class="label"><span>Capabilities · December 2026</span><span>3 / 11</span></div><h2>Two things brands end up outsourcing.</h2><p class="body">We design the clothing graphics, and the spaces a brand shows up in. Drops, capsules, pop-ups, launches. Scoped to your budget and timeline before any work begins.</p><div class="rule"></div><div class="foot"><div class="brand">HIGH TIDE STUDIOS</div><div class="label">New York</div></div></section><section class="slide k-three"><div class="label"><span>Capabilities · December 2026</span><span>4 / 11</span></div><h2>Three ways to work with us</h2><div class="three"><div><div class="l">A drop graphic</div><p>One to three graphics for a tee or hoodie, print-ready, with placement and colour specs.</p></div><div><div class="l">A capsule</div><p>A set of graphics that hold together across a small collection, plus the launch graphics.</p></div><div><div class="l">A pop-up</div><p>A weekend shop or a market booth. Layout, fixtures, signage, and one thing for people to do there.</p></div></div><div class="rule"></div><div class="foot"><div class="brand">HIGH TIDE STUDIOS</div><div class="label">New York</div></div></section><section class="slide k-statement"><div class="label"><span>Capabilities · December 2026</span><span>5 / 11</span></div><h2>We read the market before we draw.</h2><p class="body">Our own study of 623 graphic tees from 246 streetwear brands, tagged by hand from product photos, tells us what the shelf already looks like and where the empty cells are.</p><div class="rule"></div><div class="foot"><div class="brand">HIGH TIDE STUDIOS</div><div class="label">New York</div></div></section><section class="slide k-three"><div class="label"><span>Capabilities · December 2026</span><span>6 / 11</span></div><h2>adidas × Runner&#x27;s World · Clubhouse NYC, 2023</h2><div class="three"><div><div class="l">450+ guests a day</div><p>Three days of talks, product trials, a locker wall and a video booth.</p></div><div><div class="l">33,000 samples</div><p>Handed out across the run.</p></div><div><div class="l">174 videos</div><p>Made in the booth, an estimated 19,448 social impressions.</p></div></div><div class="rule"></div><div class="foot"><div class="brand">HIGH TIDE STUDIOS</div><div class="label">New York</div></div></section><section class="slide k-statement"><div class="label"><span>Capabilities · December 2026</span><span>7 / 11</span></div><h2>Nike × Notre · Space Hippie</h2><p class="body">Creative direction and motion graphics for a 36-hour livestream. Title cards, a spinning mark, melting lettering.</p><div class="rule"></div><div class="foot"><div class="brand">HIGH TIDE STUDIOS</div><div class="label">New York</div></div></section><section class="slide k-statement"><div class="label"><span>Capabilities · December 2026</span><span>8 / 11</span></div><h2>Extra Butter · the Metrocard Tee</h2><p class="body">The store&#x27;s name set as a transit fare card, printed small on the chest. Tee and baby tee in navy, antique white and light blue, summer 2026. &quot;Gonna tell our kids this was city currency.&quot;</p><div class="rule"></div><div class="foot"><div class="brand">HIGH TIDE STUDIOS</div><div class="label">New York</div></div></section><section class="slide k-bullets"><div class="label"><span>Capabilities · December 2026</span><span>9 / 11</span></div><h2>Also</h2><ul class="items"><li><b>01</b><span>Grow-Good × Cardi B at Essence Festival 2026, with MKG. Everything printed inside a home-themed build, from cereal boxes to wallpaper.</span></li><li><b>02</b><span>New Balance at ComplexCon 2022. A basketball environment with a half court, a locker room and a trophy case.</span></li><li><b>03</b><span>Merrell × Block Runners. A full-day community launch for the Agility Peak 6, from seeding to a 3K trail run and a fireside chat.</span></li></ul><div class="rule"></div><div class="foot"><div class="brand">HIGH TIDE STUDIOS</div><div class="label">New York</div></div></section><section class="slide k-bullets"><div class="label"><span>Capabilities · December 2026</span><span>10 / 11</span></div><h2>How a job runs</h2><ul class="items"><li><b>01</b><span>A short brief and a scope, agreed before any work begins</span></li><li><b>02</b><span>Two routes to choose between, then one taken through</span></li><li><b>03</b><span>Print-ready files with placement and colour specs, or a build book for the space</span></li><li><b>04</b><span>A person signs off on everything that leaves the studio</span></li></ul><div class="rule"></div><div class="foot"><div class="brand">HIGH TIDE STUDIOS</div><div class="label">New York</div></div></section><section class="slide k-next"><div class="label"><span>Capabilities · December 2026</span><span>11 / 11</span></div><h2>Next</h2><div class="next"><div class="a">Tell us the drop, the capsule or the weekend, and when it has to be ready.</div><div class="d">Reply any time</div></div><div class="rule"></div><div class="foot"><div class="brand">HIGH TIDE STUDIOS</div><div class="label">New York</div></div></section></body></html>

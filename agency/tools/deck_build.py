@@ -49,8 +49,8 @@ THEMES = {
         vars=':root { --ink:#1D1C1A; --paper:#E3E0DA; --accent:#1D1C1A; --muted:#55534E; --field:#D6D2CA; --rule:rgba(29,28,26,.38);'
              ' --display:"Newsreader",Georgia,serif; --text:"Inter",Helvetica,Arial,sans-serif; --label:"Inter",Helvetica,Arial,sans-serif; }',
         fonts="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap",
-        footer="HITAI STUDIO", right="New York", mark="none",
-        extra=".rule{height:1px} h1,h2{font-weight:400;letter-spacing:-.02em} .k-cover h1{font-size:170px} "
+        footer="HIGH TIDE STUDIOS", right="New York", mark="none",
+        extra=".rule{height:1px} h1,h2{font-weight:400;letter-spacing:-.02em} .k-cover h1{font-size:140px} "
               ".label,.three .l,th,.price h3,.next .d,.cap{font-weight:500;letter-spacing:.09em;font-size:20px} "
               "ul.items b{font-weight:500;color:var(--muted)} .price .big{font-weight:400}"),
     # Freeport house codes: paper, one red ink, Archivo caps and a Plex Mono ledger

@@ -63,7 +63,9 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Decks
 
+- `decks/2026-12-10-gap-tool-sheet` (PDF)
 - `decks/2026-12-10-sample-proposal` (PDF)
+- `decks/2026-12-10-studio-capabilities` (PDF)
 - `brands/freeport/decks/drop-001-line-sheet.pdf` (PDF)
 
 ## Latest decisions
@@ -77,6 +79,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Runner-name pre-screen, store catalog lint and the December store audit
 - 2026-12-10 Deck builder themes (studio, editorial, freeport), grid and note slides; Freeport stockist and press deck
 - 2026-12-10 Status board: STATUS.md generated from the folder by tools/status_report.py
 - 2026-12-10 Research: tee dataset worked from the dashboard rows; the studio's own capabilities deck
@@ -84,4 +87,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Research: first streetwear scan and ten unvetted lead candidates
 - 2026-12-10 First weekly review (2026-W50) and quarter goal metrics updated
 - 2026-12-10 Deck builder: YAML spec to branded 16:9 HTML and PDF, with a sample proposal
-- 2026-12-10 Studio brand draft 01 and Freeport store product images

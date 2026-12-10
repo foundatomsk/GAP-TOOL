@@ -1,0 +1,70 @@
+# Sell sheet for the Gap Tool: the worked example behind the "Tooling" line in CLAUDE.md.
+# Facts from the repository README and plugin/BUILDING.md. Price line is the one in CLAUDE.md.
+title: Gap Tool for Illustrator
+client: Tooling
+kind: Sheet
+date: 10 December 2026
+label: Gap Tool for Illustrator · Tooling · 10 December 2026
+slides:
+  - type: cover
+    title: The *Gap Tool*, in Illustrator.
+    subtitle: InDesign's U key, built as a native Illustrator tool. Hover the space between objects, drag it, and the objects follow.
+
+  - type: statement
+    headline: Why
+    body: Illustrator has Align and Distribute. It has no way to grab the space itself. Anyone laying out a grid of products, a lookbook spread or a label sheet does the arithmetic by hand, every time.
+
+  - type: table
+    headline: One drag, four jobs
+    head: [Drag, What happens]
+    rows:
+      - ["Drag", "The gap keeps its width and slides. One side grows, the other shrinks."]
+      - ["Shift + drag", "The same, for only the two objects nearest the cursor."]
+      - ["Ctrl / Cmd + drag", "The gap gets wider or narrower; both sides resize to make room."]
+      - ["Alt / Opt + drag", "The gap and every object on both sides move together. Nothing resizes."]
+      - ["Ctrl + Alt + drag", "The gap changes by moving the objects apart or together."]
+    body: Modifiers can change mid-drag. The width reads out in the document's units. One drag, one Undo step.
+
+  - type: three
+    headline: Built like the InDesign one
+    cols:
+      - label: Frames
+        text: Clipping groups behave like image frames. The mask resizes and crops; the picture inside is never scaled.
+      - label: Strokes
+        text: Stroke weights stay put. Objects are measured and resized from geometric bounds, like the Transform panel.
+      - label: Safety
+        text: Guides, locked and hidden objects are ignored. Nothing shrinks below one point; a gap closes to zero and never goes negative.
+
+  - type: image
+    headline: It lives in the toolbar
+    src: ../../marketing/instagram/assets/2027-01-08-process-gap-tool.png
+    fit: contain
+    body: A compiled plug-in, not a script. It sits in the All Tools drawer, takes a keyboard shortcut, and highlights gaps as you hover. A script with the same four operations ships alongside for anyone who cannot install plug-ins.
+    caption: Reel cover from the studio's queue · the 15-second capture is recorded by hand
+
+  - type: bullets
+    headline: What a tooling job looks like
+    items:
+      - "A one-page brief: the repetitive task, who does it, how often, what done looks like"
+      - "A prototype as a script within a week, to check the behaviour on your files"
+      - "The real thing: a plug-in, a store automation or a publishing script, with source files and a build guide"
+      - "One round of changes after a month of use"
+    body: Illustrator plug-ins are built for your Illustrator version with Adobe's free SDK; we hand over the source and the build steps, so it is yours to keep building.
+
+  - type: price
+    headline: From $900, quoted
+    price: from $900
+    body: Quoted per job after the brief. The Gap Tool, as shown here, is the worked example.
+    included:
+      - Brief and prototype
+      - The tool, with source
+      - Build and install guide
+      - One round of changes
+    extra:
+      - Ongoing changes by the hour
+      - Store or publishing automations, quoted the same way
+
+  - type: next
+    headline: Next
+    action: Send the one task you do by hand most often. We will tell you in a day whether a tool is worth building.
+    date: Any week

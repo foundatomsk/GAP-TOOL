@@ -1,0 +1,74 @@
+# Text-only rebuild of the studio's own capabilities deck in the editorial theme, so future proposals can be
+# generated to match it. Every fact is from research/2026-12-10-capabilities-deck.md (Leo's deck, in its own words).
+# No photographs: client photos need Leo's say before they are reused anywhere.
+title: Capabilities
+client: Studio
+kind: Capabilities
+date: 10 December 2026
+theme: editorial
+label: Capabilities · December 2026
+slides:
+  - type: cover
+    title: Experiential design and clothing graphics.
+    subtitle: For independent brands · Capabilities · December 2026
+
+  - type: note
+    headline: Internal draft
+    stamp: Name open
+    body: Leo's own deck says "Hitai Studio"; this folder says High Tide Studios. One search-and-replace once he decides. Nothing in this rebuild goes out before that.
+
+  - type: statement
+    headline: Two things brands end up outsourcing.
+    body: We design the clothing graphics, and the spaces a brand shows up in. Drops, capsules, pop-ups, launches. Scoped to your budget and timeline before any work begins.
+
+  - type: three
+    headline: Three ways to work with us
+    cols:
+      - label: A drop graphic
+        text: One to three graphics for a tee or hoodie, print-ready, with placement and colour specs.
+      - label: A capsule
+        text: A set of graphics that hold together across a small collection, plus the launch graphics.
+      - label: A pop-up
+        text: A weekend shop or a market booth. Layout, fixtures, signage, and one thing for people to do there.
+
+  - type: statement
+    headline: We read the market before we draw.
+    body: Our own study of 623 graphic tees from 246 streetwear brands, tagged by hand from product photos, tells us what the shelf already looks like and where the empty cells are.
+
+  - type: three
+    headline: adidas × Runner's World · Clubhouse NYC, 2023
+    cols:
+      - label: 450+ guests a day
+        text: Three days of talks, product trials, a locker wall and a video booth.
+      - label: 33,000 samples
+        text: Handed out across the run.
+      - label: 174 videos
+        text: Made in the booth, an estimated 19,448 social impressions.
+
+  - type: statement
+    headline: Nike × Notre · Space Hippie
+    body: Creative direction and motion graphics for a 36-hour livestream. Title cards, a spinning mark, melting lettering.
+
+  - type: statement
+    headline: Extra Butter · the Metrocard Tee
+    body: The store's name set as a transit fare card, printed small on the chest. Tee and baby tee in navy, antique white and light blue, summer 2026. "Gonna tell our kids this was city currency."
+
+  - type: bullets
+    headline: Also
+    items:
+      - Grow-Good × Cardi B at Essence Festival 2026, with MKG. Everything printed inside a home-themed build, from cereal boxes to wallpaper.
+      - New Balance at ComplexCon 2022. A basketball environment with a half court, a locker room and a trophy case.
+      - Merrell × Block Runners. A full-day community launch for the Agility Peak 6, from seeding to a 3K trail run and a fireside chat.
+
+  - type: bullets
+    headline: How a job runs
+    items:
+      - A short brief and a scope, agreed before any work begins
+      - Two routes to choose between, then one taken through
+      - Print-ready files with placement and colour specs, or a build book for the space
+      - A person signs off on everything that leaves the studio
+
+  - type: next
+    headline: Next
+    action: Tell us the drop, the capsule or the weekend, and when it has to be ready.
+    date: Reply any time
