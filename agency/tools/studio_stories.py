@@ -52,6 +52,8 @@ html,body {{ height:{H}px; }}
 
 def frame(label, body, sticker=None, count=""):
     html = sp.page(label, body, count).replace(sp.CSS, CSS)
+    # after the post's composition rules: content stops above the sticker box and the story UI
+    html = html.replace("</style>", f".post {{ padding-bottom:{H - STICKER_TOP + 50}px; }} .reel .post {{ padding-bottom:{H - STICKER_TOP + 50}px; }} .hook {{ font-size:124px; }} .hook.s {{ font-size:100px; }}</style>", 1)
     if sticker:
         html = html.replace('<div class="rule">', f'<div class="sticker" style="top:{STICKER_TOP}px">{sticker}</div><div class="rule">', 1)
     return html

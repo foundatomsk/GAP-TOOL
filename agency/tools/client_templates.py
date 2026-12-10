@@ -48,6 +48,11 @@ html,body {{ margin:0; width:{W}px; height:{H}px; background:var(--paper); color
 .rule {{ position:absolute; left:{M}px; right:{M}px; bottom:{M + 70}px; height:4px; background:var(--accent); }}
 .foot {{ position:absolute; left:{M}px; right:{M}px; bottom:{M}px; display:flex; justify-content:space-between; align-items:baseline; }}
 .foot b {{ font:700 26px/1 var(--display); }}
+/* Composition A (design pass, 10 Dec 2026): the hook at the top, the rest set up from the rule; small labels in ink. */
+.label {{ color:var(--ink); }}
+.hook {{ font-size:104px; line-height:1; }}
+.hook + * {{ margin-top:auto; }}
+.body {{ font-size:36px; }}
 """
 
 
