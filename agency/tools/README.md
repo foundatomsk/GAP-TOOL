@@ -23,6 +23,10 @@ Setup once credentials exist:
 
 `python3 tools/freeport_stories.py --render` writes six 1080 x 1920 story frames to `brands/freeport/assets/stories/` (seven days, declaration, three days, tomorrow, today, declared). Stories cannot be posted by API, so they are files for Leo's phone; the top 250 px and bottom 300 px stay clear for the story UI, and a dashed box marks where the countdown or link sticker goes in the app. Reuses the post CSS and the stamp.
 
+## lead_mock.py
+
+`python3 tools/lead_mock.py "Lead name" --render` draws a labelled SAMPLE frame (1080 x 1350) from the lead's block in `pipeline/first-touch-prep.md` into `pipeline/mocks/`: subject as the hook, idea and gap as the body, the day-4 asset named in a well, a red band that says it is a sample. The placeholder `/outreach` attaches on day 4 until the bespoke mock replaces it. `--list` shows the leads with a block.
+
 ## new_client.py
 
 `python3 tools/new_client.py "Name" [--lead]` copies `clients/_template/` to `clients/<slug>/`, fills the name, writes today's first status line and the empty `assets/` and `deliverables/` folders; `--lead` adds a `new` row to `pipeline/leads.md`. Refuses to overwrite.

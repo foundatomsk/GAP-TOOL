@@ -35,7 +35,7 @@ promoted or dropped.
 - ~~2026-12-10: **First-touch prep per vetted lead**~~ written 10 Dec (`pipeline/first-touch-prep.md`, 12 blocks, Monshe held at verify). Number: one block per lead.
 - ~~2026-12-10: **Wholesale terms brief**~~ researched 10 Dec (`research/2026-12-10-wholesale-terms.md`: keystone, trial minimums, prepaid first orders, ST-120). Number: one brief.
 - ~~2026-12-10: **Pop-up hosts brief**~~ researched 10 Dec (`research/2026-12-10-popup-hosts.md`: two February markets, window platforms, the Certificate of Authority lead time). Number: one brief.
-- 2026-12-10: **A mock post per cleared lead**, once Leo clears a batch (W50 target 3): one image each in the lead's own words, labelled as a sample. Number: one per cleared lead.
+- 2026-12-10: **A mock post per cleared lead**, once Leo clears a batch (W50 target 3): one image each in the lead's own words, labelled as a sample. Number: one per cleared lead. The placeholder frame is one command (`tools/lead_mock.py`, two rendered in `pipeline/mocks/`); the bespoke day-4 mock is the real work.
 
 ## Blocked on Leo
 - 2026-12-10: Outreach first touches for the 19 cleared leads (needs the batch cleared): 10 Gmail drafts a week.
