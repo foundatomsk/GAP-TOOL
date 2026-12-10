@@ -80,4 +80,4 @@ If you cannot build a plug-in, `script/GapTool.jsx` offers the same four operati
 
 `agency/` is the operating structure for an AI-run design agency (standing brief, goals,
 clients, pipeline, Instagram queue, store catalog, skills, agents, routines, tools). It is
-self-contained and meant to move to its own repository. Start at `agency/README.md`.
+self-contained and meant to move to its own repository. Start at `agency/START-HERE.md` (for a person) or `agency/README.md` (the map).
