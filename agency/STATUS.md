@@ -39,7 +39,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: two studio teach reels added (contrast, three photos); seven reels in all. Rename test re-run after a fix (reel function names carried the label name; studio posts now regenerate too). Queue 42 files, 0 errors.
+- **freeport**: 2026-12-10: `tools/today.py` prints the day's list (routine, posts due, leads due, production steps this week, blockers); wired into CLAUDE.md and the routines.
   (`brands/freeport/status.md`)
 
 ## Instagram queue
@@ -83,6 +83,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Two studio teach reels; rename tool covers reels and studio posts
 - 2026-12-10 Printer shortlist, Drop 002 stripe-order spec page, and the six-pieces reel
 - 2026-12-10 Wholesale line sheet renamed apart from the production sheet; backlog refreshed
 - 2026-12-10 Store policies page draft and a line for the second press pitch
@@ -90,4 +91,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Five February studio posts; the January Gap Tool reel gets a stand-in video
 - 2026-12-10 Two more reels: the Freeport ledger and the studio one-edge rule
 - 2026-12-10 AI disclosure brief and case-studies page copy
-- 2026-12-10 Reels: a deterministic CSS-animation renderer and the first two clips

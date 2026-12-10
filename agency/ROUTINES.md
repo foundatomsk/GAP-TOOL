@@ -5,7 +5,7 @@ starts fresh, reads `CLAUDE.md`, does one job, writes its output to the repo,
 and surfaces only what needs a decision. Set them up once the agency has its
 own repository; the prompts below are the ones to paste in.
 
-Times are suggestions in Leo's local time; pick a timezone when creating them.
+Times are suggestions in Leo's local time; pick a timezone when creating them. Every routine starts with `python3 tools/today.py`, which names the routine, the posts and leads due, and the blockers.
 
 | Routine | When | Job | Output |
 |---|---|---|---|

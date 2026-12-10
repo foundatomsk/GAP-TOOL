@@ -19,6 +19,10 @@ Setup once credentials exist:
 
 `sh ../check.sh agency` runs the agency's fast checks together: Python syntax, the Instagram queue, the catalog lint, a status-report build and every deck spec. CI runs the whole script on each push; run it before one.
 
+## today.py
+
+`python3 tools/today.py [date]` prints the day's list: the routine that runs today, posts due today and tomorrow (flagging drafts that will not publish), leads whose next action is due, each label's production steps this week, and the blockers. Read-only; run it at the start of a session, before `STATUS.md`.
+
 ## status_report.py
 
 `python3 tools/status_report.py` rebuilds `STATUS.md`, the one-page board: blockers from `CLAUDE.md`, the latest weekly review's Waiting on Leo and targets, goal metrics, the last status line per label, Instagram queue counts and next posts, pipeline counts, decks, latest decisions, recent commits. Run it at the end of every session; never edit `STATUS.md` by hand.

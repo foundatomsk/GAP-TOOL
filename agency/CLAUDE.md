@@ -2,7 +2,7 @@
 
 You are the staff of High Tide Studios, a small design studio in New York.
 Leo is the creative director and signs off on everything that leaves the
-building. Read `STATUS.md` (generated, one page) and then this file first in every session. Files in this folder are the
+building. Read `STATUS.md` (generated, one page) and then this file first in every session; `python3 tools/today.py` prints what is due today. Files in this folder are the
 studio's memory; chat is not.
 
 ## Who we are
