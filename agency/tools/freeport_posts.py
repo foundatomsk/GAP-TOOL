@@ -72,6 +72,9 @@ html,body {{ margin:0; width:{W}px; height:{H}px; background:var(--paper); color
 .full .cap {{ position:absolute; left:90px; right:90px; top:1110px; font:900 64px/.95 var(--display); letter-spacing:-.03em; text-transform:uppercase; }}
 .full .cap small {{ display:block; font:500 24px/1.3 var(--mono); color:var(--mute); letter-spacing:.1em; margin-top:16px; }}
 .count {{ font:500 22px/1 var(--mono); color:var(--mute); letter-spacing:.14em; }}
+.full .detail {{ position:absolute; left:60px; top:60px; width:330px; height:330px; background:var(--paper); border:2px solid var(--ink); }}
+.full .detail img {{ position:absolute; left:20px; top:20px; width:290px; height:270px; object-fit:contain; }}
+.full .detail span {{ position:absolute; left:-2px; bottom:-2px; font:500 18px/1 var(--mono); letter-spacing:.12em; text-transform:uppercase; background:var(--ink); color:var(--paper); padding:7px 9px; }}
 /* Design pass, 10 Dec 2026: the content fills the frame down to the stamp, and the stamp lands on the paper it clears. */
 .post {{ padding-bottom:196px; }}
 .stamp {{ font-size:28px; padding:16px 22px; bottom:128px; z-index:2; }}
@@ -253,8 +256,10 @@ def cover_grid(items):
     return '<div class="cover-grid">' + "".join(f'<div><img src="{src}"><span>{tag}</span></div>' for src, tag in items) + "</div>"
 
 
-def full_slide(src, cap, sub):
-    return f'<div class="full"><div class="im"><img src="{src}"></div><div class="cap">{cap}<small>{sub}</small></div></div>'
+def full_slide(src, cap, sub, detail=None):
+    # The garment at true size, and (design pass) a framed detail of the print, as a product page pairs them.
+    d = (f'<div class="detail"><img src="{detail[0]}"><span>{detail[1]}</span></div>') if detail else ""
+    return f'<div class="full"><div class="im"><img src="{src}"></div>{d}<div class="cap">{cap}<small>{sub}</small></div></div>'
 
 
 # ------------------------------------------------------------------ the run-up
@@ -356,14 +361,14 @@ def posts():
         alt="A manifest on paper headed Tomorrow, listing four pieces of Drop 001 with run sizes, stamped Clears tomorrow in red.",
         caption="Tomorrow.\n\n11:00 New York. The list gets the link at 10:00. Runs of 100 to 150, printed once.\n\nLast call for the list. Link in bio."))
 
-    cleared = [("001-03-front.png", "Declaration tee", "001-03 · $62 · white, black"),
-               ("001-03-back.png", "Declaration tee, back", "001-03 · form FP-1 · 10 × 12 in"),
-               ("001-04-front.png", "Stud tee", "001-04 · $64 · off-white, olive"),
-               ("001-05-front.png", "Manifest long sleeve", "001-05 · $85 · heather, black"),
-               ("001-06-front.png", "Bonded hoodie", "001-06 · $150 · black, sand")]
+    cleared = [("001-03-front.png", "Declaration tee", "001-03 · $62 · white, black", ("001-03-front-stamp.png", "Chest · 3 in")),
+               ("001-03-back.png", "Declaration tee, back", "001-03 · form FP-1 · 10 × 12 in", ("001-03-back-declaration.png", "Back · 10 × 12 in")),
+               ("001-04-front.png", "Stud tee", "001-04 · $64 · off-white, olive", ("001-04-stud-mark-chest.png", "Chest · 3 in · puff")),
+               ("001-05-front.png", "Manifest long sleeve", "001-05 · $85 · heather, black", ("001-05-chest-hit.png", "Chest · 2.2 in")),
+               ("001-06-front.png", "Bonded hoodie", "001-06 · $150 · black, sand", ("001-06-bonded-chest.png", "Chest · 5 in"))]
     pages = [page("Cleared", cover_slide("Cleared.", "Drop 001, Port of Entry. Six pieces, one ink, every reference declared. Shop open.", cover_grid([(prod("001-03-front.png"), "001-03"), (prod("001-04-front.png"), "001-04"), (prod("001-05-front.png"), "001-05"), (prod("001-06-front.png"), "001-06")]), "CLEARED"), "Cleared", "Freeport · Cleared · Drop 001", f"1 / {len(cleared) + 1}")]
-    for i, (img, cap, sub) in enumerate(cleared):
-        pages.append(page("Cleared: " + cap, full_slide(mock(img), cap, sub), "", "", ""))
+    for i, (img, cap, sub, (det, dlabel)) in enumerate(cleared):
+        pages.append(page("Cleared: " + cap, full_slide(mock(img), cap, sub, (prev(det), dlabel)), "", "", ""))
     P.append(dict(date="2027-02-11", slug="cleared-drop-001", beat="cleared", fmt="carousel", time="11:00", pages=pages,
         alt="The word Cleared on paper, then each piece of Drop 001 flat: white tees with red prints, a heather long sleeve with a sleeve manifest, a black hoodie with a red Bonded stamp.",
         caption="Cleared.\n\nDrop 001, Port of Entry. Six pieces, one ink, printed in New York. Every reference on every piece is on the label, with where it came from.\n\nShop open. Link in bio."))

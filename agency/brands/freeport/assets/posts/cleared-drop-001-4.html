@@ -38,6 +38,9 @@ html,body { margin:0; width:1080px; height:1350px; background:var(--paper); colo
 .full .cap { position:absolute; left:90px; right:90px; top:1110px; font:900 64px/.95 var(--display); letter-spacing:-.03em; text-transform:uppercase; }
 .full .cap small { display:block; font:500 24px/1.3 var(--mono); color:var(--mute); letter-spacing:.1em; margin-top:16px; }
 .count { font:500 22px/1 var(--mono); color:var(--mute); letter-spacing:.14em; }
+.full .detail { position:absolute; left:60px; top:60px; width:330px; height:330px; background:var(--paper); border:2px solid var(--ink); }
+.full .detail img { position:absolute; left:20px; top:20px; width:290px; height:270px; object-fit:contain; }
+.full .detail span { position:absolute; left:-2px; bottom:-2px; font:500 18px/1 var(--mono); letter-spacing:.12em; text-transform:uppercase; background:var(--ink); color:var(--paper); padding:7px 9px; }
 /* Design pass, 10 Dec 2026: the content fills the frame down to the stamp, and the stamp lands on the paper it clears. */
 .post { padding-bottom:196px; }
 .stamp { font-size:28px; padding:16px 22px; bottom:128px; z-index:2; }
@@ -55,6 +58,6 @@ html,body { margin:0; width:1080px; height:1350px; background:var(--paper); colo
 .cover-stamp svg { display:block; width:100%; height:auto; overflow:visible; }
 .big.huge { font-size:160px; line-height:.88; }
 .post:has(.cover-stamp) .stamp { display:none; }
-</style></head><body><div class="post"><div class="eyebrow"><span></span><span class="count"></span></div><div class="full"><div class="im"><img src="../mockups/001-04-front.png"></div><div class="cap">Stud tee<small>001-04 · $64 · off-white, olive</small></div></div>
+</style></head><body><div class="post"><div class="eyebrow"><span></span><span class="count"></span></div><div class="full"><div class="im"><img src="../mockups/001-04-front.png"></div><div class="detail"><img src="../previews/001-04-stud-mark-chest.png"><span>Chest · 3 in · puff</span></div><div class="cap">Stud tee<small>001-04 · $64 · off-white, olive</small></div></div>
 <div class="foot"><span><b>Freeport</b> · New York</span><span>Designed by a model · Cleared by a person</span></div>
 </div></body></html>
