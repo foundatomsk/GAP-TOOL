@@ -11,4 +11,5 @@
 | Squarespace banner | 2500 x 1200 | |
 | Deck | 1920 x 1080 | 16:9 |
 | Email header | 1200 x 400 | |
+| Email, full | 600 wide, table layout, inline styles | `tools/client_email.py`; images at 2x (1200 wide) for sharp retina rendering; alt text on every image |
 | Open Graph | 1200 x 630 | |
