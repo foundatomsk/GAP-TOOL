@@ -5,7 +5,7 @@ account: freeport
 pillar: declaration
 format: single
 status: draft
-asset: brands/freeport/assets/post-declaration-thank-you.png
+asset: brands/freeport/assets/posts/declaration-thank-you.png
 asset_url:
 alt: A customs form on paper declaring one item, a "thank you" bag rhythm from the Bronx, with its coordinates and a row of seven THANK YOU marks in red ink.
 hashtags: #freeport #newyork #streetwear #declaration #portofentry
