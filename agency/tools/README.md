@@ -87,9 +87,9 @@ The studio's first 13 Instagram posts (ideation section 5) as draft queue files 
 
 `python3 tools/freeport_presskit.py`: the Drop 001 press kit as a six-page letter PDF in `brands/freeport/press/kit/`, from `release-drop-001.md`, `fact-sheet.md` and the product renders. Edit the Markdown, not the script; the DRAFT stamp stays until the name clears.
 
-## freeport_linesheet.py
+## freeport_linesheet.py (line sheet and order form)
 
-`python3 tools/freeport_linesheet.py`: the one-page wholesale line sheet in `brands/freeport/decks/wholesale-line-sheet.pdf`, rows from `store/catalog.yaml` (so it never disagrees with the store), wholesale and minimums left blank until Leo sets them, held pieces unpriced.
+`python3 tools/freeport_linesheet.py`: the one-page wholesale line sheet in `brands/freeport/decks/wholesale-line-sheet.pdf`, rows from `store/catalog.yaml` (so it never disagrees with the store), wholesale and minimums left blank until Leo sets them, held pieces unpriced; and `wholesale-order-form.pdf`, the one-page order form with a size grid per colourway, ship window, cancel date and terms.
 
 ## freeport_drop002.py
 

@@ -1,0 +1,57 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Freeport order form</title><style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap');
+@page { size: 8.5in 11in; margin: 0; }
+:root { --ink:#161616; --red:#C4161C; --paper:#F2F1EC; --mute:#5E5E58; --rule:#C9C8C0; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:10.5pt/1.45 'IBM Plex Mono', Menlo, Consolas, monospace; }
+.page { width:8.5in; height:11in; padding:0.7in 0.75in 0.8in; position:relative; page-break-after:always; overflow:hidden; }
+.page:last-child { page-break-after:auto; }
+.head { display:flex; justify-content:space-between; align-items:baseline; border-bottom:3px solid var(--red); padding-bottom:6pt; margin-bottom:18pt; }
+.head .n { font:900 22pt/1 Archivo, sans-serif; color:var(--red); letter-spacing:-.02em; }
+.head .r { font-size:8pt; letter-spacing:.1em; text-transform:uppercase; color:var(--red); text-align:right; }
+.foot { position:absolute; left:0.75in; right:0.75in; bottom:0.45in; display:flex; justify-content:space-between; font-size:7.5pt; letter-spacing:.08em; text-transform:uppercase; color:var(--mute); border-top:1px solid var(--rule); padding-top:5pt; }
+h1 { font:900 56pt/0.95 Archivo, sans-serif; letter-spacing:-.03em; color:var(--red); margin:0 0 14pt; }
+h2 { font:700 18pt/1.15 Archivo, sans-serif; letter-spacing:-.01em; margin:0 0 10pt; }
+h3 { font:700 11pt/1.2 Archivo, sans-serif; margin:16pt 0 5pt; }
+p { margin:0 0 8pt; }
+p.hold { color:var(--mute); font-size:8.5pt; border-left:3px solid var(--red); padding-left:8pt; }
+ul { margin:0 0 8pt 16pt; padding:0; } li { margin:0 0 4pt; }
+table { border-collapse:collapse; width:100%; font-size:9.5pt; margin:0 0 10pt; }
+td, th { border:1px solid var(--ink); padding:5pt 7pt; vertical-align:top; text-align:left; }
+th { background:var(--ink); color:var(--paper); font-weight:500; letter-spacing:.08em; text-transform:uppercase; font-size:8pt; }
+td:first-child { white-space:nowrap; font-weight:500; width:1.5in; }
+.stamp { position:absolute; right:2.6in; top:0.42in; transform:rotate(-7deg); border:3px solid var(--red); outline:1.5px solid var(--red); outline-offset:3px; border-radius:6px; padding:5pt 12pt; color:var(--red); font:900 15pt/1.1 Archivo, sans-serif; text-align:center; letter-spacing:.02em; }
+.stamp small { display:block; font:500 7pt/1.2 'IBM Plex Mono', monospace; letter-spacing:.14em; margin-top:2pt; }
+.cover { background:var(--paper); }
+.cover .big { position:absolute; left:0.75in; bottom:1.4in; right:0.75in; }
+.cover .big h1 { font-size:96pt; margin:0 0 6pt; }
+.cover .line { font-size:12pt; color:var(--ink); max-width:5.6in; }
+.cover .meta { position:absolute; left:0.75in; top:0.7in; font-size:8.5pt; letter-spacing:.1em; text-transform:uppercase; color:var(--red); }
+.grid { display:grid; grid-template-columns:1fr 1fr 1fr; gap:14pt; }
+.grid.two { grid-template-columns:1fr 1fr; }
+.fig img { width:100%; display:block; border:1px solid var(--rule); background:#fff; object-fit:contain; }
+.crops .fig img { aspect-ratio:2.2; padding:6pt; }
+.labels .fig img { aspect-ratio:0.73; }
+.fig .cap { font-size:7.5pt; margin-top:4pt; color:var(--mute); letter-spacing:.04em; }
+.fig .cap b { color:var(--ink); font-weight:500; }
+.two-col { column-count:2; column-gap:22pt; font-size:9pt; }
+.cover .stamp { top:1.1in; right:0.75in; }
+.two-col h3 { break-after:avoid; }
+
+.ls td img { width:0.62in; height:0.62in; object-fit:contain; display:block; background:#fff; border:1px solid var(--rule); }
+.ls td { font-size:8pt; padding:3pt 5pt; vertical-align:middle; }
+.terms td { font-size:8pt; padding:3pt 5pt; }
+h3 { margin-top:10pt; }
+.ls td:first-child { width:auto; }
+.ls .blank { color:var(--mute); }
+.terms td:first-child { width:1.6in; }
+.of td, .of th { font-size:8pt; padding:4pt 5pt; }
+.of th { background:var(--field); color:var(--ink); font-weight:500; }
+.of td.n { width:0.42in; text-align:center; border-bottom:1px solid var(--rule); }
+.of td.w { width:0.6in; }
+.head td { font-size:8.5pt; padding:5pt 5pt; }
+.head td:first-child { width:1.7in; color:var(--mute); }
+.head td .line { display:block; border-bottom:1px solid var(--ink); height:12pt; }
+.sig { display:grid; grid-template-columns:1fr 1fr; gap:.3in; margin-top:12pt; font-size:8pt; }
+.sig div { border-top:1px solid var(--ink); padding-top:4pt; }
+</style></head><body><section class="page "><div class="head"><div class="n">FREEPORT</div><div class="r">Wholesale · Drop 001 · Port of Entry<br>Thursday 11 February 2027</div></div><div class="stamp">DRAFT<small>NAME UNDER SEARCH · NOT FOR RELEASE</small></div><h2>Wholesale order form · Drop 001 · Port of Entry</h2><p class="hold">Draft. Wholesale prices, minimum and payment terms are set by Leo; blanks are blanks. Not for circulation until the name clears. The line sheet shows the pieces.</p><table class="head"><tr><td>Stockist</td><td><span class="line"></span></td></tr><tr><td>Ship to</td><td><span class="line"></span></td></tr><tr><td>Buyer, order date</td><td><span class="line"></span></td></tr><tr><td>NY resale certificate (ST-120)</td><td>on file: yes / no (no tax is charged on a wholesale order once it is)</td></tr><tr><td>Ship window</td><td>week of 8 February 2027, New York · cancel date: order void if not shipped by ____</td></tr></table><table class="of"><tr><th>Piece</th><th>Colourway</th><th>Retail</th><th>Wholesale</th><th>S</th><th>M</th><th>L</th><th>XL</th><th>Units</th><th>Total</th></tr><tr><td><b>FP-001-03</b> Declaration Tee</td><td>Black</td><td class="w">$62</td><td class="w blank">$ ____</td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td><td class="w blank">$</td></tr><tr><td><b>FP-001-03</b> Declaration Tee</td><td>White</td><td class="w">$62</td><td class="w blank">$ ____</td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td><td class="w blank">$</td></tr><tr><td><b>FP-001-04</b> Stud Tee</td><td>Off-white</td><td class="w">$64</td><td class="w blank">$ ____</td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td><td class="w blank">$</td></tr><tr><td><b>FP-001-04</b> Stud Tee</td><td>Olive</td><td class="w">$64</td><td class="w blank">$ ____</td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td><td class="w blank">$</td></tr><tr><td><b>FP-001-05</b> Manifest Long Sleeve</td><td>Black</td><td class="w">$85</td><td class="w blank">$ ____</td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td><td class="w blank">$</td></tr><tr><td><b>FP-001-05</b> Manifest Long Sleeve</td><td>Heather</td><td class="w">$85</td><td class="w blank">$ ____</td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td><td class="w blank">$</td></tr><tr><td><b>FP-001-06</b> Bonded Hoodie</td><td>Black</td><td class="w">$150</td><td class="w blank">$ ____</td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td><td class="w blank">$</td></tr><tr><td><b>FP-001-06</b> Bonded Hoodie</td><td>Sand</td><td class="w">$150</td><td class="w blank">$ ____</td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td><td class="w blank">$</td></tr><tr><td colspan="8" style="text-align:right">Order total</td><td class="n"></td><td class="w blank">$</td></tr></table><h3>Terms</h3><table class="terms"><tr><td>Payment</td><td class="blank">____ (first order pro forma unless agreed; later orders ____)</td></tr><tr><td>Minimum</td><td class="blank">$ ____ per order · ____ units per style</td></tr><tr><td>Delivery</td><td>Tracked, from New York, in the ship window above; the order is void if we have not shipped by the cancel date.</td></tr><tr><td>Returns</td><td>Damaged or wrong pieces replaced or credited within 14 days of receipt; no returns of unsold stock.</td></tr><tr><td>Runs</td><td>Printed once; sold-out sizes are not reprinted. Stockist orders are allocated before the public link opens.</td></tr></table><div class="sig"><div>Stockist · name, date</div><div>Label · a person at the studio, name, date</div></div><div class="foot"><span>Freeport · High Tide Studios · New York</span><span>Order form</span></div></section></body></html>

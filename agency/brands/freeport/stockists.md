@@ -35,6 +35,7 @@ piece. It is on the label too.
 [Leo]
 [label name, New York]
 
-Attach: `decks/wholesale-line-sheet.pdf` (one page; the stockist deck `decks/drop-001-stockist/` only if they ask
-for more). Terms on the sheet are Leo's to fill (wholesale price, minimums, payment); nothing is quoted in the
+Attach: `decks/wholesale-line-sheet.pdf` (one page) and `decks/wholesale-order-form.pdf` (one page: size grid per
+colourway, ship window, cancel date, terms, two signatures; the stockist deck `decks/drop-001-stockist/` only if they
+ask for more). Terms on the sheet are Leo's to fill (wholesale price, minimums, payment); nothing is quoted in the
 email. One store per draft; Extra Butter's draft is a different email, written by Leo, because they are a client.

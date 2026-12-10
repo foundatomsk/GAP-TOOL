@@ -42,7 +42,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: `tools/new_client.py` opens a client folder from the template; designer agent and post skill now name the previews and the stories.
+- **freeport**: 2026-12-10: Wholesale order form built beside the line sheet (`decks/wholesale-order-form.pdf`: size grid per colourway, ship window, cancel date, terms blank, two signatures).
   (`brands/freeport/status.md`)
 
 ## Instagram queue
@@ -74,6 +74,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 - `brands/freeport/decks/drop-001-popup/deck.pdf` (PDF)
 - `brands/freeport/decks/drop-001-stockist/deck.pdf` (PDF)
 - `brands/freeport/decks/wholesale-line-sheet.pdf` (PDF)
+- `brands/freeport/decks/wholesale-order-form.pdf` (PDF)
 - `brands/freeport/press/kit/press-kit.pdf` (PDF)
 
 ## Latest decisions
@@ -87,6 +88,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Quarter goals: lead measures name what is now ready
 - 2026-12-10 Weekly review W50 rewritten for both blocks; packet regenerated
 - 2026-12-10 Status board shows the newest decisions, not the oldest
 - 2026-12-10 new_client.py; post skill and designer agent name the previews and stories
@@ -94,4 +96,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Studio queue to 24 posts: the not-allowed list and the one-typeface reel
 - 2026-12-10 Gap Tool demo GIF for the site page; ai_generated field documented and checked
 - 2026-12-10 Stockist email draft; check.sh smoke-runs the day list, calendar and rename
-- 2026-12-10 Press outlet list by angle with evidence and a proposed order
