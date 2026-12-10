@@ -184,7 +184,9 @@ def decks():
         if os.path.isdir(d):
             has_pdf = bool(glob.glob(os.path.join(d, "*.pdf")))
             out.append((rel(d), "PDF" if has_pdf else "HTML only"))
-    for p in sorted(glob.glob(os.path.join(ROOT, "brands", "*", "decks", "*.pdf"))):
+    for p in sorted(glob.glob(os.path.join(ROOT, "brands", "*", "decks", "*.pdf")) +
+                    glob.glob(os.path.join(ROOT, "brands", "*", "decks", "*", "*.pdf")) +
+                    glob.glob(os.path.join(ROOT, "brands", "*", "press", "kit", "*.pdf"))):
         out.append((rel(p), "PDF"))
     return out
 

@@ -67,7 +67,10 @@ Full text and lead measures: `goals/current-quarter.md`.
 - `decks/2026-12-10-sample-proposal` (PDF)
 - `decks/2026-12-10-studio-capabilities` (PDF)
 - `brands/freeport/decks/drop-001-line-sheet.pdf` (PDF)
-- `brands/freeport/decks/line-sheet.pdf` (PDF)
+- `brands/freeport/decks/drop-001-popup/deck.pdf` (PDF)
+- `brands/freeport/decks/drop-001-stockist/deck.pdf` (PDF)
+- `brands/freeport/decks/wholesale-line-sheet.pdf` (PDF)
+- `brands/freeport/press/kit/press-kit.pdf` (PDF)
 
 ## Latest decisions
 
@@ -80,6 +83,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Store policies page draft and a line for the second press pitch
 - 2026-12-10 What-we-cut post: name the held tee and the unconfirmed name accurately
 - 2026-12-10 Five February studio posts; the January Gap Tool reel gets a stand-in video
 - 2026-12-10 Two more reels: the Freeport ledger and the studio one-edge rule
@@ -87,4 +91,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Reels: a deterministic CSS-animation renderer and the first two clips
 - 2026-12-10 tee_data.py: the Tee Design Breakdown numbers recomputed from the CSV
 - 2026-12-10 Outreach skill gains a vet mode; client template gains intake and handoff
-- 2026-12-10 Small-shop leads vetted from press: two parked, eight with a specific gap

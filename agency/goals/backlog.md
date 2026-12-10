@@ -19,12 +19,26 @@ promoted or dropped.
   declaration), in the studio's pop-up format. Number: one four-slide concept.
 
 - ~~2026-12-10: **Customs Desk kit artwork**~~ drawn 10 Dec (`brands/freeport/print/popup/`): the visitor card, ledger page, desk sign and stamp die from the pop-up deck. Number: four print files.
+- ~~2026-12-10: **One check script and CI**~~ done 10 Dec (`check.sh`, `.github/workflows/check.yml`). Number: one command, green.
+- ~~2026-12-10: **Press kit as one PDF**~~ built 10 Dec (`brands/freeport/press/kit/`). Number: six pages.
+- ~~2026-12-10: **Vet all nineteen leads from press**~~ done 10 Dec (two research files; six parked, thirteen with a gap). Number: 19 rows vetted.
+- ~~2026-12-10: **Profile-grid preview**~~ done 10 Dec (`tools/grid_preview.py`). Number: one PNG per account.
+- ~~2026-12-10: **Lawyer's clearance pack**~~ written 10 Dec (`brands/freeport/legal/`). Number: one brief, one email.
+- ~~2026-12-10: **Wholesale line sheet from the catalog**~~ built 10 Dec. Number: one page.
+- ~~2026-12-10: **Tee-data recompute tool**~~ done 10 Dec (`tools/tee_data.py`). Number: twelve measures, one command.
+- ~~2026-12-10: **Reels**~~ four rendered 10 Dec (`tools/render_reel.js`, `tools/reels.py`). Number: two per account.
+- ~~2026-12-10: **February studio posts**~~ five added 10 Dec. Number: studio February at nine.
+- ~~2026-12-10: **Platform and AI-disclosure briefs**~~ written 10 Dec (`research/`). Number: two briefs, one tool fix (Graph API pin).
+- 2026-12-10: **A third Freeport reel for drop week** (the six pieces, one per second, from the product renders). Number: one reel, queued 9 Feb.
+- 2026-12-10: **Studio teach reels** for the January teach posts (contrast, one typeface, three photos) as motion versions. Number: three reels.
+- 2026-12-10: **Drop 002 stripe-order diagrams** as a spec page (no garments drawn): the six declared stripe sequences as bars with their sources. Number: one page in `brands/freeport/drop-002.md`.
+- 2026-12-10: **A mock post per cleared lead**, once Leo clears a batch (W50 target 3): one image each in the lead's own words, labelled as a sample. Number: one per cleared lead.
 
 ## Blocked on Leo
 - 2026-12-10: Outreach first touches for the 19 cleared leads (needs the batch cleared): 10 Gmail drafts a week.
 - 2026-12-10: Instagram publishing (needs credentials and per-post approval): first studio post 6 January.
 - 2026-12-10: Store sync (needs the Squarespace key and the name): six products pushed as drafts.
-- 2026-12-10: Printer quotes (needs the yes per piece): three quotes by 8 January.
+- 2026-12-10: Printer quotes (needs the yes per piece; a printer shortlist is being researched 10 Dec): three quotes by 8 January.
 - 2026-12-10: Studio feed photos from the case studies (needs client photo permission).
 
 ## Dropped

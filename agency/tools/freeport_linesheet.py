@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Freeport wholesale line sheet: one letter page from store/catalog.yaml.
+"""Freeport wholesale line sheet (one letter page for stockists; the seven-page production line sheet for printers is drop-001-line-sheet.html) from store/catalog.yaml.
 
-    python3 tools/freeport_linesheet.py        # brands/freeport/decks/line-sheet.html and .pdf
+    python3 tools/freeport_linesheet.py        # brands/freeport/decks/wholesale-line-sheet.html and .pdf
 
 Rows come from the catalog (SKU, name, retail, colourways, image), so the sheet
 and the store never disagree. Wholesale, minimums and terms are blanks until Leo
@@ -73,10 +73,10 @@ def build():
     html = ('<!doctype html><html><head><meta charset="utf-8"><title>Freeport line sheet</title>'
             f'<style>{pk.CSS}{EXTRA_CSS}</style></head><body>{page}</body></html>')
     os.makedirs(OUT, exist_ok=True)
-    html_path = os.path.join(OUT, "line-sheet.html")
+    html_path = os.path.join(OUT, "wholesale-line-sheet.html")
     with open(html_path, "w", encoding="utf-8") as f:
         f.write(fa.rename(html))
-    pdf_path = os.path.join(OUT, "line-sheet.pdf")
+    pdf_path = os.path.join(OUT, "wholesale-line-sheet.pdf")
     subprocess.run(["node", os.path.join(HERE, "render_pdf.js"), html_path, pdf_path], check=True, stdout=subprocess.DEVNULL)
     print("wrote", os.path.relpath(pdf_path, ROOT))
 
