@@ -39,7 +39,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: Sample client folder filled for the fictional Marlow Bakes (`clients/_sample-marlow-bakes/`): intake answered, brief, six status lines, email 1 as sent, handoff half ticked.
+- **freeport**: 2026-12-10: Proposed size grade written (`spec/size-grade.md`, S to XL around the M anchors, hoodie one inch wider); the blank's sheet replaces it, then the policies chart and catalog are filled.
   (`brands/freeport/status.md`)
 
 ## Instagram queue
@@ -84,6 +84,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Sample client folder: the template filled for a fictional bakery
 - 2026-12-10 One-page brand guide: brand/guide.pdf from the brand facts
 - 2026-12-10 Studio launch-week stories: six 1080 x 1920 frames for hand posting
 - 2026-12-10 Sample case-study deck: the Metrocard Tee in the deck's own facts
@@ -91,4 +92,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Drop 001 quote pack: printer and label RFQs, blank comparison
 - 2026-12-10 Freeport drop-week stories: six 1080 x 1920 frames for hand posting
 - 2026-12-10 First-touch prep: one block per vetted lead
-- 2026-12-10 Studio about page copy: the AI part first, two routes

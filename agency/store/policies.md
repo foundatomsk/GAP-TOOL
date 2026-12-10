@@ -20,7 +20,8 @@ while the size is in stock.
 ## Sizing
 
 Boxy. If you are between sizes, take the smaller one. Measurements per piece are on each product page and in the
-size chart below; they are the blank's measurements and can vary by half an inch.
+size chart below; they are the blank's measurements and can vary by half an inch. (A proposed grade around the
+size-M anchors is in `brands/freeport/spec/size-grade.md`; the blank's spec sheet replaces it.)
 
 | Size | Chest (in, flat) | Body length (in) | Sleeve (in) |
 |---|---|---|---|

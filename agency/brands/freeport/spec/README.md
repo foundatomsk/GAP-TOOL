@@ -30,6 +30,7 @@ Shared across the drop:
 | `001-06-bonded-hoodie.md` | Bonded hoodie |
 | `001-01-stack-hit-tee.md` | Stack hit tee (on legal hold; house-mark variant speced) |
 | `001-02-rich-in-soul-tee.md` | Rich in Soul tee (on legal hold; embroidery spec only) |
+| `size-grade.md` | proposed S to XL grade around the M anchors; replaced by the blank's spec sheet |
 
 Sign-off order: Leo approves the artwork, then a strike-off on the actual blank, then the
 size-M sample, then the run. Nothing is ordered until Leo says yes per piece.
