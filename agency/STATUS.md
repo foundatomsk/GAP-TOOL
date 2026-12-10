@@ -39,7 +39,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: Production plan written backwards from 11 Feb (`production.md`): name by 19 Dec, quotes by 8 Jan, samples 22 Jan, strike-offs 27 Jan, run 1 Feb, stock 8 Feb. Open items table refreshed. Ball: Leo (lawyer booking is the critical path).
+- **freeport**: 2026-12-10: Drop 002 "Bonded" brief, draft 01 (`drop-002.md`): six pieces with declared stripe orders, ledger blue, calendar backwards from 13 May; second tee-data read shows rib knit and stripes are both empty cells. Ball: Leo (read, cut, yes to draw).
   (`brands/freeport/status.md`)
 
 ## Instagram queue
@@ -79,6 +79,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Goal backlog, campaign results table, tee re-tag routine rewritten for the real data path, agent briefs point at the tools
 - 2026-12-10 Freeport production plan backwards from the drop date; open items refreshed
 - 2026-12-10 Approval packet: one PDF of everything waiting on Leo, with thumbnails
 - 2026-12-10 Label rename tool (tested end to end on a copy), Freeport press kit drafts, one post wording fix
@@ -86,4 +87,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Brand-side lead list for the deck's audience, Freeport stockist candidates, goal lead measures updated
 - 2026-12-10 Studio feed: Work posts from real case studies, samples labelled, Gap Tool claims softened
 - 2026-12-10 Gap Tool sell sheet and a studio capabilities deck in the editorial theme
-- 2026-12-10 Runner-name pre-screen, store catalog lint and the December store audit
