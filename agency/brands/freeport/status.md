@@ -36,3 +36,4 @@
 - 2026-12-10: Sample case-study deck built (`decks/2026-12-10-sample-case-study/`, Metrocard Tee, eight slides, editorial theme); the /deck skill now has a starting spec for each deck type.
 - 2026-12-10: Studio launch-week stories rendered (six frames, `marketing/instagram/assets/stories/`, `tools/studio_stories.py`) for hand posting from 6 Jan; the first frame says the AI part first.
 - 2026-12-10: One-page brand guide built (`brand/guide.pdf`, `tools/brand_guide.py`); the Brand Sprint's guide deliverable now has a template.
+- 2026-12-10: Sample client folder filled for the fictional Marlow Bakes (`clients/_sample-marlow-bakes/`): intake answered, brief, six status lines, email 1 as sent, handoff half ticked.
