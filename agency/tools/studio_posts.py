@@ -232,10 +232,10 @@ def posts():
     # 16 Studio: what a model drafted, what a person cut
     P.append(dict(date="2027-02-15", slug="studio-what-we-cut", pillar="studio", fmt="single",
         pages=[page("Studio · 16", hook("Drafted by a model.<br><em>Cut</em> by a person.", small=True) +
-            '<ul class="list"><li><b>A</b>a client result we had not measured</li><li><b>B</b>a post that used a brand’s logo without asking</li><li><b>C</b>a name that another label already owns</li></ul>' +
+            '<ul class="list"><li><b>A</b>a client result we had not measured</li><li><b>B</b>a tee that heaped seven other brands’ logos</li><li><b>C</b>a name another label may already own</li></ul>' +
             body("Three things the model drafted this quarter and a person took out before they left the folder. The method is the point, and so is the cut."))],
         alt="The words Drafted by a model, cut by a person, then three things that were cut: an unmeasured client result, a tee heaping seven other brands' logos, a name another label may already own.",
-        caption="Drafted by a model. Cut by a person.\n\nThree things that did not leave the folder this quarter: a client result we had not measured, a post that borrowed a brand’s logo, a name another label already owns.\n\nWe say how the work is made. Ask us anything about it."))
+        caption="Drafted by a model. Cut by a person.\n\nThree things that did not leave the folder this quarter: a client result we had not measured, a tee that heaped seven other brands’ logos, a name another label may already own.\n\nWe say how the work is made. Ask us anything about it."))
 
     # 17 Offer: a deck in three days
     P.append(dict(date="2027-02-17", slug="offer-deck", pillar="offer", fmt="single",
