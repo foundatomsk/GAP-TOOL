@@ -7,7 +7,7 @@ Reads the file's front matter (format, asset_url, alt, hashtags) and caption,
 creates a media container, waits for it to be ready, publishes it, then posts
 the hashtags as the first comment. Prints the post ID and permalink.
 
-Needs META_ACCESS_TOKEN and IG_USER_ID in the environment. Refuses files whose
+Needs META_ACCESS_TOKEN and IG_USER_ID in the environment (GRAPH_API_VERSION optional). Refuses files whose
 status is not `approved`. Stories cannot be published by API.
 """
 import json
@@ -17,7 +17,10 @@ import time
 import urllib.parse
 import urllib.request
 
-GRAPH = "https://graph.facebook.com/v21.0"
+# Graph API version. v21.0 retires 21 January 2027; each version lives about two
+# years from the next release. Override with GRAPH_API_VERSION; see
+# research/2026-12-10-platform-changes.md.
+GRAPH = "https://graph.facebook.com/" + os.environ.get("GRAPH_API_VERSION", "v25.0")
 
 
 def read_queue_file(path):
