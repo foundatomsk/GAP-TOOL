@@ -180,6 +180,41 @@ html,body{{margin:0;width:{W}px;height:{H}px;background:var(--paper);color:var(-
 </div></body></html>"""
 
 
+def freeport_six_pieces():
+    pieces = [("001-03", "Declaration tee", "001-03-front.png"), ("001-03", "Declaration tee, back", "001-03-back.png"),
+              ("001-04", "Stud tee", "001-04-front.png"), ("001-05", "Manifest long sleeve", "001-05-front.png"),
+              ("001-06", "Bonded hoodie", "001-06-front.png"), ("001", "Cleared", None)]
+    rel = os.path.relpath(os.path.join(ROOT, "brands", "freeport", "assets", "products"), os.path.join(ROOT, "brands", "freeport", "assets", "reels"))
+    frames, keys = "", ""
+    n = len(pieces)
+    for i, (no, name, img) in enumerate(pieces):
+        body = (f'<img src="{rel}/{img}">' if img else '<div class="stampbox"><div class="t">FREEPORT · NEW YORK</div><div class="b">CLEARED</div><div class="d">001 · 11 FEB 2027</div></div>')
+        frames += f'<div class="f" style="animation-name:k{i}">{body}<div class="cap">{no}<span>{name}</span></div></div>'
+        a, b = 100 * i / n, 100 * (i + 1) / n
+        on = f"{a:.2f}%,{b - 0.01:.2f}%{{opacity:1}}" if i < n - 1 else f"{a:.2f}%,100%{{opacity:1}}"
+        off = f"0%,{a - 0.01:.2f}%{{opacity:0}}" if i > 0 else ""
+        tail = f"{b:.2f}%,100%{{opacity:0}}" if i < n - 1 else ""
+        keys += f"@keyframes k{i}{{{off}{on}{tail}}}"
+    return f"""<!doctype html><html><head><meta charset="utf-8">{FP_FONTS}<style>
+:root{{--ink:#161616;--paper:#F2F1EC;--mute:#5E5E58;--red:#C4161C;--display:Archivo,Inter,'Helvetica Neue',Arial,sans-serif;--mono:'IBM Plex Mono',Menlo,Consolas,monospace}}
+html,body{{margin:0;width:{W}px;height:{H}px;background:var(--paper);color:var(--ink);overflow:hidden}}
+.post{{position:relative;width:{W}px;height:{H}px}}
+.eyebrow{{position:absolute;left:90px;right:90px;top:110px;font:500 24px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);display:flex;justify-content:space-between}}
+.f{{position:absolute;inset:0;opacity:0;animation:k0 6s step-end both}}
+{keys}
+.f img{{position:absolute;left:0;top:300px;width:1080px;height:1080px}}
+.cap{{position:absolute;left:90px;right:90px;top:1440px;font:900 110px/.95 var(--display);letter-spacing:-.03em;color:var(--red)}}
+.cap span{{display:block;font:500 30px/1.3 var(--mono);color:var(--ink);letter-spacing:.1em;text-transform:uppercase;margin-top:20px}}
+.stampbox{{position:absolute;left:150px;top:640px;width:780px;height:320px;border:12px solid var(--red);border-radius:22px;outline:5px solid var(--red);outline-offset:10px;color:var(--red);text-align:center;box-sizing:border-box;padding-top:30px;transform:rotate(-4deg)}}
+.stampbox .t{{font:500 30px/1 var(--mono);letter-spacing:.2em}}.stampbox .b{{font:900 140px/1 var(--display);margin-top:14px}}.stampbox .d{{font:500 30px/1 var(--mono);letter-spacing:.2em;margin-top:14px}}
+.foot{{position:absolute;left:90px;right:90px;bottom:90px;display:flex;justify-content:space-between;font:500 20px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}}
+</style></head><body><div class="post">
+<div class="eyebrow"><span>Freeport · Cleared · Drop 001</span><span>Six pieces, six seconds</span></div>
+{frames}
+<div class="foot"><span>Freeport · New York</span><span>Designed by a model · cleared by a person</span></div>
+</div></body></html>"""
+
+
 REELS = [
     dict(account="freeport", slug="2027-02-06-freeport-bonded-the-stamp-lands", pillar="bonded",
          out_dir=os.path.join(ROOT, "brands", "freeport", "assets", "reels"), name="the-stamp-lands", html=freeport_stamp_lands,
@@ -205,6 +240,12 @@ REELS = [
          hashtags="#smallbusinessdesign #typography #designtips #shoplocal #layout",
          caption="Give the eye one edge.\n\nCentred text has nowhere to return to. Set it left, line it up with one other thing on the page, and it reads as designed.\n\nOne rule a week. Save this one.",
          note="Studio reel 02, the motion version of the 29 Jan teach post."),
+    dict(account="freeport", slug="2027-02-13-freeport-cleared-six-pieces", pillar="cleared",
+         out_dir=os.path.join(ROOT, "brands", "freeport", "assets", "reels"), name="six-pieces", html=freeport_six_pieces,
+         alt="Five product renders of Drop 001, one per second: the Declaration tee front and back, the Stud tee, the Manifest long sleeve, the Bonded hoodie, then a red CLEARED stamp.",
+         hashtags="#freeport #drop001 #cleared #oneink #newyork",
+         caption="Six seconds, the whole drop.\n\nDrop 001 is out. One red ink, printed in New York, every reference declared at the hem. What is left is in the bio.",
+         note="Renders stand in until sample photography; silent. Not posted until the name clears."),
 ]
 
 

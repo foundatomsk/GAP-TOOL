@@ -33,7 +33,7 @@ Checks every file in `marketing/instagram/queue/` against the house rules (field
 
 ## render_reel.js and reels.py
 
-`node tools/render_reel.js in.html out.mp4 [seconds] [fps]` seeks every CSS animation on a page frame by frame and encodes an H.264 MP4 (1080 x 1920) plus a `-cover.png`; deterministic, no screen recording. `python3 tools/reels.py --render` writes the four reel sources (Freeport "The stamp lands" and "The ledger", studio "Drag the space" and "One edge"), renders them and writes their queue files (`format: reel`, `video:` field for the publisher).
+`node tools/render_reel.js in.html out.mp4 [seconds] [fps]` seeks every CSS animation on a page frame by frame and encodes an H.264 MP4 (1080 x 1920) plus a `-cover.png`; deterministic, no screen recording. `python3 tools/reels.py --render` writes the five reel sources (Freeport "The stamp lands", "The ledger" and "Six pieces", studio "Drag the space" and "One edge"), renders them and writes their queue files (`format: reel`, `video:` field for the publisher).
 
 ## grid_preview.py
 
@@ -66,6 +66,10 @@ The studio's first 13 Instagram posts (ideation section 5) as draft queue files 
 ## freeport_linesheet.py
 
 `python3 tools/freeport_linesheet.py`: the one-page wholesale line sheet in `brands/freeport/decks/wholesale-line-sheet.pdf`, rows from `store/catalog.yaml` (so it never disagrees with the store), wholesale and minimums left blank until Leo sets them, held pieces unpriced.
+
+## freeport_drop002.py
+
+`python3 tools/freeport_drop002.py --render`: the Drop 002 stripe orders as one spec page (six sequences as bars, millimetre widths, objects and ports) in `brands/freeport/print/drop-002/`. No garments.
 
 ## freeport_deck.py
 

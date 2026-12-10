@@ -30,6 +30,11 @@ pieces are the drop's reason to exist.
 - Forms, not fonts: official caps for the stamp, the ledger mono for numbers, nothing new.
 - Designed by a model, cleared by a person, printed or knitted inside the neck.
 
+## Stripe orders, drawn as a spec (10 Dec, later)
+The six sequences as bars, widths in millimetres, with their objects and ports: `print/drop-002/stripe-orders.svg`
+(`python3 tools/freeport_drop002.py --render`; preview in `assets/previews/`). No garments drawn. Widths are by eye and
+are checked against the real awning, sock, strap and tape before the knitter is asked.
+
 ## Production questions, for the January quotes
 - Yarn-dyed rib with a custom stripe order has a minimum per colourway; find out what it is before drawing 002-01 to
   002-04. If it is above the run, knit one stripe order and vary the blank, or print the order on a plain rib.

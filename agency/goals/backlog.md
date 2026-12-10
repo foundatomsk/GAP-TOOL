@@ -29,16 +29,16 @@ promoted or dropped.
 - ~~2026-12-10: **Reels**~~ four rendered 10 Dec (`tools/render_reel.js`, `tools/reels.py`). Number: two per account.
 - ~~2026-12-10: **February studio posts**~~ five added 10 Dec. Number: studio February at nine.
 - ~~2026-12-10: **Platform and AI-disclosure briefs**~~ written 10 Dec (`research/`). Number: two briefs, one tool fix (Graph API pin).
-- 2026-12-10: **A third Freeport reel for drop week** (the six pieces, one per second, from the product renders). Number: one reel, queued 9 Feb.
+- ~~2026-12-10: **A third Freeport reel for drop week**~~ rendered 10 Dec (six pieces, queued 13 Feb). Number: one reel.
 - 2026-12-10: **Studio teach reels** for the January teach posts (contrast, one typeface, three photos) as motion versions. Number: three reels.
-- 2026-12-10: **Drop 002 stripe-order diagrams** as a spec page (no garments drawn): the six declared stripe sequences as bars with their sources. Number: one page in `brands/freeport/drop-002.md`.
+- ~~2026-12-10: **Drop 002 stripe-order diagrams**~~ drawn 10 Dec (`brands/freeport/print/drop-002/stripe-orders.svg`). Number: one page.
 - 2026-12-10: **A mock post per cleared lead**, once Leo clears a batch (W50 target 3): one image each in the lead's own words, labelled as a sample. Number: one per cleared lead.
 
 ## Blocked on Leo
 - 2026-12-10: Outreach first touches for the 19 cleared leads (needs the batch cleared): 10 Gmail drafts a week.
 - 2026-12-10: Instagram publishing (needs credentials and per-post approval): first studio post 6 January.
 - 2026-12-10: Store sync (needs the Squarespace key and the name): six products pushed as drafts.
-- 2026-12-10: Printer quotes (needs the yes per piece; a printer shortlist is being researched 10 Dec): three quotes by 8 January.
+- 2026-12-10: Printer quotes (needs the yes per piece; shortlist of 8 printers and 4 label makers in `research/2026-12-10-printers.md`): three quotes by 8 January.
 - 2026-12-10: Studio feed photos from the case studies (needs client photo permission).
 
 ## Dropped

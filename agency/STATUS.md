@@ -39,12 +39,12 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: store policies page drafted (`store/policies.md`: shipping, returns, size chart with blanks, care, how it is made); pitch 2 gains "no brand we have found says who decided". Waiting on Leo: carrier, return label cost, the blank's measurements.
+- **freeport**: 2026-12-10: printer and label-maker shortlist researched (`research/2026-12-10-printers.md`: 8 printers, 4 label makers, six questions to ask each); Drop 002 stripe orders drawn as a spec page (no garments); fifth reel "Six pieces" queued 13 Feb. Queue 40 files, 0 errors. Waiting on Leo: yes per piece, then the quote requests go out from Leo.
   (`brands/freeport/status.md`)
 
 ## Instagram queue
 
-- 39 queue files (draft 39); by account: freeport 19, studio 20. All pass `tools/queue_check.py`.
+- 40 queue files (draft 40); by account: freeport 20, studio 20. All pass `tools/queue_check.py`.
 - Nothing publishes without Leo's approval per post (`status: approved`).
 
 | Date | Account | Pillar | Status | File |
@@ -83,6 +83,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Wholesale line sheet renamed apart from the production sheet; backlog refreshed
 - 2026-12-10 Store policies page draft and a line for the second press pitch
 - 2026-12-10 What-we-cut post: name the held tee and the unconfirmed name accurately
 - 2026-12-10 Five February studio posts; the January Gap Tool reel gets a stand-in video
@@ -90,4 +91,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 AI disclosure brief and case-studies page copy
 - 2026-12-10 Reels: a deterministic CSS-animation renderer and the first two clips
 - 2026-12-10 tee_data.py: the Tee Design Breakdown numbers recomputed from the CSV
-- 2026-12-10 Outreach skill gains a vet mode; client template gains intake and handoff
