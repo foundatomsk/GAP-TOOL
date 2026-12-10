@@ -38,3 +38,4 @@
 - 2026-12-10: One-page brand guide built (`brand/guide.pdf`, `tools/brand_guide.py`); the Brand Sprint's guide deliverable now has a template.
 - 2026-12-10: Sample client folder filled for the fictional Marlow Bakes (`clients/_sample-marlow-bakes/`): intake answered, brief, six status lines, email 1 as sent, handoff half ticked.
 - 2026-12-10: Proposed size grade written (`spec/size-grade.md`, S to XL around the M anchors, hoodie one inch wider); the blank's sheet replaces it, then the policies chart and catalog are filled.
+- 2026-12-10: Press outlet list written (`press/outlets.md`, fifteen desks by angle with evidence and a proposed order); no names, nobody contacted.

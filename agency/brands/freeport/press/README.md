@@ -10,6 +10,7 @@ The name in every file comes through `tools/rename_label.py` like the rest of th
 | `images.md` | what images exist today and what replaces them |
 | `kit/press-kit.pdf` | the kit as one PDF (cover, release, fact sheet, pieces, label and prints, contact), built by `python3 tools/freeport_presskit.py` from the files above; every page stamped DRAFT until the name clears |
 | `pitches.md` | three short pitch notes by angle, under 120 words each, to become Gmail drafts after Leo picks outlets |
+| `outlets.md` | fifteen outlets by angle with the evidence we have on each and the route to check; a proposed order (two embargoed, the morning of, pop-up week, after) |
 
 Rule: a writer gets the release, the fact sheet and a folder link to the images. Never the spec sheets or the
 brief. Prices in the release match `store/catalog.yaml` on the day.
