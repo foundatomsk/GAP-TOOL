@@ -68,3 +68,9 @@ The geometry and drag behaviour are covered by unit tests. The plug-in itself wa
 ## Fallback: the script
 
 If you cannot build a plug-in, `script/GapTool.jsx` offers the same four operations from a dialog (File > Scripts > Other Script). It is numeric rather than drag-based, since scripting cannot add canvas tools to Illustrator.
+
+## Also in this repository: Studio HQ
+
+`agency/` is the operating structure for an AI-run design agency (standing brief, goals,
+clients, pipeline, Instagram queue, store catalog, skills, agents, routines, tools). It is
+self-contained and meant to move to its own repository. Start at `agency/README.md`.

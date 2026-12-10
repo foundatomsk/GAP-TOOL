@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Post template</title>
+<!--
+  Instagram feed post template, 1080 x 1350 (portrait).
+  Pick a direction with  data-theme="paper" | "tape" | "night"  on <html>,
+  fill the three text slots, render with tools/render_asset.js:
+    node tools/render_asset.js brand/post-template.html out.png 1080 1350
+  Everything is a CSS variable so the designer agent can swap palette/type
+  without touching layout. Fonts are system stacks so renders are reproducible
+  anywhere; swap for brand fonts in brand.md once chosen.
+-->
+<style>
+  :root {
+    --w: 1080px; --h: 1350px; --margin: 90px;         /* 1/12 of the short side */
+    --ink: #141414; --paper: #f4efe6; --accent: #d8321f; --muted: #7a756d;
+    --display: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --text: Georgia, "Times New Roman", serif;
+    --label: "SF Mono", Menlo, Consolas, monospace;
+  }
+  [data-theme="tape"]  { --ink: #1f2226; --paper: #f7f8f8; --accent: #f2c200; --muted: #7d838a;
+                         --text: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  [data-theme="night"] { --ink: #ede6d8; --paper: #121417; --accent: #7fe3c3; --muted: #8a8f96; }
+
+  html, body { margin: 0; width: var(--w); height: var(--h); background: var(--paper); color: var(--ink); }
+  .post { position: relative; width: var(--w); height: var(--h); padding: var(--margin); box-sizing: border-box;
+          display: flex; flex-direction: column; justify-content: space-between; }
+  .label { font: 500 22px/1 var(--label); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .hook { font: 700 96px/1.02 var(--display); letter-spacing: -.02em; margin: 0; max-width: 100%; }
+  .hook em { font-style: normal; color: var(--accent); }
+  .figure { display: flex; gap: 24px; margin: 48px 0; }
+  .figure .card { flex: 1; aspect-ratio: 1/1; display: flex; align-items: center; justify-content: center;
+                  font: 700 44px/1.1 var(--display); text-align: center; padding: 24px; box-sizing: border-box; }
+  .figure .bad { background: #d9d9d9; color: #b8b8b8; }
+  .figure .good { background: var(--paper); color: var(--ink); outline: 3px solid var(--ink); outline-offset: -3px; }
+  [data-theme="night"] .figure .good { background: #e9e2d4; color: #121417; }
+  .body { font: 400 34px/1.35 var(--text); margin: 0; max-width: 820px; }
+  .foot { display: flex; justify-content: space-between; align-items: flex-end; }
+  .foot .brand { font: 700 26px/1 var(--display); letter-spacing: -.01em; }
+  .foot .rule { position: absolute; left: var(--margin); right: var(--margin); bottom: calc(var(--margin) + 56px);
+                height: 3px; background: var(--accent); }
+</style>
+</head>
+<body>
+<div class="post">
+  <div class="label">Teach · 01</div>
+  <h1 class="hook">Your sign is not the problem.<br>The <em>contrast</em> is.</h1>
+  <div class="figure">
+    <div class="card bad">OPEN<br>DAILY</div>
+    <div class="card good">OPEN<br>DAILY</div>
+  </div>
+  <p class="body">Grey on light grey reads fine on your screen and vanishes on the street. Dark ink on a warm paper tone fixes most of it without touching the logo.</p>
+  <div class="rule"></div>
+  <div class="foot">
+    <div class="brand">GAP STUDIO</div>
+    <div class="label">@gapstudio</div>
+  </div>
+</div>
+</body>
+</html>

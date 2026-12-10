@@ -1,0 +1,160 @@
+#!/usr/bin/env python3
+"""Keep Squarespace in step with store/catalog.yaml.
+
+    python3 tools/squarespace_sync.py diff     # what would change (never writes)
+    python3 tools/squarespace_sync.py push     # apply the diff (after approval)
+    python3 tools/squarespace_sync.py audit    # stock, stale listings, missing content
+
+Needs SQUARESPACE_API_KEY. Uses the Commerce API (products, inventory, orders).
+Site pages and the blog have no API and are out of scope.
+
+This is a working skeleton: diff and audit are implemented; push creates and
+updates products but leaves image upload for the first real run, since it
+needs the site's image hosting rules confirmed.
+"""
+import json
+import os
+import sys
+import urllib.request
+from datetime import datetime, timedelta
+
+API = "https://api.squarespace.com/1.0/commerce"
+CATALOG = os.path.join(os.path.dirname(__file__), "..", "store", "catalog.yaml")
+
+
+def load_catalog():
+    try:
+        import yaml  # PyYAML
+    except ImportError:
+        sys.exit("pip install pyyaml")
+    with open(CATALOG, encoding="utf-8") as f:
+        return yaml.safe_load(f).get("products", [])
+
+
+def api(method, path, body=None):
+    key = os.environ.get("SQUARESPACE_API_KEY")
+    if not key:
+        sys.exit("SQUARESPACE_API_KEY must be set")
+    req = urllib.request.Request(f"{API}/{path}", method=method,
+                                 data=json.dumps(body).encode() if body else None,
+                                 headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json",
+                                          "User-Agent": "studio-hq-sync/1.0"})
+    with urllib.request.urlopen(req) as r:
+        return json.load(r) if r.length != 0 else {}
+
+
+def live_products():
+    out, cursor = [], None
+    while True:
+        page = api("GET", "products" + (f"?cursor={cursor}" if cursor else ""))
+        out += page.get("products", [])
+        cursor = page.get("pagination", {}).get("nextPageCursor")
+        if not cursor:
+            break
+    return out
+
+
+def by_sku(products):
+    m = {}
+    for p in products:
+        for v in p.get("variants", []):
+            m[v.get("sku")] = (p, v)
+    return m
+
+
+def diff():
+    want = load_catalog()
+    live = by_sku(live_products())
+    create, update, retire = [], [], []
+    seen = set()
+    for p in want:
+        for v in p.get("variants", [{"sku": p["sku"], "stock": None}]):
+            seen.add(v["sku"])
+            if v["sku"] not in live:
+                if p.get("status") != "retired":
+                    create.append(v["sku"])
+                continue
+            lp, lv = live[v["sku"]]
+            changes = {}
+            if lp.get("name") != p["name"]:
+                changes["name"] = (lp.get("name"), p["name"])
+            live_price = float(lv.get("pricing", {}).get("basePrice", {}).get("value", 0))
+            if abs(live_price - float(p["price"])) > 0.001:
+                changes["price"] = (live_price, p["price"])
+            if (p.get("status") == "retired") != (not lp.get("isVisible", True)):
+                changes["visible"] = (lp.get("isVisible"), p.get("status") != "retired")
+            if changes:
+                update.append((v["sku"], changes))
+    for sku in live:
+        if sku not in seen:
+            retire.append(sku)
+    return create, update, retire
+
+
+def cmd_diff():
+    create, update, retire = diff()
+    print("CREATE:", create or "none")
+    print("UPDATE:")
+    for sku, ch in update or []:
+        print(" ", sku, ch)
+    if not update:
+        print("  none")
+    print("RETIRE (live but not in catalog):", retire or "none")
+
+
+def cmd_push():
+    create, update, retire = diff()
+    want = {p["sku"]: p for p in load_catalog()}
+    live = by_sku(live_products())
+    for sku in create:
+        p = want.get(sku) or next(q for q in want.values() if any(v["sku"] == sku for v in q.get("variants", [])))
+        body = {"type": "PHYSICAL", "name": p["name"], "description": p.get("description", ""),
+                "isVisible": p.get("status") == "live",
+                "variants": [{"sku": v["sku"], "pricing": {"basePrice": {"currency": "USD", "value": str(p["price"])}},
+                              "stock": {"quantity": v.get("stock", 0), "unlimited": False},
+                              "attributes": {v.get("option", "Default"): v.get("value", "Default")}}
+                             for v in p.get("variants", [{"sku": p["sku"], "stock": 0}])]}
+        print("create", sku, api("POST", "products", body).get("id"))
+    for sku, ch in update:
+        lp, lv = live[sku]
+        body = {}
+        if "name" in ch:
+            body["name"] = ch["name"][1]
+        if "visible" in ch:
+            body["isVisible"] = ch["visible"][1]
+        if body:
+            api("POST", f"products/{lp['id']}", body)
+        if "price" in ch:
+            api("POST", f"products/{lp['id']}/variants/{lv['id']}",
+                {"pricing": {"basePrice": {"currency": "USD", "value": str(ch["price"][1])}}})
+        print("update", sku, ch)
+    for sku in retire:
+        print("retire (manual): ", sku, "is live but not in catalog.yaml; add it or hide it in Squarespace")
+
+
+def cmd_audit():
+    live = live_products()
+    since = (datetime.utcnow() - timedelta(days=60)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    orders = api("GET", f"orders?modifiedAfter={since}&modifiedBefore={datetime.utcnow().strftime('%Y-%m-%dT%H:%M:%SZ')}")
+    sold = set()
+    for o in orders.get("result", []):
+        for li in o.get("lineItems", []):
+            sold.add(li.get("sku"))
+    for p in live:
+        flags = []
+        if not p.get("images"):
+            flags.append("no image")
+        if not (p.get("description") or "").strip():
+            flags.append("no description")
+        for v in p.get("variants", []):
+            q = v.get("stock", {}).get("quantity")
+            if q == 0:
+                flags.append(f"{v.get('sku')} out of stock")
+            if v.get("sku") not in sold:
+                flags.append(f"{v.get('sku')} no sale in 60 days")
+        if flags:
+            print(p.get("name"), "->", "; ".join(flags))
+
+
+if __name__ == "__main__":
+    {"diff": cmd_diff, "push": cmd_push, "audit": cmd_audit}.get(sys.argv[1] if len(sys.argv) > 1 else "", lambda: sys.exit(__doc__))()

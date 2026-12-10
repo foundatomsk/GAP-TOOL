@@ -1,0 +1,11 @@
+Weekly reviews, one file per ISO week: `2027-W03.md`. Written by `/weekly-review`.
+
+```
+# Week 2027-W03
+
+## Shipped
+## Slipped (and why)
+## Waiting on Leo
+## Targets for next week (three)
+## Numbers (goal metrics this week vs last)
+```

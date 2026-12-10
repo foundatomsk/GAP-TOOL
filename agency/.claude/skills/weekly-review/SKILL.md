@@ -1,0 +1,13 @@
+---
+name: weekly-review
+description: Monday review: what shipped, what slipped, what waits on Leo, three targets for the week, goal numbers.
+---
+
+# /weekly-review
+
+1. Read `goals/current-quarter.md`, the previous file in `goals/weekly/`, every `clients/*/status.md`, `pipeline/leads.md`, the Instagram queue and `published/`.
+2. Write `goals/weekly/YYYY-WW.md` with the sections in `goals/weekly/README.md`.
+3. Numbers: for each quarterly goal, this week vs last week. If a metric cannot be read (no API access yet), say so rather than guess.
+4. Targets: three for the week, each tied to a goal, each with an owner (Leo or agency) and a day.
+5. Flags: anything waiting on Leo for more than a week, any lead with no touch in 14 days, any client with no status line in 7 days.
+6. Keep it under 400 words. Leo reads it on a phone.
