@@ -43,7 +43,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: Sales tax researched (`research/2026-12-10-sales-tax.md`, excerpts only): under-$110 pieces exempt per item, hoodie taxed at the delivery rate, Squarespace automated taxes with the clothing code required, Certificate of Authority 20 days ahead, ST-120 for stockists. Folded into the store README, policies, run-of-show and stockist paperwork. The accountant confirms before the store opens.
+- **freeport**: 2026-12-10: Drop-day online run sheet written (`marketing/campaigns/2027-02-drop-001/drop-day.md`: the week before, the hours, a counts table, the ifs) and drop-week replies (`copy/replies.md`: DM answers, six emails, what is not answered). Waiting on Leo: return-label cost, whether the printer may be named, the studio email address.
   (`brands/freeport/status.md`)
 
 ## Instagram queue
@@ -89,6 +89,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Freeport packaging kit and spec; sales-tax brief folded into store, policies, run of show
 - 2026-12-10 Tools: clear pyflakes nits; stockist deck terms note lives in the generator
 - 2026-12-10 Freeport folder index; routine reminds of hand-posted stories
 - 2026-12-10 Wholesale terms brief folded into the stockist pack and the review
@@ -96,4 +97,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Wholesale order form: one page beside the line sheet
 - 2026-12-10 Quarter goals: lead measures name what is now ready
 - 2026-12-10 Weekly review W50 rewritten for both blocks; packet regenerated
-- 2026-12-10 Status board shows the newest decisions, not the oldest

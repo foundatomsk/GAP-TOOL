@@ -43,6 +43,22 @@ estimated. The recommendation at the foot is three lines. Leo picks and pays.*
 | Natural ground confirmed | | | |
 | **Total for 600 labels + samples** | | | |
 
+## Packaging (second lot; spec and quantities in `../spec/packaging.md`)
+
+| | Quote A | Quote B | Quote C |
+|---|---|---|---|
+| House (printer or sticker house) | | | |
+| Swing tags, 5 artworks, 160 each, drilled | | | |
+| Packing cards, 500 | | | |
+| Seal stickers, 500, paper (tears, not peels) | yes / no | | |
+| Size stickers, 4 artworks, 200 each | | | |
+| Set-up per artwork | | | |
+| Stock confirmed: 300 gsm uncoated natural white; matte paper sticker | | | |
+| Lead time (working days) | | | |
+| **Total, packaging lot** | | | |
+
+Glassine bags, mailers and string are supplier catalogue prices, not quotes: write the line and the date beside it here.
+
 ## Recommendation (three lines, when filled)
 
 - Cheapest:

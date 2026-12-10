@@ -34,4 +34,4 @@ No discount. The list gets the link an hour early. Runs printed once.
 - Drop-list size target and sell-through target (Leo).
 - Photography: flat mockups stand in; real photos of samples replace them in the Cleared carousel and the store.
 
-Results go in `results.md` after the drop (table ready).
+Drop day hour by hour: `drop-day.md` (the online side; the desk has its own run of show). Results go in `results.md` after the drop (table ready).

@@ -17,7 +17,7 @@ quotes (step 4) replace them. Every step waits on the one before it, so the name
 | Mon 8 Feb | Stock received and counted; product photography replaces the renders in `store/catalog.yaml`; stock numbers entered; `/sync-store` diff approved and pushed | Leo, agency | stock |
 | Wed 10 Feb | Launch email drafted in Email Campaigns from `marketing/campaigns/2027-02-drop-001/assets/launch-email.html`; press release approved | agency drafts, Leo approves | list size |
 | Thu 11 Feb, 10:00 | Launch email sent to the list | Leo presses send | |
-| Thu 11 Feb, 11:00 | Products live; Cleared carousel posts; release goes out | Leo | |
+| Thu 11 Feb, 11:00 | Products live; Cleared carousel posts; release goes out (hour by hour in `marketing/campaigns/2027-02-drop-001/drop-day.md`; replies in `copy/replies.md`) | Leo | |
 | 12 to 25 Feb | Sell-through, stockist allocation ships the week of 15 Feb; results in `marketing/campaigns/2027-02-drop-001/results.md` | agency reports | |
 
 ## What slips what
