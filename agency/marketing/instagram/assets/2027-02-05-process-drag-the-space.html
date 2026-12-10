@@ -1,0 +1,39 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+:root{--ink:#141414;--paper:#f4efe6;--accent:#d8321f;--mute:#7a756d;--field:#e4ddd0;
+--display:'Helvetica Neue',Helvetica,Arial,sans-serif;--mono:'SF Mono',Menlo,Consolas,monospace}
+html,body{margin:0;width:1080px;height:1920px;background:var(--paper);color:var(--ink);overflow:hidden}
+.post{position:relative;width:1080px;height:1920px;padding:110px 90px;box-sizing:border-box}
+.label{font:500 24px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.hook{margin-top:50px;font:700 104px/.98 var(--display);letter-spacing:-.03em}
+.hook em{font-style:normal;color:var(--accent)}
+.stage{position:absolute;left:90px;top:560px;width:900px;height:620px}
+.box{position:absolute;top:60px;height:500px;background:var(--ink)}
+.a{left:0;width:380px;animation:a 6s both}
+.b{left:520px;width:380px;animation:b 6s both}
+.gap{position:absolute;top:0;height:620px;left:380px;width:140px;background:#f0b7ad;opacity:.75;animation:g 6s both}
+.w{position:absolute;top:0;left:380px;width:140px;text-align:center;font:500 26px/1 var(--mono);color:var(--accent);padding-top:14px;animation:g 6s both}
+.cursor{position:absolute;top:290px;left:420px;width:0;height:0;animation:c 6s both}
+.cursor:before{content:'';position:absolute;left:0;top:0;border-left:30px solid var(--accent);border-top:16px solid transparent;border-bottom:16px solid transparent;transform:rotate(-30deg)}
+.cap{position:absolute;left:90px;right:90px;top:1260px;font:400 44px/1.35 Georgia,'Times New Roman',serif;animation:cap 6s both}
+.cap b{display:block;font:500 24px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-top:30px}
+.step{position:absolute;left:90px;top:1180px;font:500 24px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.s1{animation:s1 6s both}.s2{animation:s2 6s both}
+.foot{position:absolute;left:90px;right:90px;bottom:90px;display:flex;justify-content:space-between;font:500 20px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.foot b{color:var(--ink)}
+/* phase 1 (18% to 45%): gap slides +160px, A grows, B shrinks. phase 2 (58% to 85%): gap widens by 120px, both shrink. */
+@keyframes a{0%,18%{width:380px}45%,58%{width:540px}85%,100%{width:480px}}
+@keyframes b{0%,18%{left:520px;width:380px}45%,58%{left:680px;width:220px}85%,100%{left:740px;width:160px}}
+@keyframes g{0%,18%{left:380px;width:140px}45%,58%{left:540px;width:140px}85%,100%{left:480px;width:260px}}
+@keyframes c{0%,10%{left:420px;opacity:0}18%{left:420px;opacity:1}45%,58%{left:580px}85%,100%{left:640px;opacity:1}}
+@keyframes s1{0%,14%{opacity:0}18%,52%{opacity:1}56%,100%{opacity:0}}
+@keyframes s2{0%,54%{opacity:0}58%,100%{opacity:1}}
+@keyframes cap{0%,86%{opacity:0}92%,100%{opacity:1}}
+</style></head><body><div class="post">
+<div class="label">Process · 03 · Gap Tool for Illustrator</div>
+<div class="hook">Drag the <em>space</em>, not the boxes.</div>
+<div class="stage"><div class="gap"></div><div class="w">gap</div><div class="box a"></div><div class="box b"></div><div class="cursor"></div></div>
+<div class="step s1">Drag · the gap slides, the boxes resize</div>
+<div class="step s2">Cmd + drag · the gap widens</div>
+<div class="cap">InDesign has had this tool for years. Illustrator did not, so we built it.<b>Free when it ships · ask in the comments</b></div>
+<div class="foot"><span><b>High Tide Studios</b></span><span>New York</span></div>
+</div></body></html>

@@ -1,0 +1,170 @@
+#!/usr/bin/env python3
+"""Reels: short CSS-animated clips rendered to MP4 with tools/render_reel.js.
+
+    python3 tools/reels.py            # write the HTML sources
+    python3 tools/reels.py --render   # also render MP4 + 1080 x 1920 cover and write queue files
+
+Two reels today, six seconds each, 1080 x 1920, silent (Leo adds sound in the
+app if he wants it; the API publishes the file as is):
+
+  freeport  "The stamp lands"   the declaration form fills in, the stamp drops,
+                                the date appears                              brands/freeport/assets/reels/
+  studio    "Drag the space"    two boxes, the Gap Tool moves the gap, then widens it   marketing/instagram/assets/
+
+Every animation is plain CSS with `both` fill, so the renderer can seek it
+frame by frame. Queue files are drafts; nothing is published.
+"""
+import os
+import subprocess
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import freeport_artwork as fa  # noqa: E402
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = fa.ROOT
+QUEUE = os.path.join(ROOT, "marketing", "instagram", "queue")
+W, H = 1080, 1920
+
+FP_FONTS = ('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900'
+            '&family=IBM+Plex+Mono:wght@400;500&display=swap">')
+
+
+def freeport_stamp_lands():
+    rows = [("Port", "New York, NY"), ("Carrier", "Freeport · High Tide Studios"), ("Declarant", "A model"),
+            ("Cleared by", "A person"), ("Date", "11 Feb 2027")]
+    row_html = "".join(
+        f'<div class="r" style="animation-delay:{0.3 + i * 0.35:.2f}s"><div>{k}</div><div>{v}</div></div>' for i, (k, v) in enumerate(rows))
+    return f"""<!doctype html><html><head><meta charset="utf-8">{FP_FONTS}<style>
+:root{{--ink:#161616;--paper:#F2F1EC;--mute:#5E5E58;--field:#E7E6DF;--red:#C4161C;
+--display:Archivo,Inter,'Helvetica Neue',Arial,sans-serif;--mono:'IBM Plex Mono',Menlo,Consolas,monospace}}
+html,body{{margin:0;width:{W}px;height:{H}px;background:var(--paper);color:var(--ink);overflow:hidden}}
+.post{{position:relative;width:{W}px;height:{H}px;padding:110px 90px;box-sizing:border-box}}
+.eyebrow{{font:500 24px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);display:flex;justify-content:space-between}}
+.name{{margin-top:60px;font:900 150px/.9 var(--display);letter-spacing:-.04em;color:var(--red);animation:fade 6s both}}
+.sub{{font:500 28px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-top:18px;animation:fade 6s both}}
+.form{{margin-top:70px;border:3px solid var(--ink);font:400 30px/1.3 var(--mono)}}
+.r{{display:grid;grid-template-columns:320px 1fr;border-bottom:3px solid var(--ink);animation:row 6s both}}
+.r:last-child{{border-bottom:0}}
+.r div{{padding:24px 26px}}
+.r div:first-child{{border-right:3px solid var(--ink);background:var(--field);color:var(--mute);text-transform:uppercase;letter-spacing:.1em;font-size:22px}}
+.stamp{{position:absolute;left:150px;top:1150px;width:780px;height:300px;border:12px solid var(--red);border-radius:22px;outline:5px solid var(--red);outline-offset:10px;
+color:var(--red);text-align:center;box-sizing:border-box;padding-top:28px;animation:land 6s both;transform-origin:50% 50%}}
+.stamp .t{{font:500 30px/1 var(--mono);letter-spacing:.2em}}
+.stamp .b{{font:900 130px/1 var(--display);letter-spacing:-.02em;margin-top:14px}}
+.stamp .d{{font:500 30px/1 var(--mono);letter-spacing:.2em;margin-top:14px}}
+.ask{{position:absolute;left:90px;right:90px;top:1560px;font:700 54px/1.1 var(--display);animation:late 6s both}}
+.ask span{{display:block;font:500 26px/1.3 var(--mono);color:var(--mute);margin-top:18px;text-transform:uppercase;letter-spacing:.12em}}
+.foot{{position:absolute;left:90px;right:90px;bottom:90px;display:flex;justify-content:space-between;font:500 20px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}}
+@keyframes fade{{0%{{opacity:0}}6%{{opacity:0}}14%{{opacity:1}}100%{{opacity:1}}}}
+@keyframes row{{0%{{opacity:0;transform:translateX(-14px)}}5%{{opacity:1;transform:none}}100%{{opacity:1;transform:none}}}}
+@keyframes land{{0%{{opacity:0;transform:rotate(-16deg) scale(1.9)}}48%{{opacity:0;transform:rotate(-16deg) scale(1.9)}}56%{{opacity:1;transform:rotate(-4deg) scale(1)}}58%{{transform:rotate(-4deg) scale(1.03)}}60%{{transform:rotate(-4deg) scale(1)}}100%{{opacity:1;transform:rotate(-4deg) scale(1)}}}}
+@keyframes late{{0%{{opacity:0}}70%{{opacity:0}}78%{{opacity:1}}100%{{opacity:1}}}}
+</style></head><body><div class="post">
+<div class="eyebrow"><span>Freeport · Drop 001</span><span>Form FP-1</span></div>
+<div class="name">FREEPORT</div><div class="sub">Customs declaration · Port of Entry</div>
+<div class="form">{row_html}</div>
+<div class="stamp"><div class="t">FREEPORT · NEW YORK</div><div class="b">CLEARED</div><div class="d">001 · 11 FEB 2027</div></div>
+<div class="ask">Thursday 11 February, 11:00.<span>Six pieces · one ink · the list gets the link an hour early</span></div>
+<div class="foot"><span>Freeport · New York</span><span>Designed by a model · cleared by a person</span></div>
+</div></body></html>"""
+
+
+def studio_drag_the_space():
+    # two boxes, a gap; phase 1 the gap slides right (left box grows, right box shrinks); phase 2 the gap widens
+    return f"""<!doctype html><html><head><meta charset="utf-8"><style>
+:root{{--ink:#141414;--paper:#f4efe6;--accent:#d8321f;--mute:#7a756d;--field:#e4ddd0;
+--display:'Helvetica Neue',Helvetica,Arial,sans-serif;--mono:'SF Mono',Menlo,Consolas,monospace}}
+html,body{{margin:0;width:{W}px;height:{H}px;background:var(--paper);color:var(--ink);overflow:hidden}}
+.post{{position:relative;width:{W}px;height:{H}px;padding:110px 90px;box-sizing:border-box}}
+.label{{font:500 24px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}}
+.hook{{margin-top:50px;font:700 104px/.98 var(--display);letter-spacing:-.03em}}
+.hook em{{font-style:normal;color:var(--accent)}}
+.stage{{position:absolute;left:90px;top:560px;width:900px;height:620px}}
+.box{{position:absolute;top:60px;height:500px;background:var(--ink)}}
+.a{{left:0;width:380px;animation:a 6s both}}
+.b{{left:520px;width:380px;animation:b 6s both}}
+.gap{{position:absolute;top:0;height:620px;left:380px;width:140px;background:#f0b7ad;opacity:.75;animation:g 6s both}}
+.w{{position:absolute;top:0;left:380px;width:140px;text-align:center;font:500 26px/1 var(--mono);color:var(--accent);padding-top:14px;animation:g 6s both}}
+.cursor{{position:absolute;top:290px;left:420px;width:0;height:0;animation:c 6s both}}
+.cursor:before{{content:'';position:absolute;left:0;top:0;border-left:30px solid var(--accent);border-top:16px solid transparent;border-bottom:16px solid transparent;transform:rotate(-30deg)}}
+.cap{{position:absolute;left:90px;right:90px;top:1260px;font:400 44px/1.35 Georgia,'Times New Roman',serif;animation:cap 6s both}}
+.cap b{{display:block;font:500 24px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-top:30px}}
+.step{{position:absolute;left:90px;top:1180px;font:500 24px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}}
+.s1{{animation:s1 6s both}}.s2{{animation:s2 6s both}}
+.foot{{position:absolute;left:90px;right:90px;bottom:90px;display:flex;justify-content:space-between;font:500 20px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}}
+.foot b{{color:var(--ink)}}
+/* phase 1 (18% to 45%): gap slides +160px, A grows, B shrinks. phase 2 (58% to 85%): gap widens by 120px, both shrink. */
+@keyframes a{{0%,18%{{width:380px}}45%,58%{{width:540px}}85%,100%{{width:480px}}}}
+@keyframes b{{0%,18%{{left:520px;width:380px}}45%,58%{{left:680px;width:220px}}85%,100%{{left:740px;width:160px}}}}
+@keyframes g{{0%,18%{{left:380px;width:140px}}45%,58%{{left:540px;width:140px}}85%,100%{{left:480px;width:260px}}}}
+@keyframes c{{0%,10%{{left:420px;opacity:0}}18%{{left:420px;opacity:1}}45%,58%{{left:580px}}85%,100%{{left:640px;opacity:1}}}}
+@keyframes s1{{0%,14%{{opacity:0}}18%,52%{{opacity:1}}56%,100%{{opacity:0}}}}
+@keyframes s2{{0%,54%{{opacity:0}}58%,100%{{opacity:1}}}}
+@keyframes cap{{0%,86%{{opacity:0}}92%,100%{{opacity:1}}}}
+</style></head><body><div class="post">
+<div class="label">Process · 03 · Gap Tool for Illustrator</div>
+<div class="hook">Drag the <em>space</em>, not the boxes.</div>
+<div class="stage"><div class="gap"></div><div class="w">gap</div><div class="box a"></div><div class="box b"></div><div class="cursor"></div></div>
+<div class="step s1">Drag · the gap slides, the boxes resize</div>
+<div class="step s2">Cmd + drag · the gap widens</div>
+<div class="cap">InDesign has had this tool for years. Illustrator did not, so we built it.<b>Free when it ships · ask in the comments</b></div>
+<div class="foot"><span><b>High Tide Studios</b></span><span>New York</span></div>
+</div></body></html>"""
+
+
+REELS = [
+    dict(account="freeport", slug="2027-02-06-freeport-bonded-the-stamp-lands", pillar="bonded",
+         out_dir=os.path.join(ROOT, "brands", "freeport", "assets", "reels"), name="the-stamp-lands", html=freeport_stamp_lands,
+         alt="A customs form fills in line by line on paper, a red CLEARED stamp lands at a tilt, then the drop date appears.",
+         hashtags="#freeport #drop001 #customsdeclaration #oneink #newyork",
+         caption="Paperwork, then the stamp.\n\nThe form fills in. The stamp lands. Thursday 11 February, 11:00 New York.\n\nThe list gets the link an hour early; link in bio.",
+         note="Silent; Leo may add a sound in the app. Not posted until the name clears."),
+    dict(account="studio", slug="2027-02-05-process-drag-the-space", pillar="process",
+         out_dir=os.path.join(ROOT, "marketing", "instagram", "assets"), name="2027-02-05-process-drag-the-space", html=studio_drag_the_space,
+         alt="Two black boxes with a pink highlighted gap between them. A cursor drags the gap right and the boxes resize, then widens it and both boxes shrink.",
+         hashtags="#illustrator #adobeillustrator #indesign #designtools #layout",
+         caption="Drag the space, not the boxes.\n\nInDesign has a gap tool. Illustrator did not. Ours moves the gap and resizes the neighbours, or widens it, in one drag.\n\nFree when it ships. Ask in the comments.",
+         note="Studio reel 01; the demo is a drawing of the tool, not a screen recording. Replace with a real capture once the plug-in is built."),
+]
+
+
+def queue_file(r, cover, video):
+    path = os.path.join(QUEUE, r["slug"] + ".md")
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(f"""---
+date: {r['slug'][:10]}
+time: 11:00
+account: {r['account']}
+pillar: {r['pillar']}
+format: reel
+status: draft
+asset: {os.path.relpath(cover, ROOT)}
+video: {os.path.relpath(video, ROOT)}
+asset_url:
+note: {r['note']}
+alt: {r['alt']}
+hashtags: {r['hashtags']}
+---
+{r['caption']}
+""")
+    return path
+
+
+def main():
+    for r in REELS:
+        os.makedirs(r["out_dir"], exist_ok=True)
+        src = os.path.join(r["out_dir"], r["name"] + ".html")
+        with open(src, "w", encoding="utf-8") as f:
+            f.write(fa.rename(r["html"]()))
+        print("wrote", os.path.relpath(src, ROOT))
+        if "--render" not in sys.argv:
+            continue
+        mp4 = os.path.join(r["out_dir"], r["name"] + ".mp4")
+        subprocess.run(["node", os.path.join(HERE, "render_reel.js"), src, mp4, "6", "30"], check=True)
+        cover = mp4.replace(".mp4", "-cover.png")
+        print("queue", os.path.relpath(queue_file(r, cover, mp4), ROOT))
+
+
+if __name__ == "__main__":
+    main()

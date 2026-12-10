@@ -14,7 +14,7 @@ publish time. Stories cannot be posted by API.
 date: 2027-01-06
 time: 11:00
 pillar: teach
-format: single        # single | carousel | reel
+format: single        # single | carousel | reel (a reel adds `video:` with the .mp4; `asset` is its 1080 x 1920 cover; at publish time `asset_url` is [video, cover])
 status: draft         # draft | approved | published
 asset: marketing/instagram/assets/2027-01-06-teach-contrast.png   # relative to agency/; a [list] for carousels
 asset_url:            # public URL, filled at publish time

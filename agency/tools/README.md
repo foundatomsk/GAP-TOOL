@@ -31,6 +31,10 @@ Checks every file in `marketing/instagram/queue/` against the house rules (field
 
 `python3 tools/tee_data.py [csv] [--diff previous.csv]` recomputes the twelve Tee Design Breakdown measures from a `research/data/tees-*.csv` and, with `--diff`, prints last month's column beside them and the rows added, dropped and repriced. The monthly re-tag routine pastes its output.
 
+## render_reel.js and reels.py
+
+`node tools/render_reel.js in.html out.mp4 [seconds] [fps]` seeks every CSS animation on a page frame by frame and encodes an H.264 MP4 (1080 x 1920) plus a `-cover.png`; deterministic, no screen recording. `python3 tools/reels.py --render` writes the two reel sources (Freeport "The stamp lands", studio "Drag the space"), renders them and writes their queue files (`format: reel`, `video:` field for the publisher).
+
 ## grid_preview.py
 
 `python3 tools/grid_preview.py` lays each account's queue (plus published posts) out as its profile grid, newest top-left, three columns, at the 3:4 crop Instagram applies, in `marketing/instagram/grid-<account>.png`. Run it after reordering the queue; the feed is read as a grid before any post is read alone.

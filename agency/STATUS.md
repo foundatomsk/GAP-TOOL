@@ -39,12 +39,12 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: wholesale line sheet built from the catalog (`decks/line-sheet.pdf`, one page); wholesale, minimums and payment are blanks. Waiting on Leo: those three numbers, then whether the sheet and the stockist deck may go out once the name clears.
+- **freeport**: 2026-12-10: first reels: "The stamp lands" (Freeport, 6 s, queued 6 Feb) and "Drag the space" (studio Gap Tool, queued 5 Feb), CSS animations rendered to MP4 by `tools/render_reel.js`; silent, drafts. Queue 32 files, 0 errors.
   (`brands/freeport/status.md`)
 
 ## Instagram queue
 
-- 30 queue files (draft 30); by account: freeport 17, studio 13. All pass `tools/queue_check.py`.
+- 32 queue files (draft 32); by account: freeport 18, studio 14. All pass `tools/queue_check.py`.
 - Nothing publishes without Leo's approval per post (`status: approved`).
 
 | Date | Account | Pillar | Status | File |
@@ -80,6 +80,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 tee_data.py: the Tee Design Breakdown numbers recomputed from the CSV
 - 2026-12-10 Outreach skill gains a vet mode; client template gains intake and handoff
 - 2026-12-10 Small-shop leads vetted from press: two parked, eight with a specific gap
 - 2026-12-10 Freeport wholesale line sheet, one page, rows from the store catalog
@@ -87,4 +88,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Grid preview: each account's Instagram queue laid out as its profile grid
 - 2026-12-10 Brand-side leads vetted from press: four parked, six with a specific gap
 - 2026-12-10 Platform-changes brief: Graph API version pin, grid crop, Squarespace API
-- 2026-12-10 Freeport press kit as one six-page PDF, built from the press folder

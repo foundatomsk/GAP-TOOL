@@ -91,7 +91,9 @@ def main():
         c = api("POST", f"{ig_user}/media", {"image_url": urls[0], "caption": caption, "alt_text": meta.get("alt", ""), **extra}, token)
         container = c["id"]
     elif fmt == "reel":
-        c = api("POST", f"{ig_user}/media", {"media_type": "REELS", "video_url": urls[0], "caption": caption, **extra}, token)
+        # a reel's asset_url is the video; a second URL, if given, is the cover image
+        cover = {"cover_url": urls[1]} if len(urls) > 1 else {}
+        c = api("POST", f"{ig_user}/media", {"media_type": "REELS", "video_url": urls[0], "caption": caption, **extra, **cover}, token)
         container = c["id"]
         wait_ready(container, token, timeout=600)
     elif fmt == "carousel":
