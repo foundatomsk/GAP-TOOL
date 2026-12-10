@@ -22,3 +22,11 @@ Checks every file in `marketing/instagram/queue/` against the house rules (field
 ## freeport_artwork.py and freeport_posts.py
 
 Freeport Drop 001 generators: print files, previews and flat mockups (`freeport_artwork.py --render`), then the Instagram run-up queue and slides (`freeport_posts.py --render`). Edit the scripts, not their outputs.
+
+## studio_posts.py
+
+The studio's first 12 Instagram posts (ideation section 5) as draft queue files and rendered slides in `marketing/instagram/assets/`, from the paper direction of `brand/post-template.html`. The Gap Tool reel has a cover only; the 15-second screen capture is recorded by hand.
+
+## render_pdf.js
+
+`node tools/render_pdf.js in.html out.pdf [width] [height]`: HTML to PDF with Playwright, for line sheets and decks.

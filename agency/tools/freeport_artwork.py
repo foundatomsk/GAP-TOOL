@@ -23,6 +23,10 @@ PREVIEWS = os.path.join(ROOT, "brands", "freeport", "assets", "previews")
 MOCKUPS = os.path.join(ROOT, "brands", "freeport", "assets", "mockups")
 
 DPI = 300
+# The label's working name. Every print file, post and queue file is written with
+# these two strings, so a rename after the trademark search is a change here only.
+NAME = "FREEPORT"
+Name = "Freeport"
 RED = "#C4161C"
 BLACK = "#161616"
 PAPER = "#F2F1EC"
@@ -39,8 +43,14 @@ def inch(v):
 def svg(w_in, h_in, body, bg=None):
     w, h = inch(w_in), inch(h_in)
     bgrect = f'<rect width="{w}" height="{h}" fill="{bg}"/>' if bg else ""
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w_in}in" height="{h_in}in" '
-            f'viewBox="0 0 {w} {h}">\n<style><![CDATA[{FONTS}]]></style>\n{bgrect}\n{body}\n</svg>\n')
+    out = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w_in}in" height="{h_in}in" '
+           f'viewBox="0 0 {w} {h}">\n<style><![CDATA[{FONTS}]]></style>\n{bgrect}\n{body}\n</svg>\n')
+    return rename(out)
+
+
+def rename(s):
+    """Apply the working name (NAME / Name) to generated text."""
+    return s.replace("FREEPORT", NAME).replace("Freeport", Name)
 
 
 def text(x, y, s, size, weight=700, family=DISPLAY, fill=RED, anchor="start", spacing=0, extra=""):
@@ -359,7 +369,7 @@ def mockup(name, shape, colour, prints, title):
     </svg>{imgs}<div class="cap">{title} · {colour} · flat mockup, 50 px per inch</div></div></body></html>"""
     path = os.path.join(MOCKUPS, name + ".html")
     with open(path, "w", encoding="utf-8") as f:
-        f.write(html)
+        f.write(rename(html))
     return path
 
 

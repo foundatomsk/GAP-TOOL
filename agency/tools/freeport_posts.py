@@ -84,7 +84,7 @@ def page(title, body, stamp_text="Not yet cleared", eyebrow="Freeport · Declara
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{title}</title>{FONT_LINK}
 <style>{CSS}</style></head><body><div class="post">{eb}{body}{stamp}
 <div class="foot"><span><b>Freeport</b> · New York</span><span>Designed by a model · Cleared by a person</span></div>
-</div></body></html>"""
+</div></body></html>""".replace("FREEPORT", fa.NAME).replace("Freeport", fa.Name)
 
 
 def form(rows):
@@ -317,8 +317,9 @@ def posts():
 
 def queue_file(p, assets):
     asset = assets[0] if len(assets) == 1 else "[" + ", ".join(assets) + "]"
-    return (f"---\ndate: {p['date']}\ntime: {p.get('time', '11:00')}\naccount: freeport\npillar: {p['beat']}\n"
+    body = (f"---\ndate: {p['date']}\ntime: {p.get('time', '11:00')}\naccount: freeport\npillar: {p['beat']}\n"
             f"format: {p['fmt']}\nstatus: draft\nasset: {asset}\nasset_url:\nalt: {p['alt']}\nhashtags: {HASHTAGS}\n---\n{p['caption']}\n")
+    return body.replace("Freeport", fa.Name).replace("#freeport", "#" + fa.Name.lower().replace(" ", ""))
 
 
 def main():
