@@ -69,7 +69,7 @@ npm test        # the script's tests
 
 ## Status
 
-The geometry and drag behaviour are covered by unit tests. The plug-in itself was written against the Illustrator SDK's documented API and the SDK sample conventions but has not yet been compiled against a real SDK or run inside Illustrator. If your build hits a renamed SDK symbol, `plugin/BUILDING.md` lists the handful of places to look.
+The geometry and drag behaviour are covered by unit tests, including a randomised property test (hundreds of row-and-column layouts, thousands of drags: gaps are clear space, objects never shrink below the minimum, gaps never go negative, untouched objects stay put). The plug-in itself was written against the Illustrator SDK's documented API and the SDK sample conventions but has not yet been compiled against a real SDK or run inside Illustrator. If your build hits a renamed SDK symbol, `plugin/BUILDING.md` lists the handful of places to look.
 
 ## Fallback: the script
 

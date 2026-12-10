@@ -180,6 +180,115 @@ TEST(highlight_rect_covers_the_gap) {
     NEAR(r.x1, 100); NEAR(r.x2, 120); NEAR(r.y1, 0); NEAR(r.y2, 180);
 }
 
+// ---------------------------------------------------------------- property test
+// Random row-and-column layouts, random cursors, random drags. Whatever the
+// input, these must hold:
+//   a gap found under the cursor is clear space between each of its pairs and
+//   the cursor sits inside it; objects not on the gap are untouched; every edited
+//   object stays at least minSize; the gap never goes negative; an unclamped
+//   drag applies the full delta; a zero drag is the identity; MoveGap keeps
+//   the width, MoveObjects keeps every size.
+static unsigned long g_seed = 12345;
+static double rnd(double lo, double hi) {           // small LCG: the test is reproducible
+    g_seed = g_seed * 1103515245UL + 12345UL;
+    double u = (double)((g_seed >> 8) & 0xFFFFFF) / (double)0x1000000;
+    return lo + u * (hi - lo);
+}
+
+static std::vector<Rect> randomLayout() {
+    // up to 4 columns x 4 rows, column widths and row heights random, random
+    // gutters, and a random subset of cells left empty. Edges line up across
+    // a row or column as they do in a real grid, which exercises alignTol.
+    int cols = 1 + (int)rnd(0, 4), rows = 1 + (int)rnd(0, 4);
+    std::vector<double> xs, ys;
+    double x = rnd(-50, 50);
+    for (int c = 0; c < cols; ++c) { xs.push_back(x); x += rnd(5, 150); xs.push_back(x); x += rnd(2, 60); }
+    double y = rnd(-50, 50);
+    for (int r = 0; r < rows; ++r) { ys.push_back(y); y += rnd(5, 150); ys.push_back(y); y += rnd(2, 60); }
+    std::vector<Rect> v;
+    for (int c = 0; c < cols; ++c)
+        for (int r = 0; r < rows; ++r)
+            if (rnd(0, 1) < 0.8) v.push_back(makeRect(xs[2 * c], ys[2 * r], xs[2 * c + 1], ys[2 * r + 1]));
+    if (v.empty()) v.push_back(box(0, 0, 50, 50));
+    return v;
+}
+
+static double along(const Rect& r, Axis a, bool end) {
+    Span s = project(r, a); return end ? s.e : s.s;
+}
+
+TEST(random_layouts_keep_invariants) {
+    int gapsFound = 0, dragsRun = 0;
+    for (int iter = 0; iter < 4000; ++iter) {
+        std::vector<Rect> items = randomLayout();
+        double bx1 = items[0].x1, by1 = items[0].y1, bx2 = items[0].x2, by2 = items[0].y2;
+        for (std::size_t i = 1; i < items.size(); ++i) {
+            bx1 = std::min(bx1, items[i].x1); by1 = std::min(by1, items[i].y1);
+            bx2 = std::max(bx2, items[i].x2); by2 = std::max(by2, items[i].y2);
+        }
+        double cx = rnd(bx1 - 20, bx2 + 20), cy = rnd(by1 - 20, by2 + 20);
+        Gap g = findGapAt(items, cx, cy, cfg);
+        if (!g.valid) continue;
+        ++gapsFound;
+        double c = (g.axis == AxisX) ? cx : cy;
+        CHECK(g.start <= g.end + cfg.eps);
+        CHECK(c >= g.start - cfg.eps && c <= g.end + cfg.eps);
+        CHECK(!g.before.empty() && !g.after.empty());
+        // Clear space is per pair: nothing sits between a pair across the span
+        // they share. (gapRect() is the union of the pairs' spans for the
+        // highlight and may cover an object in a hole of the grid, by design.)
+        for (std::size_t k = 0; k < g.pairs.size(); ++k) {
+            const Pair& pr = g.pairs[k];
+            for (std::size_t i = 0; i < items.size(); ++i) {
+                Span S = project(items[i], g.axis);
+                bool inside = S.s < pr.end - cfg.eps && S.e > pr.start + cfg.eps &&
+                              S.cs < pr.ce - cfg.eps && S.ce > pr.cs + cfg.eps;
+                CHECK(!inside);
+            }
+            NEAR(pr.start, g.start); NEAR(pr.end, g.end);
+        }
+        Rect gr = gapRect(g);
+        CHECK(gr.x1 <= gr.x2 && gr.y1 <= gr.y2);
+        for (std::size_t i = 0; i < g.before.size(); ++i) NEAR(along(items[g.before[i]], g.axis, true), g.start);
+        for (std::size_t i = 0; i < g.after.size(); ++i)  NEAR(along(items[g.after[i]], g.axis, false), g.end);
+
+        for (int m = 0; m < 4; ++m) {
+            Mode mode = (Mode)m;
+            bool pairOnly = rnd(0, 1) < 0.3;
+            double delta = rnd(-200, 200);
+            if (rnd(0, 1) < 0.1) delta = 0;
+            ++dragsRun;
+            std::vector<Rect> out = items;
+            Plan p = planDrag(g, items, mode, delta, pairOnly, cfg);
+            applyPlan(p, out);
+            std::vector<bool> touched(items.size(), false);
+            for (std::size_t i = 0; i < p.edits.size(); ++i) touched[p.edits[i].idx] = true;
+            for (std::size_t i = 0; i < items.size(); ++i) {
+                Span a = project(items[i], g.axis), b = project(out[i], g.axis);
+                if (!touched[i]) { NEAR(a.s, b.s); NEAR(a.e, b.e); continue; }
+                CHECK(b.e - b.s >= cfg.minSize - 1e-6);                      // never below minSize
+                NEAR(a.cs, b.cs); NEAR(a.ce, b.ce);                          // the cross axis is untouched
+                if (delta == 0) { NEAR(a.s, b.s); NEAR(a.e, b.e); }          // zero drag: identity
+                if (mode == MoveObjects) NEAR(b.e - b.s, a.e - a.s);         // Alt: sizes kept
+            }
+            // the gap after the drag, measured from the (first) pair that defined it
+            const Pair& pr = (pairOnly && g.nearestPair >= 0) ? g.pairs[g.nearestPair] : g.pairs[0];
+            double ns = along(out[pr.a], g.axis, true), ne = along(out[pr.b], g.axis, false);
+            CHECK(ne - ns >= -1e-6);                                         // never negative
+            if (mode == MoveGap || mode == MoveObjects) NEAR(ne - ns, g.width());
+            if (!p.clamped) {
+                NEAR(p.scale, 1.0);
+                if (mode == ResizeGap || mode == ResizeMove) NEAR(ne - ns, g.width() + delta);
+                if (mode == MoveGap) NEAR(ns, g.start + delta);
+            } else {
+                CHECK(p.scale >= 0 && p.scale < 1.0 + 1e-9);
+            }
+        }
+    }
+    CHECK(gapsFound > 800);          // the generator must actually hit gaps
+    std::printf("       %d layouts with a gap under the cursor, %d drags checked\n", gapsFound, dragsRun);
+}
+
 int main() {
     std::printf("GapGeometry tests: %d run, %d failure(s)\n", g_tests, g_failures);
     return g_failures ? 1 : 0;
