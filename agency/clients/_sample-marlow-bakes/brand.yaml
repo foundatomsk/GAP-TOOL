@@ -1,0 +1,28 @@
+# Sample, fictional. The facts behind deliverables/guide.pdf; built with python3 tools/brand_guide.py --client _sample-marlow-bakes
+name: Marlow Bakes
+short: Marlow
+line: Brooklyn, since 2019
+date: Draft 01 · 10 December 2026
+never: "Never “Marlow Bakery” or “MB”. The year stays on the sign, never on a loaf bag."
+palette:
+  - [Crust, "#2b1d14", "text, the wordmark"]
+  - [Flour, "#f3ece0", "backgrounds, bags"]
+  - [Jam, "#b5301f", "one per layout: the specials, the market stall"]
+  - [Ash, "#8a8073", "captions, prices, rules"]
+  - [Butter, "#e9dcc0", "image wells, the counter card"]
+type:
+  - [Display, "Georgia 700, tight, sentence case: the painted-sign voice", "Georgia,'Times New Roman',serif", "700", "Saturday loaves sell out Friday night."]
+  - [Text, "Helvetica Neue 400: body copy, the about page", "'Helvetica Neue',Helvetica,Arial,sans-serif", "400", "One counter, one oven, the same six breads every week."]
+  - [Labels, "SF Mono 500, uppercase, 0.08em: prices, hours, weights", "'SF Mono',Menlo,Consolas,monospace", "500", "SOURDOUGH 900 G · $9 · WED TO SUN"]
+voice:
+  - "Warm, exact, unhurried."
+  - "Hook under eight words; one loaf, one fact, one ask."
+  - "Never “artisanal”, “curated” or an exclamation mark."
+  - "Sounds like the specials board: hand-written, priced, dated."
+layout:
+  - "8 pt grid. Margins one twelfth of the short side."
+  - "One accent per layout, always Jam. Photography of bread, never illustration of it."
+  - "Text sets left. The sign voice centres only on the bag stamp."
+  - "Wordmark never under 160 px; the mark (the M) never under 24 px; clear space the height of the M."
+  - "The specials board rule: a hand-ruled line in Jam under every price list."
+files: "assets/logo.svg · assets/logo-mark.svg · palette.css · three post templates (at launch)"

@@ -5,12 +5,20 @@
 
 This is the studio's own guide and the template for the one-page guide a
 Brand Sprint hands over (CLAUDE.md price list). Name, palette, type, voice
-and the layout rules on one sheet; the wordmark and mark from brand/. To
-make a client's guide, copy this script's FACTS into the client folder's
-version and point LOGO at their files; the page itself does not change.
+and the layout rules on one sheet; the wordmark and mark from brand/. A
+client's guide comes from the same page:
+
+    python3 tools/brand_guide.py --client marlow-bakes
+        reads clients/<slug>/brand.yaml (copied from clients/_template/brand.yaml by
+        new_client.py), the wordmark at clients/<slug>/assets/logo.svg and the mark at
+        assets/logo-mark.svg (the wordmark stands in if there is no mark), and writes
+        clients/<slug>/deliverables/guide.html and guide.pdf.
 """
 import os
 import subprocess
+import sys
+
+import yaml
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, ".."))
@@ -95,6 +103,35 @@ def build(facts=FACTS, logo=LOGO, out_dir=BRAND, name="guide"):
     return html_path, pdf_path
 
 
+def client_guide(slug):
+    folder = os.path.join(ROOT, "clients", slug)
+    spec = os.path.join(folder, "brand.yaml")
+    if not os.path.exists(spec):
+        sys.exit(f"no {os.path.relpath(spec, ROOT)}; copy clients/_template/brand.yaml and fill it")
+    with open(spec, encoding="utf-8") as fh:
+        facts = yaml.safe_load(fh)
+    missing = [k for k in FACTS if k not in facts]
+    if missing:
+        sys.exit(f"{os.path.relpath(spec, ROOT)} is missing: {', '.join(missing)}")
+    facts["palette"] = [tuple(x) for x in facts["palette"]]
+    facts["type"] = [tuple(x) for x in facts["type"]]
+    if len(facts["palette"]) != 5:
+        sys.exit("palette needs exactly five swatches (the page has five wells)")
+    wordmark = os.path.join(folder, "assets", "logo.svg")
+    mark = os.path.join(folder, "assets", "logo-mark.svg")
+    if not os.path.exists(wordmark):
+        sys.exit(f"no {os.path.relpath(wordmark, ROOT)}")
+    if not os.path.exists(mark):
+        mark = wordmark
+    out = os.path.join(folder, "deliverables")
+    os.makedirs(out, exist_ok=True)
+    return build(facts, {"wordmark": wordmark, "mark": mark}, out)
+
+
 if __name__ == "__main__":
-    for p in build():
+    if "--client" in sys.argv:
+        paths = client_guide(sys.argv[sys.argv.index("--client") + 1])
+    else:
+        paths = build()
+    for p in paths:
         print("wrote", os.path.relpath(p, ROOT))

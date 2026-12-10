@@ -1,0 +1,30 @@
+# Facts for the one-page brand guide (Brand Sprint deliverable).
+# Fill every field, then: python3 tools/brand_guide.py --client <slug>
+# Needs assets/logo.svg (wordmark) and, if there is one, assets/logo-mark.svg.
+name: _(client)_
+short: _(client)_
+line: New York                      # the line under the name on documents
+date: Draft 01 · _(date)_
+never: "Never abbreviate the name in public."   # one sentence of don'ts
+palette:                            # exactly five: [name, hex, use]
+  - [Ink, "#141414", "text, logo"]
+  - [Paper, "#f4efe6", "backgrounds"]
+  - [Accent, "#d8321f", "one per layout, max"]
+  - [Muted, "#7a756d", "captions, labels, rules"]
+  - [Field, "#e4ddd0", "image wells, placeholders"]
+type:                               # three rows: [role, description, css font stack, weight, sample line]
+  - [Display, "Helvetica Neue 700, tight, sentence case", "'Helvetica Neue',Helvetica,Arial,sans-serif", "700", "A sample headline in the client's voice."]
+  - [Text, "Georgia 400: body copy, paragraphs", "Georgia,'Times New Roman',serif", "400", "A sample sentence of body copy."]
+  - [Labels, "SF Mono 500, uppercase, 0.08em: anything that counts", "'SF Mono',Menlo,Consolas,monospace", "500", "OPEN 7 TO 3 · SATURDAY MARKET"]
+voice:                              # four lines
+  - "Three adjectives."
+  - "Hook under eight words, one idea, one ask."
+  - "What is never said."
+  - "Who it sounds like."
+layout:                             # five lines
+  - "Grid and margins."
+  - "One accent per layout."
+  - "How text sets."
+  - "Minimum sizes and clear space for the marks."
+  - "The one recurring device."
+files: "assets/logo.svg · assets/logo-mark.svg · (palette and templates handed over at launch)"

@@ -29,7 +29,7 @@ Setup once credentials exist:
 
 ## brand_guide.py
 
-`python3 tools/brand_guide.py` writes `brand/guide.html` and `guide.pdf`: the studio's brand on one letter page (name, palette swatches, type samples, voice, layout rules, marks). Copy its `FACTS` and `LOGO` for a client's Brand Sprint guide; the page does not change.
+`python3 tools/brand_guide.py` writes `brand/guide.html` and `guide.pdf`: the studio's brand on one letter page (name, palette swatches, type samples, voice, layout rules, marks). `--client <slug>` builds a client's Brand Sprint guide from `clients/<slug>/brand.yaml` (template copied in by `new_client.py`) and the marks in `clients/<slug>/assets/`, into `clients/<slug>/deliverables/`; the page does not change. Sample: `--client _sample-marlow-bakes`.
 
 ## studio_stories.py
 

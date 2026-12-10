@@ -89,11 +89,11 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Queue check warns on thin alt text; RE-ENTERED seal joins the packaging kit
+- 2026-12-10 Studio Instagram profile kit: avatar, five highlight covers, bio options
 - 2026-12-10 Drop-day online run sheet, drop-week replies, packaging rows on the quote comparison
 - 2026-12-10 Freeport packaging kit and spec; sales-tax brief folded into store, policies, run of show
 - 2026-12-10 Tools: clear pyflakes nits; stockist deck terms note lives in the generator
 - 2026-12-10 Freeport folder index; routine reminds of hand-posted stories
 - 2026-12-10 Wholesale terms brief folded into the stockist pack and the review
 - 2026-12-10 Stories schedule, listed by today.py
-- 2026-12-10 Wholesale order form: one page beside the line sheet
-- 2026-12-10 Quarter goals: lead measures name what is now ready

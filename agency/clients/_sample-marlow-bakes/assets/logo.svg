@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="110" viewBox="0 0 420 110">
+  <!-- Sample wordmark for a fictional client. Live Georgia; outline before a final asset. -->
+  <text x="0" y="70" font-family="Georgia,'Times New Roman',serif" font-size="64" font-weight="700" letter-spacing="-1.5" fill="#2b1d14">Marlow Bakes</text>
+  <rect x="0" y="86" width="330" height="4" fill="#b5301f" transform="rotate(-0.6 0 86)"/>
+  <text x="338" y="92" font-family="'SF Mono',Menlo,Consolas,monospace" font-size="12" font-weight="500" letter-spacing="1.5" fill="#8a8073">SINCE 2019</text>
+</svg>
