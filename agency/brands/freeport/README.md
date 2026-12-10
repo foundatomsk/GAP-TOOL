@@ -11,7 +11,7 @@ The label's memory. Start with `status.md` (one line per session, newest at the 
 | `print/` | print-ready SVGs per placement, woven labels, the pop-up kit (`popup/`), the packaging kit (`packaging/`), Drop 002 stripe orders |
 | `assets/` | renders: previews, mockups, store images, posts, reels, stories, pop-up and packaging previews; `photos/` once samples are shot |
 | `copy/` | boilerplate, product pages, drop notes, drop-week replies |
-| `decks/` | the production line sheet (7 pages), the wholesale line sheet and order form, the stockist deck, the Customs Desk pop-up deck and run of show |
+| `decks/` | the production line sheet (7 pages), the wholesale line sheet and order form, the stockist deck, the Customs Desk pop-up deck and run of show, the production calendar page |
 | `press/` | release, fact sheet, images note, pitches, outlet list, the press kit PDF |
 | `legal/` | the lawyer's clearance brief and the email that sends it |
 | `quotes/` | printer and label RFQs with the questions a quote must answer, the comparison table |

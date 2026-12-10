@@ -16,7 +16,7 @@ Generated 2026-12-10 by `tools/status_report.py`. Do not edit; change the source
 4. The public name (High Tide Studios or Hitai Studio) and whether both offer lists stand; then the site copy's headers.
 5. Wholesale share, minimum, payment terms and consignment yes or no for the stockist sheet (norms in `research/2026-12-10-wholesale-terms.md`: keystone would put the four pieces at $31 to $75; trial orders about $500 or six units a style; first orders usually prepaid).
 6. Clear a first batch of leads (13 vetted; prep blocks ready) so the first-touch drafts can be written.
-7. Credentials through the secure form: Instagram token and user ID (the steps and the image host choice are in `marketing/instagram/credentials.md`), Squarespace API key. Never in chat.
+7. Credentials through the secure form: Instagram token and user ID (the steps and the image host choice are in `marketing/instagram/credentials.md`), Squarespace API key. Never in chat. With the key: confirm the Products API path on the developer site from your browser (`research/2026-12-10-squarespace-api.md`).
 8. Certificate renewal on hightidestudios.com; then the drop-list page.
 9. Customs Desk: a format and a host (hosts and fees in `research/2026-12-10-popup-hosts.md`), by 15 January.
 10. Studio: wordmark draft 01, the about-page route, the one tee number for the site, client-name and photo permission for the feed, the Instagram bio (three options in `marketing/instagram/profile.md`).
@@ -43,7 +43,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: Tools reviewed for bugs (eight fixed: production dates with a year were skipped by today.py; the sync tool would have made drafts visible; previews and the queue check crashed on a bad file or an impossible date; the rename tool missed the margin script). Nothing outward changed.
+- **freeport**: 2026-12-10: Squarespace Commerce API checked against the sync tool (`research/2026-12-10-squarespace-api.md`, excerpts): push now sends the store page, tags and two-decimal prices; the tax code is browser-only, so every pushed product gets it by hand; stock and images wait for the first real run with the key. Waiting on Leo: the API key, and the Products path confirmed from his browser.
   (`brands/freeport/status.md`)
 
 ## Instagram queue
@@ -74,6 +74,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 - `brands/freeport/decks/drop-001-line-sheet.pdf` (PDF)
 - `brands/freeport/decks/drop-001-popup/deck.pdf` (PDF)
 - `brands/freeport/decks/drop-001-stockist/deck.pdf` (PDF)
+- `brands/freeport/decks/production-calendar.pdf` (PDF)
 - `brands/freeport/decks/wholesale-line-sheet.pdf` (PDF)
 - `brands/freeport/decks/wholesale-order-form.pdf` (PDF)
 - `brands/freeport/press/kit/press-kit.pdf` (PDF)
@@ -89,11 +90,11 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Brief and map point at the lead sample frames
+- 2026-12-10 Lead sample frame from the first-touch prep block; cadence points at it for day 4
+- 2026-12-10 Studio post for 25 Feb: what a drop teaches, counts filled on the day
 - 2026-12-10 Three studio story frames for the label's drop week, scheduled by hand
 - 2026-12-10 Fix eight tool defects from review: production dates with a year, store visibility only when live, bad-file and bad-date guards, rename protect, scaffold row, trailing-space check
 - 2026-12-10 Packaging contact sheet: labels on two lines
 - 2026-12-10 Packaging kit contact sheet at the top of the spec
 - 2026-12-10 Quarter goals: lead measures carry today's additions
-- 2026-12-10 Tools README: the campaign kit entry
-- 2026-12-10 Site contact page copy, draft 01
-- 2026-12-10 Freeport folder index covers the new sheets; photo folders ready for sample day

@@ -10,8 +10,13 @@ Needs SQUARESPACE_API_KEY. Uses the Commerce API (products, inventory, orders).
 Site pages and the blog have no API and are out of scope.
 
 This is a working skeleton: diff and audit are implemented; push creates and
-updates products but leaves image upload for the first real run, since it
-needs the site's image hosting rules confirmed.
+updates products (name, description, visibility, tags, price; the store page
+from SQUARESPACE_STORE_PAGE_ID or the first enabled store page). Left for the
+first real run, per research/2026-12-10-squarespace-api.md: stock after create
+goes through the Inventory API (setFiniteOperations with an Idempotency-Key),
+images are a multipart upload per product, and the product tax code (Clothing &
+Footwear, needed for the New York exemption) has no API field: Leo sets it in
+the browser on every new product after a push.
 """
 import json
 import os
@@ -104,19 +109,33 @@ def cmd_diff():
     print("RETIRE (live but not in catalog):", retire or "none")
 
 
+def store_page_id():
+    """The store page new products land on: SQUARESPACE_STORE_PAGE_ID, else the first enabled store page."""
+    forced = os.environ.get("SQUARESPACE_STORE_PAGE_ID")
+    if forced:
+        return forced
+    pages = api("GET", "store_pages").get("storePages", [])
+    enabled = [pg for pg in pages if pg.get("isEnabled", True)]
+    if not enabled:
+        sys.exit("no enabled store page on the site; create one in Squarespace first")
+    return enabled[0]["id"]
+
+
 def cmd_push():
     create, update, retire = diff()
     want = {p["sku"]: p for p in load_catalog()}
     live = by_sku(live_products())
+    page_id = store_page_id() if create else None
     for sku in create:
         p = want.get(sku) or next(q for q in want.values() if any(v["sku"] == sku for v in q.get("variants", [])))
         body = {"type": "PHYSICAL", "name": p["name"], "description": p.get("description", ""),
-                "isVisible": p.get("status") == "live",
-                "variants": [{"sku": v["sku"], "pricing": {"basePrice": {"currency": "USD", "value": str(p["price"])}},
+                "isVisible": p.get("status") == "live", "storePageId": page_id,
+                "tags": list(p.get("tags") or []),
+                "variants": [{"sku": v["sku"], "pricing": {"basePrice": {"currency": "USD", "value": f"{float(p['price']):.2f}"}},
                               "stock": {"quantity": v.get("stock", 0), "unlimited": False},
                               "attributes": {v.get("option", "Default"): v.get("value", "Default")}}
                              for v in (p.get("variants") or [{"sku": p["sku"], "stock": 0}])]}
-        print("create", sku, api("POST", "products", body).get("id"))
+        print("create", sku, api("POST", "products", body).get("id"), "(set the Clothing & Footwear tax code in the browser)")
     for sku, ch in update:
         lp, lv = live[sku]
         body = {}
@@ -128,7 +147,7 @@ def cmd_push():
             api("POST", f"products/{lp['id']}", body)
         if "price" in ch:
             api("POST", f"products/{lp['id']}/variants/{lv['id']}",
-                {"pricing": {"basePrice": {"currency": "USD", "value": str(ch["price"][1])}}})
+                {"pricing": {"basePrice": {"currency": "USD", "value": f"{float(ch['price'][1]):.2f}"}}})
         print("update", sku, ch)
     for sku in retire:
         print("retire (manual): ", sku, "is live but not in catalog.yaml; add it or hide it in Squarespace")
