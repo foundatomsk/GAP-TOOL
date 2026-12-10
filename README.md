@@ -51,9 +51,15 @@ plugin/
 script/
   GapTool.jsx                 fallback: the same four operations as a numeric dialog (no build needed)
   tests/run-tests.js
+check.sh                      every fast check in one run (CI: .github/workflows/check.yml)
 ```
 
 ## Tests
+
+```sh
+sh check.sh            # everything below, plus the agency's checks; CI runs the same script
+sh check.sh plugin     # one group: plugin | script | agency
+```
 
 ```sh
 cmake -S plugin -B build-tests -DGAPTOOL_BUILD_PLUGIN=OFF && cmake --build build-tests && ctest --test-dir build-tests

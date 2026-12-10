@@ -39,7 +39,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Labels
 
-- **freeport**: 2026-12-10: Pop-up concept for launch day, Customs Desk (`decks/drop-001-popup/`): one table, declare an item, get a stamped card; three formats. Ball: Leo (pick a format and host by 15 Jan).
+- **freeport**: 2026-12-10: `check.sh` at the repository root runs every fast check (queue, catalog lint, status report, deck specs, plug-in and script tests); a GitHub Actions workflow runs it on every push. Nothing outward.
   (`brands/freeport/status.md`)
 
 ## Instagram queue
@@ -79,6 +79,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-10 Customs Desk: a one-table pop-up concept for Drop 001 launch day
 - 2026-12-10 Three post-drop Freeport posts; studio site copy for services and the Gap Tool page
 - 2026-12-10 Drop 002 Bonded brief, draft 01, and the second read of the tee dataset
 - 2026-12-10 Goal backlog, campaign results table, tee re-tag routine rewritten for the real data path, agent briefs point at the tools
@@ -86,4 +87,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-10 Approval packet: one PDF of everything waiting on Leo, with thumbnails
 - 2026-12-10 Label rename tool (tested end to end on a copy), Freeport press kit drafts, one post wording fix
 - 2026-12-10 Drop-list form spec for the Freeport site; brand-side first-touch template
-- 2026-12-10 Brand-side lead list for the deck's audience, Freeport stockist candidates, goal lead measures updated
