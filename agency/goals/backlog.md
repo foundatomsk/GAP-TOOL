@@ -35,6 +35,13 @@ promoted or dropped.
 - ~~2026-12-10: **First-touch prep per vetted lead**~~ written 10 Dec (`pipeline/first-touch-prep.md`, 12 blocks, Monshe held at verify). Number: one block per lead.
 - ~~2026-12-10: **Wholesale terms brief**~~ researched 10 Dec (`research/2026-12-10-wholesale-terms.md`: keystone, trial minimums, prepaid first orders, ST-120). Number: one brief.
 - ~~2026-12-10: **Pop-up hosts brief**~~ researched 10 Dec (`research/2026-12-10-popup-hosts.md`: two February markets, window platforms, the Certificate of Authority lead time). Number: one brief.
+- 2026-12-10: **Drop 001 lookbook shell**: an eight-page HTML/PDF with the six pieces, the declaration and the fact sheet, photo slots filled from `brands/freeport/assets/photos/` after sample day (22 Jan). Number: one shell, eight pages, built before the photos exist.
+- 2026-12-10: **March studio posts**: February is at nine studio posts; March needs eight from the pillars, one reel cover each week. Number: eight drafts queued, `queue_check.py` clean.
+- 2026-12-10: **January tee re-tag protocol**: the checklist and the diff command for the monthly re-tag the brief asks for (`tools/tee_data.py` recomputes; what is missing is the compare against the 2 to 3 December rows). Number: one `--diff` flag, one table.
+- 2026-12-10: **Package hours check**: hours per step for Brand Sprint, Launch Kit and Studio Monthly against the prices in `CLAUDE.md`, from the sample client run (`clients/_sample-marlow-bakes/`). Number: one table with an hourly rate per package; a decision line if one falls under $60 an hour.
+- 2026-12-10: **Launch email template** for the Launch Kit (the package promises one): HTML in the brand palette, built from `clients/<slug>/brand.yaml` like the post templates. Number: one template, one sample render.
+- 2026-12-10: **Pillar label contrast fix**: the 22 px muted label on the post template (`brand/contrast.md`); needs Leo's pick (ink at 22 px or muted at 28 px), then one regenerate. Number: 25 posts regenerated, grid preview re-rendered.
+- 2026-12-10: **Gap Tool plug-in: first real build** against the Illustrator SDK on a Mac with Xcode (`plugin/BUILDING.md`); the stub check passes but no binary exists. Number: one `.aip` that loads. Needs Leo's machine (Remote Control) or a CI runner with the SDK.
 - 2026-12-10: **A mock post per cleared lead**, once Leo clears a batch (W50 target 3): one image each in the lead's own words, labelled as a sample. Number: one per cleared lead. The placeholder frame is one command (`tools/lead_mock.py`, two rendered in `pipeline/mocks/`); the bespoke day-4 mock is the real work.
 
 ## Blocked on Leo
