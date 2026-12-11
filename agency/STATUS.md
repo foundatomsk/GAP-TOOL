@@ -48,7 +48,7 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Instagram queue
 
-- 59 queue files (draft 59); by account: freeport 24, studio 35. All pass `tools/queue_check.py`.
+- 61 queue files (draft 61); by account: freeport 24, studio 37. All pass `tools/queue_check.py`.
 - Nothing publishes without Leo's approval per post (`status: approved`).
 
 | Date | Account | Pillar | Status | File |
@@ -91,6 +91,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-11 agency: seventh Hitai poster study, the studio cut open; hour close-out
 - 2026-12-11 agency: motion fixes on the drop and pop-up studies
 - 2026-12-11 agency: sixth Hitai poster study, a drop graphic, one ink
 - 2026-12-11 agency: studio-palette variants, contact sheet, series reel, index
@@ -98,4 +99,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-11 agency: fourth Hitai poster study, New York block by block
 - 2026-12-11 agency: third Hitai poster study, a pop-up in parts
 - 2026-12-11 agency: second Hitai poster study, the name built from cubes
-- 2026-12-11 agency: iso poster, three tuning passes

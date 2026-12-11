@@ -43,6 +43,7 @@ client, no price appears anywhere.
 3. **The name.** Every poster says Hitai Studio because the deck does. If the
    public name is High Tide Studios, the word changes in one constant per tool
    and everything re-renders.
-4. **Motion.** The seven reels are 6 s each and cut together in `series.mp4`;
-   any of them can go to the Instagram queue as a reel once the name and
-   palette are settled.
+4. **Motion.** The seven reels are 6 s each and cut together in `series.mp4`.
+   Two queue drafts already wait on Leo: a five-slide carousel of 03 to 07 on
+   29 Mar 2027 and the 04 reel on 31 Mar 2027 (`marketing/instagram/queue/`);
+   both stay drafts until the name and palette are settled.
