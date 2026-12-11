@@ -26,7 +26,7 @@ OUT = ROOT / "marketing" / "posters" / "hitai-fest"
 
 NAME = ("HI", "TAI", "STU", "DIO")   # Hitai Studio, stacked in syllables
 GREEN, BLUE, PINK, YELLOW, GREY = "#27d97a", "#0b4bd8", "#ff63c9", "#ffe500", "#d9d9d9"
-INK, RED, BG, GRID = "#111111", "#C4161C", "#111111", "#1f1f1f"
+INK, RED, BG, GRID = "#111111", "#C4161C", "#111111", "#262626"
 
 CX, CY = 0.8660254, 0.5           # cos 30, sin 30
 SCALE = 0.78
@@ -37,7 +37,11 @@ def iso(x, y, z=0):
 
 
 def shade(hex_, f):
+    """Multiply towards black for f < 1, mix towards white for f > 1."""
     r, g, b = (int(hex_[i:i + 2], 16) for i in (1, 3, 5))
+    if f > 1:
+        t = min(1.0, f - 1)
+        return "#%02x%02x%02x" % tuple(round(c + (255 - c) * t) for c in (r, g, b))
     return "#%02x%02x%02x" % tuple(max(0, min(255, round(c * f))) for c in (r, g, b))
 
 
@@ -52,7 +56,12 @@ def box(x, y, z, w, d, h, colour):
     top = [iso(x, y, z + h), iso(x + w, y, z + h), iso(x + w, y + d, z + h), iso(x, y + d, z + h)]
     left = [iso(x, y + d, z + h), iso(x + w, y + d, z + h), iso(x + w, y + d, z), iso(x, y + d, z)]
     right = [iso(x + w, y, z + h), iso(x + w, y + d, z + h), iso(x + w, y + d, z), iso(x + w, y, z)]
-    return poly(left, shade(colour, 0.80)) + poly(right, shade(colour, 0.62)) + poly(top, colour)
+    ao = 16
+    shadow = (poly([iso(x, y + d, z), iso(x + w, y + d, z), iso(x + w + ao, y + d + ao, z), iso(x, y + d + ao, z)], "rgba(0,0,0,.22)")
+              + poly([iso(x + w, y, z), iso(x + w, y + d, z), iso(x + w + ao, y + d + ao, z), iso(x + w + ao, y, z)], "rgba(0,0,0,.22)"))
+    ex0, ex1 = iso(x + w, y + d, z + h), iso(x + w, y + d, z)
+    edge = f'<line x1="{ex0[0]:.1f}" y1="{ex0[1]:.1f}" x2="{ex1[0]:.1f}" y2="{ex1[1]:.1f}" stroke="{shade(colour, 1.18)}" stroke-width="2.5"/>'
+    return shadow + poly(left, shade(colour, 0.80)) + poly(right, shade(colour, 0.62)) + poly(top, colour) + edge
 
 
 def m_top(x, y, z):
@@ -122,9 +131,9 @@ def scene(motion):
 
     # green block, name on its front face, caption on its top
     g.append(f'<g {a("b1")}>{box(0, 0, 0, 400, 360, 880, GREEN)}')
-    cap = [("EXPERIENTIAL DESIGN &", 70), ("CLOTHING GRAPHICS", 112), ("FOR INDEPENDENT", 154), ("BRANDS", 196)]
+    cap = [("EXPERIENTIAL DESIGN", 64), ("& CLOTHING GRAPHICS", 102), ("FOR INDEPENDENT", 140), ("BRANDS", 178)]
     g.append(f'<g transform="{m_top(0, 0, 880)}">' + "".join(
-        f'<text x="24" y="{y}" font-family="Archivo,sans-serif" font-weight="600" font-size="34" fill="{INK}">{t}</text>' for t, y in cap) + '</g>')
+        f'<text x="24" y="{y}" font-family="Archivo,sans-serif" font-weight="600" font-size="31" fill="{INK}">{t}</text>' for t, y in cap) + '</g>')
     rows = [(w, 130 + i * 118) for i, w in enumerate(NAME)]
     g.append(extruded_text(rows, m_left(0, 360, 880), (-CX, CY), 142, 1.6, INK, shade(GREEN, 0.45),
                            cls_prefix="r" if motion else "", x0=22))
@@ -133,18 +142,19 @@ def scene(motion):
     # blue block with the shape field on top
     g.append(f'<g {a("b2")}>{box(400, 0, 0, 240, 360, 300, BLUE)}')
     top = m_top(400, 0, 300)
-    g.append(f'<g transform="{top}"><rect x="16" y="300" width="208" height="42" fill="{shade(YELLOW, .6)}"/></g>'
-             f'<g transform="translate(0,-8)"><g transform="{top}"><rect x="16" y="300" width="208" height="42" fill="{YELLOW}"/></g></g>')
-    arcs = [("M 24 170 Q 120 100 216 170", 0.5), ("M 24 230 Q 120 160 216 230", 0.6), ("M 24 290 Q 120 220 216 290", 0.7)]
+    g.append(poly([iso(400, 0, 300), iso(510, 0, 300), iso(510, 360, 300), iso(400, 360, 300)], "rgba(0,0,0,.20)"))
+    g.append(f'<g transform="{top}"><rect x="16" y="312" width="208" height="36" fill="{shade(YELLOW, .6)}"/></g>'
+             f'<g transform="translate(0,-8)"><g transform="{top}"><rect x="16" y="312" width="208" height="36" fill="{YELLOW}"/></g></g>')
+    arcs = [("M 24 190 Q 120 120 216 190", 0.5), ("M 24 246 Q 120 176 216 246", 0.6), ("M 24 302 Q 120 232 216 302", 0.7)]
     for i, (d, _) in enumerate(arcs):
         g.append(flat(lambda m, d=d: f'<path d="{d}" fill="none" stroke="{PINK if m == "lit" else shade(PINK, .55)}" stroke-width="30" stroke-linecap="round"/>',
                       top, 9, f"p{i + 1}" if motion else ""))
-    g.append(flat(lambda m: ngon(176, 72, 40, 8, GREY if m == "lit" else shade(GREY, .55), math.pi / 8), top, 8, "p4" if motion else ""))
-    gear_shape = lambda m: f'<g transform="translate(86,94)"><g class="spin">{star(0, 0, 54, 42, 14, GREEN if m == "lit" else shade(GREEN, .5))}<circle r="14" fill="{BLUE if m == "lit" else shade(BLUE, .5)}"/></g></g>'
+    g.append(flat(lambda m: ngon(184, 64, 38, 8, GREY if m == "lit" else shade(GREY, .55), math.pi / 8), top, 8, "p4" if motion else ""))
+    gear_shape = lambda m: f'<g transform="translate(70,86)"><g class="spin">{star(0, 0, 54, 42, 14, GREEN if m == "lit" else shade(GREEN, .5))}<circle r="14" fill="{BLUE if m == "lit" else shade(BLUE, .5)}"/></g></g>'
     g.append(flat(gear_shape, top, 10, "p5" if motion else ""))
     rnd = random.Random(7)
     for i in range(10):
-        u, v = rnd.randint(30, 210), rnd.randint(110, 330)
+        u, v = rnd.randint(30, 210), rnd.randint(130, 330)
         sx, sy = iso(400 + u, v, 300)
         g.append(sphere(sx, sy, 7, RED, f"d{i % 4 + 1}" if motion else ""))
     g.append('</g>')
@@ -166,8 +176,15 @@ def scene(motion):
 
     # yellow block with the numeral on its right face
     g.append(f'<g {a("b4")}>{box(300, 360, 0, 340, 280, 240, YELLOW)}')
-    g.append(extruded_text([("26", 224)], m_right(640, 640, 240), (CX, CY), 212, 1.6, INK, shade(YELLOW, .5),
-                           cls_prefix="n" if motion else "", x0=16))
+    ytop = m_top(300, 360, 240)
+    g.append(flat(lambda m: ngon(250, 70, 30, 8, GREY if m == "lit" else shade(GREY, .55), math.pi / 8), ytop, 7, "p4" if motion else ""))
+    rnd = random.Random(5)
+    for i in range(6):
+        u, v = rnd.randint(40, 300), rnd.randint(120, 250)
+        sx, sy = iso(300 + u, 360 + v, 240)
+        g.append(sphere(sx, sy, 6, GREY, f"d{i % 4 + 1}" if motion else ""))
+    g.append(extruded_text([("26", 224)], m_right(640, 640, 240), (CX, CY), 194, 1.6, INK, shade(YELLOW, .5),
+                           cls_prefix="n" if motion else "", x0=14))
     g.append('</g>')
 
     # captions on the base slab's front faces
@@ -201,15 +218,17 @@ MOTION_CSS = """
 .d1{animation-name:drop;animation-delay:2.8s}.d2{animation-name:drop;animation-delay:2.95s}.d3{animation-name:drop;animation-delay:3.1s}.d4{animation-name:drop;animation-delay:3.25s}
 .c1{animation-name:fade;animation-delay:3.3s}
 .spin{animation:spin 6s linear both;transform-origin:0 0}
+.scene{animation:settle 6s cubic-bezier(.2,.6,.2,1) both;transform-origin:50% 60%}
 .p1,.p2,.p3,.p4,.p5,.p6,.n1{transform-box:fill-box;transform-origin:50% 50%}
 .band{animation:fade 1s both;animation-delay:3.6s}
 @keyframes rise{from{transform:translateY(240px);opacity:0}30%{opacity:1}to{transform:none;opacity:1}}
 @keyframes slide{from{transform:translateY(90px);opacity:0}to{transform:none;opacity:1}}
 @keyframes pop{from{transform:scale(0);opacity:0}60%{transform:scale(1.12)}to{transform:none;opacity:1}}
 @keyframes slam{from{transform:scale(2.2);opacity:0}to{transform:none;opacity:1}}
-@keyframes drop{from{transform:translateY(-160px);opacity:0}to{transform:none;opacity:1}}
+@keyframes drop{from{transform:translateY(-160px);opacity:0}60%{transform:translateY(0);opacity:1}78%{transform:translateY(-14px)}to{transform:none;opacity:1}}
+@keyframes settle{from{transform:scale(1.06)}to{transform:scale(1)}}
 @keyframes fade{from{opacity:0}to{opacity:1}}
-@keyframes spin{from{transform:rotate(0)}to{transform:rotate(180deg)}}
+@keyframes spin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
 """
 
 
@@ -238,7 +257,7 @@ svg{{position:absolute;inset:0}}
 </style></head><body>
 <svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">
 <g opacity=".8">{grid_lines(W, H)}</g>
-<g transform="translate({tx:.1f},{ty:.1f}) scale({SCALE})">{inner}</g>
+<g class="scene"><g transform="translate({tx:.1f},{ty:.1f}) scale({SCALE})">{inner}</g></g>
 </svg>{bands}</body></html>"""
 
 
