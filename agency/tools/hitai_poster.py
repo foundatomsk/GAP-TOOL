@@ -51,17 +51,18 @@ def poly(points, fill, cls=""):
     return f'<polygon{c} points="{pts}" fill="{fill}"/>'
 
 
-def box(x, y, z, w, d, h, colour):
+def box(x, y, z, w, d, h, colour, shadow=True):
     """Three visible faces: top, front-left (at y+d), front-right (at x+w)."""
     top = [iso(x, y, z + h), iso(x + w, y, z + h), iso(x + w, y + d, z + h), iso(x, y + d, z + h)]
     left = [iso(x, y + d, z + h), iso(x + w, y + d, z + h), iso(x + w, y + d, z), iso(x, y + d, z)]
     right = [iso(x + w, y, z + h), iso(x + w, y + d, z + h), iso(x + w, y + d, z), iso(x + w, y, z)]
     ao = 16
+    shadow_on = shadow
     shadow = (poly([iso(x, y + d, z), iso(x + w, y + d, z), iso(x + w + ao, y + d + ao, z), iso(x, y + d + ao, z)], "rgba(0,0,0,.22)")
               + poly([iso(x + w, y, z), iso(x + w, y + d, z), iso(x + w + ao, y + d + ao, z), iso(x + w + ao, y, z)], "rgba(0,0,0,.22)"))
     ex0, ex1 = iso(x + w, y + d, z + h), iso(x + w, y + d, z)
     edge = f'<line x1="{ex0[0]:.1f}" y1="{ex0[1]:.1f}" x2="{ex1[0]:.1f}" y2="{ex1[1]:.1f}" stroke="{shade(colour, 1.18)}" stroke-width="2.5"/>'
-    return shadow + poly(left, shade(colour, 0.80)) + poly(right, shade(colour, 0.62)) + poly(top, colour) + edge
+    return (shadow if shadow_on else "") + poly(left, shade(colour, 0.80)) + poly(right, shade(colour, 0.62)) + poly(top, colour) + edge
 
 
 def m_top(x, y, z):
