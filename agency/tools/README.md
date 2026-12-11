@@ -174,3 +174,7 @@ The studio's first 13 Instagram posts (ideation section 5) as draft queue files 
 ## hitai_popup.py
 
 `python3 tools/hitai_popup.py --render` writes the third Hitai poster study to `marketing/posters/hitai-popup/` (same outputs; imports the isometric helpers from `hitai_poster.py`). The deck's pop-up job (layout, fixtures, signage, one thing to do) drawn as an exploded isometric kit: plywood floor in sections, a back wall carrying the sign, two scaffold-tube rails with tees on hangers, a counter, a red plinth for the one thing to do; each part floats above its place on dashed leaders with a numbered callout, and the footer carries the legend. The poster stays exploded; in motion the parts settle into place and the leaders fade. This one is in the studio palette, so Leo can compare it with the two study-palette posters. Copy is the deck's wording only.
+
+## hitai_city.py
+
+`python3 tools/hitai_city.py --render` writes the fourth Hitai poster study to `marketing/posters/hitai-city/` (same outputs; imports the isometric helpers and the pixel font from the two tools before it). A city grid of low blocks in paper, field, muted and ink; the raised red blocks spell HITAI and STUDIO when read from above; one block carries the studio callout and the coordinates; big type above and below. Studio palette. In motion the blocks rise in a wave from the back corner, the red ones last. Reference: block-by-block abstractions and isometric pixel maps of New York; nothing copied.
