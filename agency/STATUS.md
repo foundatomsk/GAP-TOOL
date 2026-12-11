@@ -91,6 +91,7 @@ All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-11 agency: queue drafts from the poster studies
 - 2026-12-11 agency: seventh Hitai poster study, the studio cut open; hour close-out
 - 2026-12-11 agency: motion fixes on the drop and pop-up studies
 - 2026-12-11 agency: sixth Hitai poster study, a drop graphic, one ink
@@ -98,4 +99,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-11 agency: fifth Hitai poster study, a capsule held together
 - 2026-12-11 agency: fourth Hitai poster study, New York block by block
 - 2026-12-11 agency: third Hitai poster study, a pop-up in parts
-- 2026-12-11 agency: second Hitai poster study, the name built from cubes

@@ -190,3 +190,7 @@ The studio's first 13 Instagram posts (ideation section 5) as draft queue files 
 ## hitai_room.py
 
 `python3 tools/hitai_room.py --render` writes the seventh Hitai poster study to `marketing/posters/hitai-room/` (same outputs; shares the helpers and the rail from the pop-up). The studio as an isometric room cutaway: two walls and a floor, the desk with two screens, the print table with a tee, a scaffold rail with tees, a shelf, a window, and the six studies pinned on the back wall as small cards; callouts and legend. Studio palette. The room is a drawing, not the studio's floor plan. In motion the walls rise, the furniture drops in, the cards appear one by one.
+
+## hitai_gap.py
+
+`python3 tools/hitai_gap.py --render` writes the eighth Hitai poster study to `marketing/posters/hitai-gap/` (same outputs; shares the helpers and the callouts). An Illustrator artboard drawn as a white slab with two rows of five blocks: the upper row with its uneven gaps dimensioned, the lower row after one drag of the Gap Tool with every gap equal, the selected gap as a red slab under the cursor. The four callouts are the tool's four behaviours from `script/GapTool.jsx`. Studio palette. In motion the uneven row slides into the even one and the dimensions follow.
