@@ -18,7 +18,8 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from hitai_poster import CX, CY, GREEN, BLUE, PINK, YELLOW, GREY, INK, RED, iso, shade, poly, box, sphere, m_top, m_left, m_right  # noqa: E402
+import hitai_poster as hp  # noqa: E402
+from hitai_poster import CX, CY, INK, RED, iso, shade, poly, box, sphere, m_top, m_left, m_right  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -40,7 +41,14 @@ U = 40          # cube size
 DEPTH = 56      # standing letter depth along y
 WORD = "HITAI"
 FLAT = "STUDIO"
-COLOURS = [GREEN, BLUE, PINK, YELLOW, GREY]
+COLOURS = [hp.GREEN, hp.BLUE, hp.PINK, hp.YELLOW, hp.GREY]
+
+
+def colours():
+    """Cube colours for the current palette; paper cubes would vanish on paper, so studio uses ink twice."""
+    if hp.SUFFIX:
+        return [hp.INK, hp.RED, "#7a756d", "#e4ddd0", hp.INK]
+    return [hp.GREEN, hp.BLUE, hp.PINK, hp.YELLOW, hp.GREY]
 
 
 def standing(word, y0, motion):
@@ -53,7 +61,7 @@ def standing(word, y0, motion):
         for r, row in enumerate(rows):
             for c, bit in enumerate(row):
                 if bit == "#":
-                    cells.append((x + c, len(rows) - 1 - r, COLOURS[li % len(COLOURS)]))
+                    cells.append((x + c, len(rows) - 1 - r, colours()[li % 5]))
         x += w + 1
     cells.sort(key=lambda t: (t[0], t[1]))      # painter's order: left to right, bottom to top
     for cx, cz, colour in cells:
@@ -158,7 +166,7 @@ html,body{{margin:0;background:{PAPER}}}
 body{{width:{W}px;height:{H}px;overflow:hidden;position:relative}}
 svg{{position:absolute;inset:0}}
 .band{{position:absolute;left:0;right:0;height:150px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;box-sizing:border-box;font-family:Archivo,sans-serif;font-weight:600;font-size:30px;letter-spacing:.06em;color:{PAPER};background:{INK}}}
-.band.top{{top:0}}.band.bottom{{bottom:0;color:{INK};background:{YELLOW}}}
+.band.top{{top:0}}.band.bottom{{bottom:0;color:{INK};background:{hp.YELLOW}}}
 .hd,.ft{{position:absolute;left:48px;right:48px;display:flex;justify-content:space-between;font-family:Archivo,sans-serif;font-weight:700;color:{INK};letter-spacing:.02em}}
 .hd{{font-size:40px;line-height:1.08}}.hd .r{{text-align:right;font-weight:600;font-size:26px;line-height:1.2;padding-top:6px}}
 .ft{{font-size:20px;font-weight:600;letter-spacing:.08em}}
@@ -173,15 +181,10 @@ svg{{position:absolute;inset:0}}
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--render", action="store_true", help="also render PNG and MP4 (Playwright + ffmpeg)")
+    ap.add_argument("--palette", choices=sorted(hp.PALETTES), default="study", help="study (default) or studio; studio writes *-studio files")
     args = ap.parse_args()
-    OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / "poster.html").write_text(page(False), encoding="utf-8")
-    (OUT / "motion.html").write_text(page(True), encoding="utf-8")
-    print(f"wrote {OUT.relative_to(ROOT)}/poster.html and motion.html")
-    if args.render:
-        subprocess.run(["node", str(HERE / "render_asset.js"), str(OUT / "poster.html"), str(OUT / "poster.png"), "1080", "1440"], check=True)
-        subprocess.run(["node", str(HERE / "render_reel.js"), str(OUT / "motion.html"), str(OUT / "motion.mp4"), "6", "30", "1080", "1920"], check=True)
-        print("rendered poster.png, motion.mp4, motion-cover.png")
+    hp.apply_palette(args.palette)
+    hp.write_outputs(OUT, page, args.render)
 
 
 if __name__ == "__main__":

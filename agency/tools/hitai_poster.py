@@ -27,6 +27,22 @@ OUT = ROOT / "marketing" / "posters" / "hitai-fest"
 NAME = ("HI", "TAI", "STU", "DIO")   # Hitai Studio, stacked in syllables
 GREEN, BLUE, PINK, YELLOW, GREY = "#27d97a", "#0b4bd8", "#ff63c9", "#ffe500", "#d9d9d9"
 INK, RED, BG, GRID = "#111111", "#C4161C", "#111111", "#262626"
+NUM, CAP = INK, INK          # numeral and caption ink
+PALETTES = {
+    "study": dict(GREEN="#27d97a", BLUE="#0b4bd8", PINK="#ff63c9", YELLOW="#ffe500", GREY="#d9d9d9",
+                  INK="#111111", RED="#C4161C", BG="#111111", GRID="#262626", NUM="#111111", CAP="#111111"),
+    # the studio's own palette (brand/palette.css): paper tower, ink field, muted, accent, field
+    "studio": dict(GREEN="#f4efe6", BLUE="#141414", PINK="#7a756d", YELLOW="#d8321f", GREY="#e4ddd0",
+                   INK="#141414", RED="#d8321f", BG="#e4ddd0", GRID="#d6cfc1", NUM="#f4efe6", CAP="#141414"),
+}
+SUFFIX = ""
+
+
+def apply_palette(name):
+    """Switch the module colours; tools that import this one call it too."""
+    global SUFFIX
+    globals().update(PALETTES[name])
+    SUFFIX = "" if name == "study" else f"-{name}"
 
 CX, CY = 0.8660254, 0.5           # cos 30, sin 30
 SCALE = 0.78
@@ -122,6 +138,11 @@ def sphere(sx, sy, r, colour, cls=""):
             f'<circle cx="{sx - r * .35:.1f}" cy="{sy - r - 2 - r * .35:.1f}" r="{r * .3:.1f}" fill="rgba(255,255,255,.45)"/></g>')
 
 
+def PAPER_OR_INK():
+    """Caption ink for the muted cell: paper in the studio palette, ink otherwise."""
+    return "#f4efe6" if PINK == "#7a756d" else INK
+
+
 def scene(motion):
     """Returns (svg inner markup, bbox) in iso screen units."""
     g = []
@@ -173,7 +194,7 @@ def scene(motion):
         g.append(sphere(sx, sy, 6, GREY, f"d{i % 4 + 1}" if motion else ""))
     g.append(f'<g transform="{m_left(0, 640, 200)}">' + "".join(
         f'<text x="18" y="{y}" font-family="Archivo,sans-serif" font-weight="600" font-size="28" fill="{INK}">{t}</text>'
-        for t, y in [("DROP GRAPHICS,", 52), ("CAPSULES", 88), ("& POP-UPS", 124), ("NEW YORK", 160)]) + '</g></g>')
+        for t, y in [("DROP GRAPHICS,", 52), ("CAPSULES", 88), ("& POP-UPS", 124), ("NEW YORK", 160)]).replace(f'fill="{INK}"', f'fill="{PAPER_OR_INK()}"') + '</g></g>')
 
     # yellow block with the numeral on its right face
     g.append(f'<g {a("b4")}>{box(300, 360, 0, 340, 280, 240, YELLOW)}')
@@ -184,7 +205,7 @@ def scene(motion):
         u, v = rnd.randint(40, 300), rnd.randint(120, 250)
         sx, sy = iso(300 + u, 360 + v, 240)
         g.append(sphere(sx, sy, 6, GREY, f"d{i % 4 + 1}" if motion else ""))
-    g.append(extruded_text([("26", 224)], m_right(640, 640, 240), (CX, CY), 194, 1.6, INK, shade(YELLOW, .5),
+    g.append(extruded_text([("26", 224)], m_right(640, 640, 240), (CX, CY), 194, 1.6, NUM, shade(YELLOW, .5),
                            cls_prefix="n" if motion else "", x0=14))
     g.append('</g>')
 
@@ -265,15 +286,22 @@ svg{{position:absolute;inset:0}}
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--render", action="store_true", help="also render PNG and MP4 (Playwright + ffmpeg)")
+    ap.add_argument("--palette", choices=sorted(PALETTES), default="study", help="study (default) or studio; studio writes *-studio files")
     args = ap.parse_args()
-    OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / "poster.html").write_text(page(False), encoding="utf-8")
-    (OUT / "motion.html").write_text(page(True), encoding="utf-8")
-    print(f"wrote {OUT.relative_to(ROOT)}/poster.html and motion.html")
-    if args.render:
-        subprocess.run(["node", str(HERE / "render_asset.js"), str(OUT / "poster.html"), str(OUT / "poster.png"), "1080", "1440"], check=True)
-        subprocess.run(["node", str(HERE / "render_reel.js"), str(OUT / "motion.html"), str(OUT / "motion.mp4"), "6", "30", "1080", "1920"], check=True)
-        print("rendered poster.png, motion.mp4, motion-cover.png")
+    apply_palette(args.palette)
+    write_outputs(OUT, page, args.render)
+
+
+def write_outputs(out, page_fn, render):
+    out.mkdir(parents=True, exist_ok=True)
+    poster, motion = f"poster{SUFFIX}", f"motion{SUFFIX}"
+    (out / f"{poster}.html").write_text(page_fn(False), encoding="utf-8")
+    (out / f"{motion}.html").write_text(page_fn(True), encoding="utf-8")
+    print(f"wrote {out.relative_to(ROOT)}/{poster}.html and {motion}.html")
+    if render:
+        subprocess.run(["node", str(HERE / "render_asset.js"), str(out / f"{poster}.html"), str(out / f"{poster}.png"), "1080", "1440"], check=True)
+        subprocess.run(["node", str(HERE / "render_reel.js"), str(out / f"{motion}.html"), str(out / f"{motion}.mp4"), "6", "30", "1080", "1920"], check=True)
+        print(f"rendered {poster}.png, {motion}.mp4, {motion}-cover.png")
 
 
 if __name__ == "__main__":
