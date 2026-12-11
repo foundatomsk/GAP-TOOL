@@ -178,3 +178,7 @@ The studio's first 13 Instagram posts (ideation section 5) as draft queue files 
 ## hitai_city.py
 
 `python3 tools/hitai_city.py --render` writes the fourth Hitai poster study to `marketing/posters/hitai-city/` (same outputs; imports the isometric helpers and the pixel font from the two tools before it). A city grid of low blocks in paper, field, muted and ink; the raised red blocks spell HITAI and STUDIO when read from above; one block carries the studio callout and the coordinates; big type above and below. Studio palette. In motion the blocks rise in a wave from the back corner, the red ones last. Reference: block-by-block abstractions and isometric pixel maps of New York; nothing copied.
+
+## hitai_capsule.py
+
+`python3 tools/hitai_capsule.py --render` writes the fifth Hitai poster study to `marketing/posters/hitai-capsule/` (same outputs; imports the isometric helpers, the tee path and the callout from the tools before it). The deck's capsule job as an isometric flat lay on a cutting mat: an open mailer box with the folded set of three inside, the lid carrying the launch graphic, a tee laid flat with a sample placement spec in dashed red and dimension lines, a hang tag, one pot of ink; numbered callouts and a legend. Studio palette. The spec is marked SAMPLE and is not a client fact. In motion the set drops into the box, the spec draws itself, the callouts fade in.
