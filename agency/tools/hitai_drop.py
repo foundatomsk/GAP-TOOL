@@ -77,7 +77,7 @@ def scene(motion):
     for px, py in [(fx + 4, fy + 4), (fx + fw - 4, fy + fd - 4)]:
         p0, p1 = iso(px, py, 0), iso(px, py, FL)
         g.append(f'<g class="ldr"><line x1="{p0[0]:.1f}" y1="{p0[1]:.1f}" x2="{p1[0]:.1f}" y2="{p1[1]:.1f}" stroke="{INK}" stroke-width="1.5" stroke-dasharray="6 6"/><circle cx="{p0[0]:.1f}" cy="{p0[1]:.1f}" r="4" fill="{INK}"/></g>')
-    g.append(f'<g{a("screen")} style="--lift:{-FL}px">')
+    g.append(f'<g{a("screen")} style="--lift:{FL}px">')
     mesh = [iso(fx + ft, fy + ft, FL + fh), iso(fx + fw - ft, fy + ft, FL + fh), iso(fx + fw - ft, fy + fd - ft, FL + fh), iso(fx + ft, fy + fd - ft, FL + fh)]
     g.append(box(fx, fy, FL, fw, ft, fh, WOOD, shadow=False))              # back rail
     g.append(box(fx, fy, FL, ft, fd, fh, WOOD, shadow=False))              # left rail
@@ -112,17 +112,16 @@ MOTION_CSS = """
 .a{animation-duration:1s;animation-timing-function:cubic-bezier(.2,.8,.2,1);animation-fill-mode:both}
 .mat{animation-name:fade;animation-duration:.6s}
 .tee{animation-name:fade;animation-delay:.4s}.swatch{animation-name:rise;animation-delay:.8s}.ink{animation-name:rise;animation-delay:1s}
-.screen{animation:lower 1.2s cubic-bezier(.3,.7,.2,1) both, lift 1s cubic-bezier(.3,.7,.2,1) both;animation-delay:1.2s,4.3s}
-.pull{animation:pull 1.2s cubic-bezier(.4,0,.2,1) both;animation-delay:2.7s}
-.pull-h{animation:pullh 1.2s cubic-bezier(.4,0,.2,1) both;animation-delay:2.7s}
-.graphic{animation:fade .4s both;animation-delay:3.6s}
+.screen{animation:screen 6s linear both}
+.pull{animation:pull 6s linear both}
+.pull-h{animation:pullh 6s linear both}
+.graphic{animation:fade .4s both;animation-delay:3.7s}
 .ldr{animation:fade .6s both;animation-delay:5.2s}
 .lbl{animation-name:fade;animation-delay:5.3s}
 .band{animation:fade 1s both;animation-delay:5.3s}
-@keyframes lower{from{transform:translateY(0)}to{transform:translateY(var(--lift))}}
-@keyframes lift{from{transform:translateY(var(--lift))}to{transform:translateY(0)}}
-@keyframes pull{from{transform:translateY(0)}to{transform:translateY(150px)}}
-@keyframes pullh{from{transform:translate(0,0)}to{transform:translate(-129.9px,75px)}}
+@keyframes screen{0%,20%{transform:translateY(0)}40%,72%{transform:translateY(var(--lift))}90%,100%{transform:translateY(0)}}
+@keyframes pull{0%,45%{transform:translateY(0)}65%,100%{transform:translateY(150px)}}
+@keyframes pullh{0%,45%{transform:translate(0,0)}65%,100%{transform:translate(-129.9px,75px)}}
 @keyframes rise{from{transform:translateY(120px);opacity:0}40%{opacity:1}to{transform:none;opacity:1}}
 @keyframes fade{from{opacity:0}to{opacity:1}}
 """

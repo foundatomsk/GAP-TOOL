@@ -43,7 +43,7 @@ def leader(x, y, z0, z1):
 def rail(x0, y0, length, lift, motion, tees, cls):
     """Two scaffold posts, a bar, tees on hangers; lifted by `lift`."""
     g = [leader(x0 + 5, y0 + 5, 0, lift), leader(x0 + length - 5, y0 + 5, 0, lift)]
-    a = f' class="a {cls}" style="--lift:{-lift:.0f}px"' if motion else ""
+    a = f' class="a {cls}" style="--lift:{lift:.0f}px"' if motion else ""
     parts = [box(x0, y0, lift, 10, 10, 200, MUTED, shadow=False),
              box(x0 + length - 10, y0, lift, 10, 10, 200, MUTED, shadow=False),
              box(x0, y0 + 1, lift + 192, length, 8, 8, INK, shadow=False)]
@@ -72,7 +72,7 @@ def callout(n, label, x, y, z, dx, dy, motion):
 
 def scene(motion):
     g = []
-    a = (lambda cls, lift: f' class="a {cls}" style="--lift:{-lift:.0f}px"') if motion else (lambda cls, lift: "")
+    a = (lambda cls, lift: f' class="a {cls}" style="--lift:{lift:.0f}px"') if motion else (lambda cls, lift: "")
     FW, FD = 560, 380
     # floor: plywood sections with seams
     g.append(f'<g{a("floor", 0)}>{box(0, 0, -22, FW, FD, 22, PLY)}')
