@@ -162,3 +162,7 @@ The studio's first 13 Instagram posts (ideation section 5) as draft queue files 
 ## review_packet.py
 
 `python3 tools/review_packet.py` writes `goals/packets/<date>/packet.pdf`: everything waiting on Leo with a picture next to it (decisions, label pieces with yes/no boxes, every queued post's first slide with post/hold/cut, deck covers, blockers). Build it at the end of a block and in the weekly review; Leo answers by number.
+
+## hitai_poster.py
+
+`python3 tools/hitai_poster.py --render` writes a Hitai Studio poster and a motion piece to `marketing/posters/hitai-fest/`: `poster.html` / `poster.png` (1080 x 1440, 3:4) and `motion.html` / `motion.mp4` (1080 x 1920, 6 s, with `motion-cover.png`). A two-column block grid: the stacked name on green, a blue shape field (octagon, gear, three tide arcs, a tilted bar, red dots), a grey caption cell, a pink and blue cell with a stair and a sunburst, and the year numeral on yellow. Inspired by a festival book cover Leo sent (December 2026); nothing copied, and the palette is a deliberate departure from `brand/palette.css`, so it is a study, not a brand asset, until Leo says otherwise. `NAME` holds the stacked syllables; the public name is still Leo's call.
