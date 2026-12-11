@@ -182,3 +182,7 @@ The studio's first 13 Instagram posts (ideation section 5) as draft queue files 
 ## hitai_capsule.py
 
 `python3 tools/hitai_capsule.py --render` writes the fifth Hitai poster study to `marketing/posters/hitai-capsule/` (same outputs; imports the isometric helpers, the tee path and the callout from the tools before it). The deck's capsule job as an isometric flat lay on a cutting mat: an open mailer box with the folded set of three inside, the lid carrying the launch graphic, a tee laid flat with a sample placement spec in dashed red and dimension lines, a hang tag, one pot of ink; numbered callouts and a legend. Studio palette. The spec is marked SAMPLE and is not a client fact. In motion the set drops into the box, the spec draws itself, the callouts fade in.
+
+## hitai_drop.py
+
+`python3 tools/hitai_drop.py --render` writes the sixth Hitai poster study to `marketing/posters/hitai-drop/` (same outputs; shares the helpers). The deck's drop-graphic job as a screen-print table drawn isometric: a tee pinned flat with the sample mark on the chest, the screen frame floating above on dashed leaders with the stencil in its mesh, the squeegee on the frame, one pot of ink, a swatch card; callouts and legend. Studio palette; the mark is a sample, not a client's. In motion the screen lowers onto the tee, the squeegee pulls across, the screen lifts and the graphic is there.
