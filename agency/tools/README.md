@@ -170,3 +170,7 @@ The studio's first 13 Instagram posts (ideation section 5) as draft queue files 
 ## hitai_blocks.py
 
 `python3 tools/hitai_blocks.py --render` writes the second Hitai poster study to `marketing/posters/hitai-blocks/` (same outputs as `hitai_poster.py`, whose isometric helpers it imports). HITAI stands as five letters of stacked cubes, one colour each, on a paper slab; STUDIO lies flat in front as ink tiles; red spheres on the ground; captions on the slab's front faces and a flat header. In motion the cubes drop in column by column, the tiles rise, the spheres bounce. A 5 x 7 pixel font in `FONT` carries the letters, so another word is a matter of changing `WORD` and `FLAT`. Same study palette, same caveat: not a brand asset until Leo says so.
+
+## hitai_popup.py
+
+`python3 tools/hitai_popup.py --render` writes the third Hitai poster study to `marketing/posters/hitai-popup/` (same outputs; imports the isometric helpers from `hitai_poster.py`). The deck's pop-up job (layout, fixtures, signage, one thing to do) drawn as an exploded isometric kit: plywood floor in sections, a back wall carrying the sign, two scaffold-tube rails with tees on hangers, a counter, a red plinth for the one thing to do; each part floats above its place on dashed leaders with a numbered callout, and the footer carries the legend. The poster stays exploded; in motion the parts settle into place and the leaders fade. This one is in the studio palette, so Leo can compare it with the two study-palette posters. Copy is the deck's wording only.
