@@ -21,6 +21,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from hitai_poster import CX, CY, iso, shade, poly, box, sphere, m_left, m_top, m_right  # noqa: E402
+import hitai_poster as hp  # noqa: E402
+from hitai_sheet import sheet  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -35,6 +37,8 @@ TEE = "M 0 18 L 18 0 L 27 0 Q 35 9 43 0 L 52 0 L 70 18 L 62 30 L 55 24 L 55 82 L
 
 
 def leader(x, y, z0, z1):
+    if not hp.NOTES:
+        return ""
     p0, p1 = iso(x, y, z0), iso(x, y, z1)
     return (f'<g class="ldr"><line x1="{p0[0]:.1f}" y1="{p0[1]:.1f}" x2="{p1[0]:.1f}" y2="{p1[1]:.1f}" stroke="{INK}" stroke-width="1.5" stroke-dasharray="6 6"/>'
             f'<circle cx="{p0[0]:.1f}" cy="{p0[1]:.1f}" r="4" fill="{INK}"/></g>')
@@ -60,6 +64,8 @@ def rail(x0, y0, length, lift, motion, tees, cls):
 
 def callout(n, label, x, y, z, dx, dy, motion):
     """Numbered 2D callout anchored at an iso point, offset (dx, dy) on screen."""
+    if not hp.NOTES:
+        return ""
     sx, sy = iso(x, y, z)
     ex, ey = sx + dx, sy + dy
     anchor = "end" if dx < 0 else "start"
@@ -126,7 +132,7 @@ def scene(motion):
         sx, sy = iso(x, y, z)
         wtext = 14 * (len(label) + 4) + 10
         ext.append((sx + dx + (wtext if dx > 0 else -wtext), sy + dy))
-    pts = [iso(0, FD, -22), iso(FW, 0, -22), iso(0, 0, WL + 300), iso(FW, FD, -22)] + ext
+    pts = [iso(0, FD, -22), iso(FW, 0, -22), iso(0, 0, WL + 300), iso(FW, FD, -22)] + (ext if hp.NOTES else [])
     xs, ys = [p[0] for p in pts], [p[1] for p in pts]
     return "".join(g), (min(xs), min(ys), max(xs), max(ys))
 
@@ -149,42 +155,16 @@ MOTION_CSS = """
 
 
 def page(motion):
-    W, H = (1080, 1920) if motion else (1080, 1440)
-    inner, (x0, y0, x1, y1) = scene(motion)
-    scale = min(SCALE, (W - 72) / (x1 - x0))
-    sw, sh = (x1 - x0) * scale, (y1 - y0) * scale
-    pad = 190 if motion else 0
-    tx = (W - sw) / 2 - x0 * scale
-    ty = pad + 160 + (H - 2 * pad - 160 - 100 - sh) / 2 - y0 * scale
-    header = (f'<div class="hd" style="top:{pad + 44}px"><div>A POP-UP,<br>IN PARTS</div><div class="r">HITAI STUDIO<br>NEW YORK · 2026</div></div>'
-              f'<div class="ft" style="bottom:{pad + 40}px"><span>01 FLOOR, PLYWOOD IN SECTIONS &nbsp; 02 RAILS, SCAFFOLD TUBE &nbsp; 03 SIGN, ONE WALL, ONE INK<br>04 COUNTER &nbsp; 05 ONE THING TO DO &nbsp;·&nbsp; LAYOUT · FIXTURES · SIGNAGE</span><span>DRAFT</span></div>')
-    bands = ""
-    if motion:
-        bands = ('<div class="band top"><span>HITAI STUDIO</span><span>A POP-UP, IN PARTS</span></div>'
-                 '<div class="band bottom"><span>LAYOUT · FIXTURES · SIGNAGE · ONE THING TO DO</span><span>DRAFT</span></div>')
-    return f"""<!doctype html><html><head><meta charset="utf-8"><title>Hitai Studio pop-up {'motion' if motion else 'poster'}</title>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@500;600;700&family=IBM+Plex+Mono:wght@400;700&display=swap');
-html,body{{margin:0;background:{PAPER}}}
-body{{width:{W}px;height:{H}px;overflow:hidden;position:relative}}
-svg{{position:absolute;inset:0}}
-.band{{position:absolute;left:0;right:0;height:150px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;box-sizing:border-box;font-family:{SANS};font-weight:600;font-size:28px;letter-spacing:.06em;color:{PAPER};background:{INK}}}
-.band.top{{top:0}}.band.bottom{{bottom:0;background:{ACCENT}}}
-.hd,.ft{{position:absolute;left:48px;right:48px;display:flex;justify-content:space-between;font-family:{SANS};font-weight:700;color:{INK}}}
-.hd{{font-size:58px;line-height:1.0;letter-spacing:-.015em}}.hd .r{{text-align:right;font-weight:600;font-size:24px;line-height:1.25;padding-top:8px;font-family:{MONO}}}
-.ft{{font-family:{MONO};font-size:17px;font-weight:400;letter-spacing:.02em;line-height:1.5;align-items:flex-end}}
-{MOTION_CSS if motion else ""}
-{'.hd,.ft{display:none}' if motion else ''}
-</style></head><body>
-<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">
-<g transform="translate({tx:.1f},{ty:.1f}) scale({scale:.4f})">{inner}</g>
-</svg>{header}{bands}</body></html>"""
-
+    inner, bbox = scene(motion)
+    return sheet(inner, bbox, motion, bg=FIELD, fg=INK, accent=ACCENT, title=["A POP-UP,", "IN PARTS"], num="03",
+                 small="LAYOUT · FIXTURES · SIGNAGE · ONE THING TO DO", fill=1.1, ax=0.46, ay=0.63, motion_css=MOTION_CSS, page_title="Hitai Studio pop-up")
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--render", action="store_true", help="also render PNG and MP4 (Playwright + ffmpeg)")
+    ap.add_argument("--notes", action="store_true", help="callouts, leaders and legends on (a working version)")
     args = ap.parse_args()
+    hp.NOTES = args.notes
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "poster.html").write_text(page(False), encoding="utf-8")
     (OUT / "motion.html").write_text(page(True), encoding="utf-8")

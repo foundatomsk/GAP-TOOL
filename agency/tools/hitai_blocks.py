@@ -19,6 +19,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import hitai_poster as hp  # noqa: E402
+from hitai_sheet import sheet  # noqa: E402
 from hitai_poster import CX, CY, INK, RED, iso, shade, poly, box, sphere, m_top, m_left, m_right  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
@@ -147,42 +148,18 @@ MOTION_CSS = """
 
 
 def page(motion):
-    W, H = (1080, 1920) if motion else (1080, 1440)
-    inner, (x0, y0, x1, y1) = scene(motion)
-    sw, sh = (x1 - x0) * SCALE, (y1 - y0) * SCALE
-    pad = 190 if motion else 0
-    tx = (W - sw) / 2 - x0 * SCALE
-    ty = pad + 150 + (H - 2 * pad - 150 - 90 - sh) / 2 - y0 * SCALE
-    header = (f'<div class="hd" style="top:{pad + 44}px"><div>HITAI STUDIO<br>NEW YORK · 2026</div><div class="r">DROP GRAPHICS<br>CAPSULES<br>POP-UPS</div></div>'
-              f'<div class="ft" style="bottom:{pad + 40}px"><span>40.7N 74.0W</span><span>DRAFT · NOT A BRAND ASSET</span></div>')
-    bands = ""
-    if motion:
-        bands = ('<div class="band top"><span>HITAI STUDIO</span><span>NEW YORK · 2026</span></div>'
-                 '<div class="band bottom"><span>DROP GRAPHICS · CAPSULES · POP-UPS</span><span>DRAFT</span></div>')
-    return f"""<!doctype html><html><head><meta charset="utf-8"><title>Hitai Studio blocks {'motion' if motion else 'poster'}</title>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&display=swap');
-html,body{{margin:0;background:{PAPER}}}
-body{{width:{W}px;height:{H}px;overflow:hidden;position:relative}}
-svg{{position:absolute;inset:0}}
-.band{{position:absolute;left:0;right:0;height:150px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;box-sizing:border-box;font-family:Archivo,sans-serif;font-weight:600;font-size:30px;letter-spacing:.06em;color:{PAPER};background:{INK}}}
-.band.top{{top:0}}.band.bottom{{bottom:0;color:{INK};background:{hp.YELLOW}}}
-.hd,.ft{{position:absolute;left:48px;right:48px;display:flex;justify-content:space-between;font-family:Archivo,sans-serif;font-weight:700;color:{INK};letter-spacing:.02em}}
-.hd{{font-size:40px;line-height:1.08}}.hd .r{{text-align:right;font-weight:600;font-size:26px;line-height:1.2;padding-top:6px}}
-.ft{{font-size:20px;font-weight:600;letter-spacing:.08em}}
-{'.hd{display:none}' if motion else ''}
-{MOTION_CSS if motion else ""}
-</style></head><body>
-<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">
-<g class="scene"><g transform="translate({tx:.1f},{ty:.1f}) scale({SCALE})">{inner}</g></g>
-</svg>{header}{bands}</body></html>"""
-
+    inner, bbox = scene(motion)
+    return sheet(inner, bbox, motion, bg=hp.BG if hp.SUFFIX else "#f4efe6", fg=hp.INK, accent=hp.RED, num="02",
+                 small="DROP GRAPHICS · CAPSULES · POP-UPS",
+                 fill=1.1, ax=0.5, ay=0.52, motion_css=MOTION_CSS, page_title="Hitai Studio blocks")
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--render", action="store_true", help="also render PNG and MP4 (Playwright + ffmpeg)")
     ap.add_argument("--palette", choices=sorted(hp.PALETTES), default="study", help="study (default) or studio; studio writes *-studio files")
+    ap.add_argument("--notes", action="store_true", help="callouts, leaders and legends on (a working version)")
     args = ap.parse_args()
+    hp.NOTES = args.notes
     hp.apply_palette(args.palette)
     hp.write_outputs(OUT, page, args.render)
 

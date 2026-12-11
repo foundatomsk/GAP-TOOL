@@ -1,6 +1,10 @@
 # Posters
 
-Isometric poster studies for the studio, December 2026. Every one is a draft:
+Isometric poster studies for the studio, December 2026. Posters, not diagrams:
+the scene runs to the edges, the title is big and sits on the image, each sheet
+is a colour field (ink, paper, field or accent), the small print is one line at
+the foot. The shared sheet is `tools/hitai_sheet.py`; `--notes` on any tool
+brings back the callouts and legends as a working version. Every one is a draft:
 not a brand asset, nothing printed or posted until Leo says so. Each folder
 holds the HTML source, a 1080 x 1440 PNG, a 6-second 1080 x 1920 MP4 and its
 cover frame; the tool that makes it is named in the table and documented in
@@ -11,7 +15,7 @@ cover frame; the tool that makes it is named in the table and documented in
 |---|---|---|---|---|
 | 01 | `hitai-fest/` | the festival grid: five blocks on a slab, the name extruded off the tower, shapes on the tops, the numeral | study (green, blue, pink, yellow, grey) and `-studio` variant | `tools/hitai_poster.py` |
 | 02 | `hitai-blocks/` | HITAI as stacked cubes on a paper slab, STUDIO as flat tiles | study and `-studio` variant | `tools/hitai_blocks.py` |
-| 03 | `hitai-popup/` | a pop-up, in parts: exploded kit with callouts (the deck's pop-up job) | studio | `tools/hitai_popup.py` |
+| 03 | `hitai-popup/` | a pop-up, in parts: exploded kit (the deck's pop-up job) | studio | `tools/hitai_popup.py` |
 | 04 | `hitai-city/` | New York, block by block: the red blocks spell the name from above | studio | `tools/hitai_city.py` |
 | 05 | `hitai-capsule/` | a capsule, held together: flat lay with the set, a sample placement spec, one ink | studio | `tools/hitai_capsule.py` |
 | 06 | `hitai-drop/` | a drop graphic, one ink: the print table, the screen above the tee, the pull | studio | `tools/hitai_drop.py` |

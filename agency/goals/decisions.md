@@ -23,3 +23,4 @@ One line each, newest first. Why we chose what we chose, so no session re-litiga
 - 2026-12-10: The commit is gated on the check's exit code (`if [ $rc -eq 0 ]`), not run after it: one commit went in with a failing path check because `git add` followed the echo.
 - 2026-12-11: Isometric scenes are drawn from one set of helpers (`tools/hitai_poster.py`: projection, shaded boxes, text on faces, callouts) and every poster tool imports them; a fix to the helpers re-renders every study. Callouts count towards the scene's bounding box, or they fall off the page.
 - 2026-12-11: In the motion pieces, one keyframe timeline per moving part; two chained CSS animations with fill-mode both override each other, and a lift is a positive translateY on a part drawn raised.
+- 2026-12-11: Posters are posters, not diagrams. Image to the edges, big title on the image, a colour field, one line of small print; callouts only in a `--notes` working version (Leo, on the first eight studies).

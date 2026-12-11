@@ -194,3 +194,7 @@ The studio's first 13 Instagram posts (ideation section 5) as draft queue files 
 ## hitai_gap.py
 
 `python3 tools/hitai_gap.py --render` writes the eighth Hitai poster study to `marketing/posters/hitai-gap/` (same outputs; shares the helpers and the callouts). An Illustrator artboard drawn as a white slab with two rows of five blocks: the upper row with its uneven gaps dimensioned, the lower row after one drag of the Gap Tool with every gap equal, the selected gap as a red slab under the cursor. The four callouts are the tool's four behaviours from `script/GapTool.jsx`. Studio palette. In motion the uneven row slides into the even one and the dimensions follow.
+
+## hitai_sheet.py
+
+Not run on its own. `sheet()` is the poster frame every `hitai_*.py` tool hands its scene to: a colour field, the scene scaled past the edges (`fill`, `ax`, `ay`), the title in Archivo Black sized to its longest line, the study number top right, one line of small print at the foot. Leo's note of 11 Dec: "these should be more like posters"; this is that change. Each tool takes `--notes` to draw the callouts, leaders and legends again for a working version.

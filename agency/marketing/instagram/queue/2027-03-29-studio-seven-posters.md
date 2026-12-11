@@ -7,7 +7,7 @@ format: carousel
 status: draft
 asset: [marketing/instagram/assets/2027-03-29-studio-seven-posters-1.png, marketing/instagram/assets/2027-03-29-studio-seven-posters-2.png, marketing/instagram/assets/2027-03-29-studio-seven-posters-3.png, marketing/instagram/assets/2027-03-29-studio-seven-posters-4.png, marketing/instagram/assets/2027-03-29-studio-seven-posters-5.png]
 asset_url:
-alt: Five isometric poster studies on paper: a city grid whose red blocks spell the studio name, an exploded pop-up kit, a capsule flat lay, a screen-print table, and the studio room cut open.
+alt: Five isometric posters with big titles: a city grid on black whose red blocks spell the studio name, a pop-up kit, a capsule flat lay, a screen-print table on red, and the studio room cut open.
 hashtags: #isometric #posterdesign #graphicdesign #designstudio #newyork
 ---
 Five posters, one grid, one ink.

@@ -36,6 +36,7 @@ PALETTES = {
                    INK="#141414", RED="#d8321f", BG="#e4ddd0", GRID="#d6cfc1", NUM="#f4efe6", CAP="#141414"),
 }
 SUFFIX = ""
+NOTES = False  # callouts, leaders and legends; `--notes` on a tool turns them on
 
 
 def apply_palette(name):
@@ -255,39 +256,20 @@ MOTION_CSS = """
 
 
 def page(motion):
-    W, H = (1080, 1920) if motion else (1080, 1440)
-    inner, (x0, y0, x1, y1) = scene(motion)
-    sw, sh = (x1 - x0) * SCALE, (y1 - y0) * SCALE
-    top_pad = 190 if motion else 0
-    bottom_pad = 190 if motion else 0
-    tx = (W - sw) / 2 - x0 * SCALE
-    ty = top_pad + (H - top_pad - bottom_pad - sh) / 2 - y0 * SCALE
-    bands = ""
-    if motion:
-        bands = (f'<div class="band top"><span>HITAI STUDIO</span><span>NEW YORK · 2026</span></div>'
-                 f'<div class="band bottom"><span>DROP GRAPHICS · CAPSULES · POP-UPS</span><span>DRAFT</span></div>')
-    css = MOTION_CSS if motion else ""
-    return f"""<!doctype html><html><head><meta charset="utf-8"><title>Hitai Studio {'motion' if motion else 'poster'}</title>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@500;600;700&display=swap');
-html,body{{margin:0;background:{BG}}}
-body{{width:{W}px;height:{H}px;overflow:hidden;position:relative}}
-svg{{position:absolute;inset:0}}
-.band{{position:absolute;left:0;right:0;height:150px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;box-sizing:border-box;font-family:Archivo,sans-serif;font-weight:600;font-size:30px;letter-spacing:.06em;color:{INK}}}
-.band.top{{top:0;background:{GREEN}}}.band.bottom{{bottom:0;background:{YELLOW}}}
-{css}
-</style></head><body>
-<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">
-<g opacity=".8">{grid_lines(W, H)}</g>
-<g class="scene"><g transform="translate({tx:.1f},{ty:.1f}) scale({SCALE})">{inner}</g></g>
-</svg>{bands}</body></html>"""
-
+    from hitai_sheet import sheet
+    inner, bbox = scene(motion)
+    fg = "#f4efe6" if SUFFIX == "" else INK
+    return sheet(inner, bbox, motion, bg=BG, fg=fg, accent=RED, num="01",
+                 small="THE FESTIVAL GRID", fill=0.98, ay=0.5, motion_css=MOTION_CSS, page_title="Hitai Studio")
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--render", action="store_true", help="also render PNG and MP4 (Playwright + ffmpeg)")
     ap.add_argument("--palette", choices=sorted(PALETTES), default="study", help="study (default) or studio; studio writes *-studio files")
+    ap.add_argument("--notes", action="store_true", help="callouts and legends on (a working version)")
     args = ap.parse_args()
+    global NOTES
+    NOTES = args.notes
     apply_palette(args.palette)
     write_outputs(OUT, page, args.render)
 

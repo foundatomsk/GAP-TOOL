@@ -19,6 +19,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import hitai_poster as hp  # noqa: E402
+from hitai_sheet import sheet  # noqa: E402
 from hitai_poster import CX, CY, iso, shade, poly, box, sphere, m_top, m_left, m_right, star  # noqa: E402
 from hitai_popup import TEE, callout, rail  # noqa: E402
 
@@ -92,7 +93,7 @@ def scene(motion):
         px, py = iso(x, y, z)
         wtext = 14 * (len(label) + 4) + 10
         ext.append((px + dx + (wtext if dx > 0 else -wtext), py + dy))
-    pts = [iso(0, RD, -14), iso(RW, 0, -14), iso(0, 0, RH), iso(RW, RD, -14)] + ext
+    pts = [iso(0, RD, -14), iso(RW, 0, -14), iso(0, 0, RH), iso(RW, RD, -14)] + (ext if hp.NOTES else [])
     xs, ys = [p[0] for p in pts], [p[1] for p in pts]
     return "".join(g), (min(xs), min(ys), max(xs), max(ys))
 
@@ -114,42 +115,16 @@ MOTION_CSS = """
 
 
 def page(motion):
-    W, H = (1080, 1920) if motion else (1080, 1440)
-    inner, (x0, y0, x1, y1) = scene(motion)
-    scale = min(1.0, (W - 72) / (x1 - x0))
-    sw, sh = (x1 - x0) * scale, (y1 - y0) * scale
-    pad = 190 if motion else 0
-    tx = (W - sw) / 2 - x0 * scale
-    ty = pad + 170 + (H - 2 * pad - 170 - 110 - sh) / 2 - y0 * scale
-    header = (f'<div class="hd" style="top:{pad + 44}px"><div>THE STUDIO,<br>CUT OPEN</div><div class="r">HITAI STUDIO<br>NEW YORK · 2026</div></div>'
-              f'<div class="ft" style="bottom:{pad + 40}px"><span>01 THE WALL, SIX STUDIES &nbsp; 02 DESK &nbsp; 03 PRINT TABLE &nbsp; 04 RAIL &nbsp; 05 SHELF &nbsp; 06 WINDOW<br>A DRAWING, NOT A FLOOR PLAN · DESIGNED BY A MODEL · CLEARED BY A PERSON</span><span>DRAFT</span></div>')
-    bands = ""
-    if motion:
-        bands = ('<div class="band top"><span>HITAI STUDIO</span><span>THE STUDIO, CUT OPEN</span></div>'
-                 '<div class="band bottom"><span>DROP GRAPHICS · CAPSULES · POP-UPS</span><span>DRAFT</span></div>')
-    return f"""<!doctype html><html><head><meta charset="utf-8"><title>Hitai Studio room {'motion' if motion else 'poster'}</title>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@500;600;700&family=IBM+Plex+Mono:wght@400;700&display=swap');
-html,body{{margin:0;background:{PAPER}}}
-body{{width:{W}px;height:{H}px;overflow:hidden;position:relative}}
-svg{{position:absolute;inset:0}}
-.band{{position:absolute;left:0;right:0;height:150px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;box-sizing:border-box;font-family:{SANS};font-weight:600;font-size:28px;letter-spacing:.06em;color:{PAPER};background:{INK}}}
-.band.top{{top:0}}.band.bottom{{bottom:0;background:{ACCENT}}}
-.hd,.ft{{position:absolute;left:48px;right:48px;display:flex;justify-content:space-between;font-family:{SANS};font-weight:700;color:{INK}}}
-.hd{{font-size:58px;line-height:1.0;letter-spacing:-.015em}}.hd .r{{text-align:right;font-weight:600;font-size:24px;line-height:1.25;padding-top:8px;font-family:{MONO}}}
-.ft{{font-family:{MONO};font-size:17px;font-weight:400;letter-spacing:.02em;line-height:1.5;align-items:flex-end}}
-{MOTION_CSS if motion else ""}
-{'.hd,.ft{display:none}' if motion else ''}
-</style></head><body>
-<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">
-<g transform="translate({tx:.1f},{ty:.1f}) scale({scale:.4f})">{inner}</g>
-</svg>{header}{bands}</body></html>"""
-
+    inner, bbox = scene(motion)
+    return sheet(inner, bbox, motion, bg=INK, fg=PAPER, accent=ACCENT, title=["THE STUDIO,", "CUT OPEN"], num="07",
+                 small="A DRAWING, NOT A FLOOR PLAN", fill=1.25, ay=0.63, motion_css=MOTION_CSS, page_title="Hitai Studio room")
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--render", action="store_true", help="also render PNG and MP4 (Playwright + ffmpeg)")
+    ap.add_argument("--notes", action="store_true", help="callouts, leaders and legends on (a working version)")
     args = ap.parse_args()
+    hp.NOTES = args.notes
     hp.write_outputs(OUT, page, args.render)
 
 

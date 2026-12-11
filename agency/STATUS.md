@@ -82,15 +82,16 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Latest decisions
 
+- 2026-12-11: Posters are posters, not diagrams. Image to the edges, big title on the image, a colour field, one line of small print; callouts only in a `--notes` working version (Leo, on the first eight studies).
 - 2026-12-11: In the motion pieces, one keyframe timeline per moving part; two chained CSS animations with fill-mode both override each other, and a lift is a positive translateY on a part drawn raised.
 - 2026-12-11: Isometric scenes are drawn from one set of helpers (`tools/hitai_poster.py`: projection, shaded boxes, text on faces, callouts) and every poster tool imports them; a fix to the helpers re-renders every study. Callouts count towards the scene's bounding box, or they fall off the page.
 - 2026-12-10: The commit is gated on the check's exit code (`if [ $rc -eq 0 ]`), not run after it: one commit went in with a failing path check because `git add` followed the echo.
-- 2026-12-10: A package must clear $60 an hour on the estimated hours (`goals/package-hours.md`); re-time after each real job. Studio Monthly fails on the first estimate and waits on Leo.
 
 All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
+- 2026-12-11 agency: eighth Hitai poster study, one drag equal gaps
 - 2026-12-11 agency: queue drafts from the poster studies
 - 2026-12-11 agency: seventh Hitai poster study, the studio cut open; hour close-out
 - 2026-12-11 agency: motion fixes on the drop and pop-up studies
@@ -98,4 +99,3 @@ All of them: `goals/decisions.md`.
 - 2026-12-11 agency: studio-palette variants, contact sheet, series reel, index
 - 2026-12-11 agency: fifth Hitai poster study, a capsule held together
 - 2026-12-11 agency: fourth Hitai poster study, New York block by block
-- 2026-12-11 agency: third Hitai poster study, a pop-up in parts
