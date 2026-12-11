@@ -1,6 +1,6 @@
 # Status board
 
-Generated 2026-12-10 by `tools/status_report.py`. Do not edit; change the source files and run the script. Read this, then `CLAUDE.md`.
+Generated 2026-12-11 by `tools/status_report.py`. Do not edit; change the source files and run the script. Read this, then `CLAUDE.md`.
 
 ## Blockers
 
@@ -82,20 +82,20 @@ Full text and lead measures: `goals/current-quarter.md`.
 
 ## Latest decisions
 
+- 2026-12-11: In the motion pieces, one keyframe timeline per moving part; two chained CSS animations with fill-mode both override each other, and a lift is a positive translateY on a part drawn raised.
+- 2026-12-11: Isometric scenes are drawn from one set of helpers (`tools/hitai_poster.py`: projection, shaded boxes, text on faces, callouts) and every poster tool imports them; a fix to the helpers re-renders every study. Callouts count towards the scene's bounding box, or they fall off the page.
 - 2026-12-10: The commit is gated on the check's exit code (`if [ $rc -eq 0 ]`), not run after it: one commit went in with a failing path check because `git add` followed the echo.
 - 2026-12-10: A package must clear $60 an hour on the estimated hours (`goals/package-hours.md`); re-time after each real job. Studio Monthly fails on the first estimate and waits on Leo.
-- 2026-12-10: Muted (#7a756d) on paper is 4.0:1, so muted is a large-text colour only (28 px and up on a post, 12 pt in print); small text is ink. Measured in `brand/contrast.md`; the 22 px pillar label on the post template is the one place that breaks it, fix owed to Leo.
-- 2026-12-10: A product is visible on the store only when the catalog says `live`; `draft` and `retired` both stay hidden on push and on diff. The first review of the sync tool found it would have flipped every draft visible.
 
 All of them: `goals/decisions.md`.
 
 ## Recent commits (this folder)
 
-- 2026-12-10 Open items: Drop 002 widths by eye and the ink switch; quarter lead measure for the lookbook
-- 2026-12-10 Sizes table and the client how-to-use sheet cover the launch email
-- 2026-12-10 A day-4 sample frame rendered for every prepped lead (twelve in pipeline/mocks)
-- 2026-12-10 Drop 002 declarations carry the stripe spec's millimetre orders; thin bands unlabelled
-- 2026-12-10 Close of the block: weekly review, status board and review packet refreshed
-- 2026-12-10 Routines: the check gate before the weekly review, the re-tag diff, package re-time, palette change and sample day
-- 2026-12-10 check.sh requires every tool to be in tools/README.md; status lines for Freeport and the sample client
-- 2026-12-10 Four Drop 002 declaration posts for March (awning stripe, tube sock, lashing strap, barrier tape), held on the name and the yes to draw
+- 2026-12-11 agency: motion fixes on the drop and pop-up studies
+- 2026-12-11 agency: sixth Hitai poster study, a drop graphic, one ink
+- 2026-12-11 agency: studio-palette variants, contact sheet, series reel, index
+- 2026-12-11 agency: fifth Hitai poster study, a capsule held together
+- 2026-12-11 agency: fourth Hitai poster study, New York block by block
+- 2026-12-11 agency: third Hitai poster study, a pop-up in parts
+- 2026-12-11 agency: second Hitai poster study, the name built from cubes
+- 2026-12-11 agency: iso poster, three tuning passes

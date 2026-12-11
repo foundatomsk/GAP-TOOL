@@ -186,3 +186,7 @@ The studio's first 13 Instagram posts (ideation section 5) as draft queue files 
 ## hitai_drop.py
 
 `python3 tools/hitai_drop.py --render` writes the sixth Hitai poster study to `marketing/posters/hitai-drop/` (same outputs; shares the helpers). The deck's drop-graphic job as a screen-print table drawn isometric: a tee pinned flat with the sample mark on the chest, the screen frame floating above on dashed leaders with the stencil in its mesh, the squeegee on the frame, one pot of ink, a swatch card; callouts and legend. Studio palette; the mark is a sample, not a client's. In motion the screen lowers onto the tee, the squeegee pulls across, the screen lifts and the graphic is there.
+
+## hitai_room.py
+
+`python3 tools/hitai_room.py --render` writes the seventh Hitai poster study to `marketing/posters/hitai-room/` (same outputs; shares the helpers and the rail from the pop-up). The studio as an isometric room cutaway: two walls and a floor, the desk with two screens, the print table with a tee, a scaffold rail with tees, a shelf, a window, and the six studies pinned on the back wall as small cards; callouts and legend. Studio palette. The room is a drawing, not the studio's floor plan. In motion the walls rise, the furniture drops in, the cards appear one by one.
